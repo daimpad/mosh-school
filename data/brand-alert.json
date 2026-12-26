@@ -41,7 +41,7 @@
       "id": "ba_004",
       "kategorie": "Verstärker",
       "bezeichnung": "Sunn Model T",
-      "warum": "Namensgeber der Drone-Band Sunn O))) und prägend für die Drone- und Doom-Ästhetik.",
+      "warum": "Die Marke gab der Drone-Band Sunn O))) ihren Namen; das Modell prägte die Drone- und Doom-Ästhetik.",
       "einordnung": "Sehr lauter, cleaner bis grob übersteuernder Röhrenverstärker mit enormem Tiefbass.",
       "alternative": "Jeder laute Vollröhren-Verstärker mit viel Headroom und wenig Zerre erzeugt ein ähnliches Verhalten."
     },
@@ -451,7 +451,7 @@
       "bezeichnung": "Cleaner Booster (MXR Micro Amp / EP-Booster)",
       "warum": "Vor den Amp geschaltet treibt er dessen Vorstufe stärker in die Sättigung, ohne den Ton umzufärben.",
       "einordnung": "Ein transparenter Pegel-Boost — anders als der Tube Screamer ohne betonte Mitten; vor dem Amp treibt er die Vorstufe an, im Einschleifweg dient er als Lautstärke-Boost für Soli.",
-      "alternative": "Zahlreiche günstige Clean-Boost- und Buffer-Pedale erfüllen denselben Zweck."
+      "alternative": "Zahlreiche günstige Clean-Boost-Pedale erfüllen denselben Zweck. Ein reiner Buffer dagegen nicht: Er hält das Signal über lange Kabel stabil, macht es aber nicht lauter."
     },
     {
       "id": "ba_056",

@@ -582,7 +582,7 @@
             "technik": "normal"
           }
         ],
-        "hinweis": "Zwei Takte Kontrolltempo, ein Takt knapp darüber, dann sofort zurück. Genau so sieht ein Ausflug an die Grenze aus: kurz, bewusst, mit Rückkehr — nicht als Dauerzustand, in dem die Bewegung unbemerkt größer wird."
+        "hinweis": "Zwei Takte Achtel als Kontrolle, ein Takt Sechzehntel als Ausflug, dann sofort zurück. Die Demo verdoppelt die Anschläge nur, damit du den Ausflug deutlich hörst — in deiner Übung gehst du bloß ein paar BPM über dein sauberes Tempo. Kurz, bewusst, mit Rückkehr — nicht als Dauerzustand, in dem die Bewegung unbemerkt größer wird."
       }
     },
     {
@@ -848,116 +848,27 @@
         "takte": 3,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 4,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 8,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 9,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 10,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 11,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 12,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 13,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 14,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 15,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 16,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 17,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 18,
-            "saite": 4,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 19,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 20,
-            "saite": 3,
-            "bund": 2,
-            "technik": "normal"
-          },
-          {
-            "schritt": 21,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 22,
-            "saite": 4,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 23,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 3, "saite": 4, "bund": 2, "technik": "normal"},
+          {"schritt": 4, "saite": 4, "bund": 3, "technik": "normal"},
+          {"schritt": 8, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 9, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 10, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 11, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 12, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 13, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 14, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 15, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 16, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 17, "saite": 4, "bund": 3, "technik": "normal"},
+          {"schritt": 18, "saite": 4, "bund": 5, "technik": "normal"},
+          {"schritt": 19, "saite": 3, "bund": 0, "technik": "normal"},
+          {"schritt": 20, "saite": 3, "bund": 2, "technik": "normal"},
+          {"schritt": 21, "saite": 3, "bund": 0, "technik": "normal"},
+          {"schritt": 22, "saite": 4, "bund": 5, "technik": "normal"},
+          {"schritt": 23, "saite": 4, "bund": 3, "technik": "normal"}
         ],
-        "hinweis": "Dieselbe Stelle, drei Fassungen: Takt 1 minimal (nur Grundtöne), Takt 2 als Orgelpunkt (ein Ton, durchgehend), Takt 3 bewegt. Alle drei sind richtig — entschieden wird nach Wirkung, nicht nach Schwierigkeit."
+        "hinweis": "Dieselbe Stelle, drei Fassungen: Takt 1 minimal (Grundtöne und eine Annäherung), Takt 2 als Orgelpunkt (ein Ton, durchgehend), Takt 3 bewegt. Alle drei sind richtig — entschieden wird nach Wirkung, nicht nach Schwierigkeit."
       }
     },
     {

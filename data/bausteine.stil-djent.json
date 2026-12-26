@@ -37,7 +37,7 @@
             "Stell das Metronom auf einen bequemen 4/4-Puls (um 100 BPM, Klick auf die Viertel). Spiel zuerst nur gleichmäßige gedämpfte Achtel auf der tiefen Saite — jeder Anschlag knallt und ist sofort tot. Prüf auf einer Aufnahme: Ist zwischen den Anschlägen wirklich Stille?",
             "Gruppier die Achtel in Fünfer-Pakete: vier Chugs, dann eine Achtel Pause, wieder vier — betone jeweils den ersten Chug jeder Gruppe. Der Klick läuft stur weiter; deine Betonung wandert über den Takt und trifft die Eins erst nach mehreren Takten wieder.",
             "Halt den Puls im Körper: Tipp den Viertel-Puls mit dem Fuß mit, während die Hand die Fünfer spielt. Solange der Fuß gerade bleibt, sitzt der Groove — driftet der Fuß, bist du im Muster verloren.",
-            "Wechsel die Gruppengröße: vier Takte Fünfer, vier Takte Siebener, zurück zu geraden Achteln. Jeder Wechsel sitzt auf dem Schlag, der Grundpuls bleibt konstant."
+            "Wechsel die Gruppengröße: fünf Takte Fünfer, sieben Takte Siebener, zurück zu geraden Achteln — so geht jedes Muster genau auf der Eins auf. Jeder Wechsel sitzt auf dem Schlag, der Grundpuls bleibt konstant."
           ],
           "steigerung": "Leg einen einfachen Clean- oder Lead-Ton über das Ende jeder Phrase — der Kontrast zwischen dem perkussiven Chug-Teil und einem klingenden Ton ist die halbe Djent-Ästhetik. Oder spiel dasselbe Muster eine Terz höher als Akzentnote statt reinem Grundton.",
           "selbstkontrolle": "Nimm dich mit Klick auf: Bleibt der Grundpuls hörbar gerade, während deine Betonung wandert? Knallt jeder Chug und ist tot, oder rauscht die tiefe Saite nach? Und der Ehrlichkeits-Test: Nickt dein Kopf zum Groove — oder zählst du krampfhaft mit? Wenn du zählen musst, ist das Muster noch nicht im Körper — zurück zu Schritt 3."
@@ -304,66 +304,21 @@
       },
       "demonstration": {
         "typ": "tab",
+        "instrument": "bass",
         "bpm": 110,
         "taktart": "4/4",
         "aufloesung": 16,
         "takte": 1,
-        "tuning": [
-          "E1",
-          "A1",
-          "D2",
-          "G2"
-        ],
+        "tuning": ["C1", "G1", "C2", "F2"],
+        "saiten_reihenfolge": "4_ist_tiefste",
         "events": [
-          {
-            "schritt": 0,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 2,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 3,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 6,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 8,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 10,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 11,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 14,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          }
-        ]
+          {"schritt": 0, "saite": 4, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 5, "saite": 4, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 10, "saite": 4, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 13, "saite": 4, "bund": 0, "technik": "palm_mute"}
+        ],
+        "loop": true,
+        "hinweis": "Nur die Akzente der Gruppierung 5+5+3+3 auf der leeren tiefen C-Saite. Der Puls bleibt gerade im Fuß, die Betonung wandert darüber."
       }
     },
     {

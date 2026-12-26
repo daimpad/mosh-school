@@ -79,7 +79,7 @@
         "false_cord_ansatz"
       ],
       "erklaerteil": {
-        "de": "Neben dem Tief-Hoch-Wechsel kennt Grind (und besonders Goregrind) extreme Spezial-Vocals: sehr tiefe, gepresst wirkende Gutturals und die hohen, quiekenden Pig Squeals. Sie sind Effekt und Textur, kein Melodie-Ersatz — bewusst überzeichnet und unmenschlich.\n\nTechnisch entstehen auch diese Extreme aus kontrollierter Verzerrung und Luftführung, nicht aus reinem Halsdruck. Gerade weil sie so extrem klingen, ist die Versuchung groß, sie über Pressen zu erzwingen — genau das schädigt die Stimme am schnellsten.\n\nGesundheitsrahmen ist hier zentral: nur kurz und aufgewärmt, aus Stütze und Resonanz, bei Kratzen, Schmerz oder Blut im Speichel sofort stoppen. Diese Extreme lernt man am besten mit erfahrener Anleitung; bei Beschwerden zur HNO."
+        "de": "Neben dem Tief-Hoch-Wechsel kennt Grind (und besonders Goregrind) extreme Spezial-Vocals: sehr tiefe, gepresst wirkende Gutturals und die hohen, quiekenden Pig Squeals. Sie sind Effekt und Textur, kein Melodie-Ersatz — bewusst überzeichnet und unmenschlich.\n\nTechnisch entstehen auch diese Extreme aus kontrollierter Verzerrung und Luftführung, nicht aus reinem Halsdruck. Gerade weil sie so extrem klingen, ist die Versuchung groß, sie über Pressen zu erzwingen — genau das schädigt die Stimme am schnellsten.\n\nGesundheitsrahmen ist hier zentral: nur kurz und aufgewärmt, aus Stütze und Resonanz, bei Kratzen oder Schmerz sofort stoppen. Blut im Speichel gehört in jedem Fall in die HNO-Praxis, ebenso anhaltende Heiserkeit. Diese Extreme lernt man am besten mit erfahrener Anleitung."
       },
       "uebungsteil": {
         "de": {
@@ -148,81 +148,31 @@
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
         "bpm": 60,
-        "aufloesung": 8,
+        "aufloesung": 16,
         "takte": 4,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 1,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 2,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 3,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 4,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 5,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 6,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 7,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 8,
-            "saite": 6,
-            "bund": 0,
-            "technik": "normal",
-            "betonung": 1
-          },
-          {
-            "schritt": 16,
-            "saite": 6,
-            "bund": 0,
-            "technik": "normal",
-            "betonung": 1
-          },
-          {
-            "schritt": 24,
-            "saite": 6,
-            "bund": 0,
-            "technik": "normal",
-            "betonung": 1
-          }
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 1, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 2, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 3, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 4, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 5, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 6, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 7, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 8, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 9, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 10, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 11, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 12, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 13, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 14, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 15, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 16, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 32, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 48, "saite": 6, "bund": 0, "technik": "normal"}
         ],
-        "hinweis": "Ein Takt schnelle Chugs, dann drei einzelne, sehr schwere Schläge mit viel schwarzem Raum dazwischen. Die Pause auszuhalten IST die Übung — wer sie füllt, nimmt dem Schlag sein Gewicht."
+        "hinweis": "Ein Takt dichte Sechzehntel-Chugs, dann drei einzelne, sehr schwere Schläge mit viel schwarzem Raum dazwischen. Die Pause auszuhalten IST die Übung — wer sie füllt, nimmt dem Schlag sein Gewicht."
       }
     },
     {
@@ -317,6 +267,7 @@
       "demonstration": {
         "typ": "tab",
         "instrument": "gitarre",
+        "klang": "clean",
         "tuning": ["C2", "G2", "C3", "F3", "A3", "D4"],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
@@ -325,36 +276,11 @@
         "takte": 4,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 2,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 1,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 12,
-            "saite": 2,
-            "bund": 10,
-            "technik": "normal"
-          },
-          {
-            "schritt": 20,
-            "saite": 1,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 28,
-            "saite": 2,
-            "bund": 5,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 2, "bund": 7, "technik": "normal"},
+          {"schritt": 6, "saite": 1, "bund": 5, "technik": "normal"},
+          {"schritt": 12, "saite": 2, "bund": 10, "technik": "normal"},
+          {"schritt": 20, "saite": 1, "bund": 7, "technik": "normal"},
+          {"schritt": 28, "saite": 2, "bund": 5, "technik": "normal"}
         ],
         "hinweis": "Fünf hohe Töne auf vier Takten — mehr nicht. Die Fläche entsteht erst durch Delay und Hall, die die Demo nicht hat. Was sie zeigt, ist die Sparsamkeit: Der Raum zwischen den Tönen ist das Instrument."
       }
@@ -628,7 +554,7 @@
       "demonstration": {
         "typ": "pattern",
         "taktart": "4/4",
-        "bpm": 105,
+        "bpm": 100,
         "aufloesung": 12,
         "takte": 2,
         "loop": true,

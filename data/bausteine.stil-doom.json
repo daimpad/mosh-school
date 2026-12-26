@@ -37,7 +37,7 @@
           "titel": "Der lange Ton",
           "ziel": "Einen einzelnen Ton über seine volle Länge formen — und ihn bei Gelegenheit kontrolliert ins Feedback führen.",
           "schritte": [
-            "Wähle einen tiefen Ton und schlag ihn satt an. Hör ihm bis zum völligen Verklingen zu, ohne irgendetwas zu tun — das ist deine Referenz, wie lang der Ton von allein trägt.",
+            "Wähle einen tiefen, gegriffenen Ton (keine leere Saite, sonst geht später kein Vibrato) und schlag ihn satt an. Hör ihm bis zum völligen Verklingen zu, ohne irgendetwas zu tun — das ist deine Referenz, wie lang der Ton von allein trägt.",
             "Wiederhole den Ton und setz erst in der zweiten Hälfte des Ausklangs ein breites, langsames Vibrato — der Ton soll hörbar länger leben als in Schritt 1.",
             "Spiel eine Zwei-Takt-Phrase aus „Doom-Riffing“ und gestalte jeden langen Ton bewusst: Anschlag, stehen lassen, spätes Vibrato. Kein Ton darf einfach nur passieren.",
             "Wenn du mit Verstärker und ausreichend Lautstärke übst: Setz Gehörschutz auf, halte einen Ton, dreh dich langsam zum Amp und such den Punkt, an dem er in einen Oberton kippt. Merk dir Position und Abstand — und beende das Feedback bewusst durch Abdämpfen."
@@ -61,18 +61,8 @@
         "takte": 2,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 6,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 4,
-            "saite": 6,
-            "bund": 3,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 6, "bund": 5, "technik": "normal"},
+          {"schritt": 4, "saite": 6, "bund": 3, "technik": "normal"}
         ],
         "hinweis": "Zwei Töne auf acht Vierteln. Was dazwischen passiert, entscheidet alles: ausklingen lassen, den Ton mit dem Körper formen, notfalls ins Feedback führen."
       }
@@ -126,7 +116,7 @@
         "tuning": ["E1", "A1", "D2", "G2"],
         "saiten_reihenfolge": "4_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 58,
+        "bpm": 60,
         "aufloesung": 4,
         "takte": 2,
         "loop": true,

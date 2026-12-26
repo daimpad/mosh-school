@@ -226,18 +226,9 @@
         "takte": 2,
         "loop": true,
         "spuren": [
-          {
-            "instrument": "hihat_closed",
-            "schritte": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1, 1]
-          },
-          {
-            "instrument": "snare",
-            "schritte": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]
-          },
-          {
-            "instrument": "kick",
-            "schritte": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]
-          }
+          {"instrument": "hihat_closed", "schritte": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]},
+          {"instrument": "snare", "schritte": [0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]},
+          {"instrument": "kick", "schritte": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
         ],
         "hinweis": "Takt 1 Blast, Takt 2 lockerer Grundbeat — der Wechsel IST die Übung. Nicht das Blast-Tempo entscheidet, sondern ob du danach wieder locker wirst."
       }
@@ -287,7 +278,7 @@
       },
       "demonstration": {
         "typ": "pattern",
-        "bpm": 200,
+        "bpm": 160,
         "taktart": "4/4",
         "aufloesung": 16,
         "takte": 1,
@@ -424,75 +415,16 @@
       },
       "demonstration": {
         "typ": "pattern",
-        "bpm": 170,
+        "bpm": 140,
         "taktart": "4/4",
         "aufloesung": 16,
         "takte": 1,
         "spuren": [
-          {
-            "instrument": "ride",
-            "schritte": [
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0
-            ]
-          },
-          {
-            "instrument": "snare",
-            "schritte": [
-              0,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0
-            ]
-          },
-          {
-            "instrument": "kick",
-            "schritte": [
-              1,
-              1,
-              0,
-              0,
-              1,
-              1,
-              0,
-              0,
-              1,
-              1,
-              0,
-              0,
-              1,
-              1,
-              0,
-              0
-            ]
-          }
-        ]
+          {"instrument": "ride", "schritte": [1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 0]},
+          {"instrument": "snare", "schritte": [0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0]},
+          {"instrument": "kick", "schritte": [0, 0, 1, 1, 1, 1, 0, 0, 0, 0, 1, 1, 1, 1, 0, 0]}
+        ],
+        "hinweis": "Vierergruppen Sechzehntel, die auf dem „und“ der 1 und der 3 beginnen, danach echter Stopp. Die Hände laufen unverändert weiter."
       }
     },
     {
@@ -635,151 +567,9 @@
         "takte": 2,
         "loop": true,
         "spuren": [
-          {
-            "instrument": "hihat_closed",
-            "schritte": [
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0
-            ]
-          },
-          {
-            "instrument": "snare",
-            "schritte": [
-              0,
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0,
-              1,
-              0
-            ],
-            "betonung": [
-              0,
-              0,
-              -1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              -1,
-              0,
-              1,
-              0,
-              -1,
-              0,
-              -1,
-              0,
-              0,
-              0,
-              -1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              -1,
-              0,
-              1,
-              0,
-              -1,
-              0,
-              -1,
-              0
-            ]
-          },
-          {
-            "instrument": "kick",
-            "schritte": [
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1,
-              0,
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0,
-              0
-            ]
-          }
+          {"instrument": "hihat_closed", "schritte": [1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0, 1, 0]},
+          {"instrument": "snare", "schritte": [0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1, 0, 0, 0, 0, 1, 0, 0, 1, 0, 1, 0, 0, 1, 0, 0, 1], "betonung": [0, 0, 0, 0, 1, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, -1, 0, 0, 0, 0, 1, 0, 0, -1, 0, -1, 0, 0, 1, 0, 0, -1]},
+          {"instrument": "kick", "schritte": [1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0, 1, 0, 0, 0, 0, 0, 1, 0, 1, 0, 0, 0, 0, 0, 0, 0]}
         ],
         "hinweis": "Voller Backbeat auf 2 und 4, dazwischen sehr leise Zwischenschläge in denselben Sechzehntel-Lücken. Die Ghost Notes sollen fühlbar sein, aber kaum hörbar — hörst du sie deutlich, sind es keine Ghost Notes mehr, sondern ein zweiter Backbeat."
       }
@@ -804,7 +594,7 @@
         "lockere_haende"
       ],
       "erklaerteil": {
-        "de": "Die Herta ist ein kleines Rudiment mit großer Wirkung: zwei sehr schnelle Schläge, gefolgt von einem normalen — ein „Stolperer“, der Fills und Blast-Übergängen ihren rollenden Charakter gibt. Zusammen mit Flams (zwei fast gleichzeitige Schläge) und Drags erweitert sie dein Vokabular über Singles und Doubles hinaus.\n\nDiese Verzierungen leben von der exakten Platzierung: Die schnellen Schläge der Herta sind Zweiunddreißigstel vor einem stabilen Puls, kein undefiniertes Gewusel. Übe sie deshalb zuerst isoliert aufs Pad, mit Metronom, bis das Muster wie ein einziges Wort klingt.\n\nIm Kit verteilt entfalten Hertas ihren Reiz: die schnellen Schläge auf der Snare, der normale auf einer Tom — über mehrere Toms verkettet, rollt schon ein Fill, das mit reinen Singles unmöglich wäre."
+        "de": "Die Herta ist ein kleines Rudiment mit großer Wirkung: ein „Stolperer“, der Fills und Blast-Übergängen ihren rollenden Charakter gibt. Vollständig hat sie vier Schläge — zwei schnelle, dann zwei normale (R-L-R-L). Hier übst du die verkürzte Dreierform, zwei schnelle und ein normaler, die sich in Fills leicht verketten lässt. Zusammen mit Flams (zwei fast gleichzeitige Schläge) und Drags erweitert sie dein Vokabular über Singles und Doubles hinaus.\n\nDiese Verzierungen leben von der exakten Platzierung: Die schnellen Schläge der Herta sind Zweiunddreißigstel vor einem stabilen Puls, kein undefiniertes Gewusel. Übe sie deshalb zuerst isoliert aufs Pad, mit Metronom, bis das Muster wie ein einziges Wort klingt.\n\nIm Kit verteilt entfalten Hertas ihren Reiz: die schnellen Schläge auf der Snare, der normale auf einer Tom — über mehrere Toms verkettet, rollt schon ein Fill, das mit reinen Singles unmöglich wäre."
       },
       "uebungsteil": {
         "de": {
@@ -1039,7 +829,7 @@
             ]
           }
         ],
-        "hinweis": "Die Herta ist eine Dreiergruppe vor der Zählzeit: zwei Zweiunddreißigstel und eine Sechzehntel. Takt 1 zeigt sie einzeln vor der 3 und vor der nächsten 1, Takt 2 verkettet vor jeder Zählzeit — dort wird deutlich, ob die Gruppen wirklich gleich lang sind."
+        "hinweis": "Die Herta in der Kurzform ist eine Dreiergruppe vor der Zählzeit: zwei Zweiunddreißigstel und eine Sechzehntel. Takt 1 zeigt sie einzeln vor der 3 und vor der nächsten 1, Takt 2 verkettet vor jeder Zählzeit — dort wird deutlich, ob die Gruppen wirklich gleich lang sind."
       }
     },
     {
@@ -1509,7 +1299,7 @@
       },
       "demonstration": {
         "typ": "pattern",
-        "bpm": 120,
+        "bpm": 80,
         "taktart": "4/4",
         "aufloesung": 12,
         "takte": 1,

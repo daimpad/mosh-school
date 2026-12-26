@@ -152,7 +152,7 @@
             "technik": "normal"
           }
         ],
-        "hinweis": "Vier Takte in zwei Zuständen: erst eine dünne, hohe Arpeggio-Figur auf leeren Saiten, dann auf Schlag eins der Ausbruch in tiefe Akkorde. Das Raster zeigt die Dichte — die Lautstärke lieferst du, und der leise Teil muss wirklich leise sein."
+        "hinweis": "Vier Takte in zwei Zuständen: erst eine dünne, hohe Arpeggio-Figur auf leeren Saiten, dann auf Schlag eins der Ausbruch in tiefe Akkorde. Das Raster zeigt die Dichte — die Lautstärke lieferst du, und der leise Teil muss wirklich leise sein. Die Demo spielt beide Teile verzerrt; du spielst den ersten clean."
       }
     },
     {
@@ -195,6 +195,7 @@
       "demonstration": {
         "typ": "tab",
         "instrument": "gitarre",
+        "klang": "clean",
         "tuning": ["E2", "A2", "D3", "G3", "B3", "E4"],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
@@ -203,102 +204,22 @@
         "takte": 2,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 1,
-            "saite": 2,
-            "bund": 8,
-            "technik": "normal"
-          },
-          {
-            "schritt": 2,
-            "saite": 1,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 3,
-            "saite": 2,
-            "bund": 10,
-            "technik": "normal"
-          },
-          {
-            "schritt": 4,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 5,
-            "saite": 2,
-            "bund": 8,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 1,
-            "bund": 10,
-            "technik": "normal"
-          },
-          {
-            "schritt": 7,
-            "saite": 2,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 8,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 9,
-            "saite": 2,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 10,
-            "saite": 1,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 11,
-            "saite": 2,
-            "bund": 10,
-            "technik": "normal"
-          },
-          {
-            "schritt": 12,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 13,
-            "saite": 2,
-            "bund": 10,
-            "technik": "normal"
-          },
-          {
-            "schritt": 14,
-            "saite": 1,
-            "bund": 12,
-            "technik": "normal"
-          },
-          {
-            "schritt": 15,
-            "saite": 2,
-            "bund": 8,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 3, "bund": 0, "technik": "normal"},
+          {"schritt": 1, "saite": 2, "bund": 8, "technik": "normal"},
+          {"schritt": 2, "saite": 1, "bund": 7, "technik": "normal"},
+          {"schritt": 3, "saite": 2, "bund": 10, "technik": "normal"},
+          {"schritt": 4, "saite": 3, "bund": 0, "technik": "normal"},
+          {"schritt": 5, "saite": 2, "bund": 8, "technik": "normal"},
+          {"schritt": 6, "saite": 1, "bund": 10, "technik": "normal"},
+          {"schritt": 7, "saite": 2, "bund": 7, "technik": "normal"},
+          {"schritt": 8, "saite": 3, "bund": 0, "technik": "normal"},
+          {"schritt": 9, "saite": 2, "bund": 7, "technik": "normal"},
+          {"schritt": 10, "saite": 1, "bund": 7, "technik": "normal"},
+          {"schritt": 11, "saite": 2, "bund": 10, "technik": "normal"},
+          {"schritt": 12, "saite": 3, "bund": 0, "technik": "normal"},
+          {"schritt": 13, "saite": 2, "bund": 10, "technik": "normal"},
+          {"schritt": 14, "saite": 1, "bund": 12, "technik": "normal"},
+          {"schritt": 15, "saite": 2, "bund": 8, "technik": "normal"}
         ],
         "hinweis": "Gegriffene Töne in hoher Lage gegen eine leere Saite, die stehen bleibt. Jeder Finger bleibt liegen, statt abzudämpfen — die Reibung zwischen leerer und gegriffener Saite ist der ganze Klang."
       }
@@ -375,55 +296,18 @@
       ],
       "demonstration": {
         "typ": "pattern",
-        "bpm": 170,
+        "bpm": 160,
         "taktart": "7/8",
-        "aufloesung": 8,
+        "aufloesung": 7,
         "takte": 1,
         "loop": true,
         "spuren": [
-          {
-            "instrument": "hihat_closed",
-            "schritte": [
-              1,
-              1,
-              1,
-              1,
-              0,
-              0,
-              1
-            ]
-          },
-          {
-            "instrument": "snare",
-            "schritte": [
-              0,
-              0,
-              1,
-              0,
-              0,
-              0,
-              0
-            ]
-          },
-          {
-            "instrument": "kick",
-            "schritte": [
-              1,
-              0,
-              0,
-              0,
-              0,
-              0,
-              1
-            ]
-          }
+          {"instrument": "hihat_closed", "schritte": [1, 1, 1, 1, 0, 0, 1]},
+          {"instrument": "snare", "schritte": [0, 0, 1, 0, 0, 0, 0]},
+          {"instrument": "kick", "schritte": [1, 0, 0, 0, 0, 0, 1]}
         ],
-        "gruppierung": [
-          2,
-          2,
-          3
-        ],
-        "hinweis": "Lückenmuster: nach Schritt 3 steht Stille, der Einsatz kommt auf Schritt 6."
+        "gruppierung": [2, 2, 3],
+        "hinweis": "Lückenmuster im 7/8: Vier Achtel klingen, die fünfte und sechste sind still, der Einsatz kommt auf der siebten. Das Tempo der Demo zählt Achtel."
       }
     },
     {
@@ -972,7 +856,7 @@
             "technik": "normal"
           }
         ],
-        "hinweis": "Eine Figur mit eigener melodischer Kontur — steigend, dann fallend — statt einer Grundtonfolge. Prüf beim Mitspielen: Trägt sie acht Takte allein, ohne dass sie langweilig wird? Das ist die Messlatte für eine Hauptstimme."
+        "hinweis": "Eine Figur mit eigener melodischer Kontur — in Wellen hinauf bis zum D und wieder zurück — statt einer Grundtonfolge. Prüf beim Mitspielen: Trägt sie acht Takte allein, ohne dass sie langweilig wird? Das ist die Messlatte für eine Hauptstimme."
       }
     }
   ]

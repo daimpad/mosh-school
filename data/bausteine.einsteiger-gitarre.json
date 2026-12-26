@@ -428,7 +428,7 @@
         "grundhaltung"
       ],
       "erklaerteil": {
-        "de": "Die Anschlaghand bestimmt Ton und Timing. Halte das Plektrum zwischen Daumen und Zeigefinger, sodass nur eine kleine Spitze übersteht — das gibt Kontrolle und einen definierten Anschlag. Zu viel überstehendes Plektrum wird schwammig, zu wenig verhakt sich.\n\nDie Bewegung kommt vorrangig aus dem Handgelenk, nicht aus dem ganzen Arm. Das hält die Bewegungen klein und wiederholbar — die Voraussetzung für Tempo und Tightness im Metal. Ein leichter Kontaktpunkt der Hand am Steg gibt dir Orientierung, ohne die Saiten zu blockieren.\n\nGleichmäßigkeit steht vor Geschwindigkeit: Erst wenn jeder Anschlag gleich klingt, lohnt sich mehr Tempo."
+        "de": "Die Anschlaghand bestimmt Ton und Timing. Halte das Plektrum zwischen Daumen und Zeigefinger, sodass nur eine kleine Spitze übersteht — das gibt Kontrolle und einen definierten Anschlag. Steht zu viel Plektrum über, wird der Anschlag schwammig und die Spitze verhakt sich in der Saite; steht zu wenig über, rutschst du ab oder triffst die Saite mit den Fingern.\n\nDie Bewegung kommt vorrangig aus dem Handgelenk, nicht aus dem ganzen Arm. Das hält die Bewegungen klein und wiederholbar — die Voraussetzung für Tempo und Tightness im Metal. Ein leichter Kontaktpunkt der Hand am Steg gibt dir Orientierung, ohne die Saiten zu blockieren.\n\nGleichmäßigkeit steht vor Geschwindigkeit: Erst wenn jeder Anschlag gleich klingt, lohnt sich mehr Tempo."
       },
       "uebungsteil": {
         "de": {
@@ -603,115 +603,30 @@
       },
       "demonstration": {
         "typ": "tab",
+        "instrument": "gitarre",
         "bpm": 110,
         "taktart": "4/4",
         "aufloesung": 16,
         "takte": 1,
-        "tuning": [
-          "E2",
-          "A2",
-          "D3",
-          "G3",
-          "B3",
-          "E4"
-        ],
+        "tuning": ["E2", "A2", "D3", "G3", "B3", "E4"],
+        "saiten_reihenfolge": "6_ist_tiefste",
         "events": [
-          {
-            "schritt": 0,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 1,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 2,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 3,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 4,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 5,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 7,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 8,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 9,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 10,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 11,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 12,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 13,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 14,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 15,
-            "saite": 1,
-            "bund": 0,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 1, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 2, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 3, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 4, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 5, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 6, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 7, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 8, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 9, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 10, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 11, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 12, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 13, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 14, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 15, "saite": 6, "bund": 0, "technik": "normal"}
         ]
       }
     },
@@ -881,7 +796,7 @@
         ],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 140,
+        "bpm": 100,
         "aufloesung": 16,
         "takte": 1,
         "loop": true,
@@ -1000,7 +915,7 @@
         ],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 190,
+        "bpm": 140,
         "aufloesung": 8,
         "takte": 1,
         "loop": true,
@@ -1113,7 +1028,7 @@
         ],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 180,
+        "bpm": 110,
         "aufloesung": 16,
         "takte": 1,
         "loop": true,
@@ -1262,14 +1177,7 @@
       "demonstration": {
         "typ": "tab",
         "instrument": "gitarre",
-        "tuning": [
-          "C2",
-          "G2",
-          "C3",
-          "F3",
-          "A3",
-          "D4"
-        ],
+        "tuning": ["D2", "A2", "D3", "G3", "B3", "E4"],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
         "bpm": 150,
@@ -1277,104 +1185,24 @@
         "takte": 1,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 0,
-            "saite": 5,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 2,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 2,
-            "saite": 5,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 4,
-            "saite": 6,
-            "bund": 3,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 4,
-            "saite": 5,
-            "bund": 3,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 6,
-            "saite": 6,
-            "bund": 3,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 6,
-            "saite": 5,
-            "bund": 3,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 8,
-            "saite": 6,
-            "bund": 5,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 8,
-            "saite": 5,
-            "bund": 5,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 10,
-            "saite": 6,
-            "bund": 5,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 10,
-            "saite": 5,
-            "bund": 5,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 12,
-            "saite": 6,
-            "bund": 2,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 12,
-            "saite": 5,
-            "bund": 2,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 14,
-            "saite": 6,
-            "bund": 2,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 14,
-            "saite": 5,
-            "bund": 2,
-            "technik": "palm_mute"
-          }
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 0, "saite": 5, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 2, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 2, "saite": 5, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 4, "saite": 6, "bund": 3, "technik": "palm_mute"},
+          {"schritt": 4, "saite": 5, "bund": 3, "technik": "palm_mute"},
+          {"schritt": 6, "saite": 6, "bund": 3, "technik": "palm_mute"},
+          {"schritt": 6, "saite": 5, "bund": 3, "technik": "palm_mute"},
+          {"schritt": 8, "saite": 6, "bund": 5, "technik": "palm_mute"},
+          {"schritt": 8, "saite": 5, "bund": 5, "technik": "palm_mute"},
+          {"schritt": 10, "saite": 6, "bund": 5, "technik": "palm_mute"},
+          {"schritt": 10, "saite": 5, "bund": 5, "technik": "palm_mute"},
+          {"schritt": 12, "saite": 6, "bund": 2, "technik": "palm_mute"},
+          {"schritt": 12, "saite": 5, "bund": 2, "technik": "palm_mute"},
+          {"schritt": 14, "saite": 6, "bund": 2, "technik": "palm_mute"},
+          {"schritt": 14, "saite": 5, "bund": 2, "technik": "palm_mute"}
         ],
-        "hinweis": "Bewegliche Ein-Finger-Powerchords in Drop-Stimmung."
+        "hinweis": "Bewegliche Ein-Finger-Powerchords in Drop D."
       }
     },
     {
@@ -1434,7 +1262,7 @@
         ],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 200,
+        "bpm": 130,
         "aufloesung": 16,
         "takte": 1,
         "loop": true,
@@ -1678,47 +1506,24 @@
       "demonstration": {
         "typ": "tab",
         "instrument": "gitarre",
-        "tuning": [
-          "C2",
-          "G2",
-          "C3",
-          "F3",
-          "A3",
-          "D4"
-        ],
+        "tuning": ["C2", "G2", "C3", "F3", "A3", "D4"],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
         "bpm": 60,
         "aufloesung": 8,
-        "takte": 1,
+        "takte": 2,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 6,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 3,
-            "saite": 6,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 5,
-            "saite": 6,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 6,
-            "bund": 3,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "normal"},
+          {"schritt": 0, "saite": 5, "bund": 0, "technik": "normal"},
+          {"schritt": 4, "saite": 6, "bund": 3, "technik": "normal"},
+          {"schritt": 4, "saite": 5, "bund": 3, "technik": "normal"},
+          {"schritt": 8, "saite": 6, "bund": 5, "technik": "normal"},
+          {"schritt": 8, "saite": 5, "bund": 5, "technik": "normal"},
+          {"schritt": 12, "saite": 6, "bund": 3, "technik": "normal"},
+          {"schritt": 12, "saite": 5, "bund": 3, "technik": "normal"}
         ],
-        "hinweis": "Sehr langsam, lange stehende Töne, viel Raum zwischen den Anschlägen."
+        "hinweis": "Sehr langsam: Jeder Powerchord steht zwei Schläge und sitzt genau auf der Zählzeit. Viel Raum zwischen den Anschlägen."
       }
     },
     {
@@ -1767,68 +1572,34 @@
       },
       "demonstration": {
         "typ": "tab",
+        "instrument": "gitarre",
         "bpm": 110,
         "taktart": "4/4",
         "aufloesung": 8,
-        "takte": 1,
-        "tuning": [
-          "E2",
-          "A2",
-          "D3",
-          "G3",
-          "B3",
-          "E4"
-        ],
+        "takte": 2,
+        "tuning": ["E2", "A2", "D3", "G3", "B3", "E4"],
+        "saiten_reihenfolge": "6_ist_tiefste",
         "events": [
-          {
-            "schritt": 0,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 1,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 2,
-            "saite": 1,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 3,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 4,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 5,
-            "saite": 1,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 1,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 7,
-            "saite": 1,
-            "bund": 0,
-            "technik": "palm_mute"
-          }
-        ]
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 1, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 2, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 3, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 4, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 5, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 6, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 7, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 8, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 9, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 10, "saite": 6, "bund": 3, "technik": "normal"},
+          {"schritt": 10, "saite": 5, "bund": 5, "technik": "normal"},
+          {"schritt": 11, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 12, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 13, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 14, "saite": 6, "bund": 5, "technik": "normal"},
+          {"schritt": 14, "saite": 5, "bund": 7, "technik": "normal"},
+          {"schritt": 15, "saite": 6, "bund": 0, "technik": "palm_mute"}
+        ],
+        "hinweis": "Takt 1 nur gedämpfte Chugs, Takt 2 mit zwei offenen Powerchords als Akzenten auf der Zwei und der Vier."
       }
     },
     {

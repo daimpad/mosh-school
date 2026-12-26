@@ -733,8 +733,8 @@
       "erklaerteil": {
         "de": {
           "symptom": "Die Verzerrung klingt luftig und dünn, trägt nicht — und die übende Person schiebt hörbar mehr Luft nach, wonach die Stimme trocken wird oder kratzt.",
-          "ursache": "Der Ansatz verwechselt Luftmenge mit Klang: Statt eines kompakten, gestützten Grundtons, dem die Taschenfalten-Rauigkeit beigemischt wird, wird Luft durch einen offenen Ansatz gepresst — das erschöpft die Stimme, ohne Verzerrung zu erzeugen.",
-          "korrektur": "Führe zurück auf den kompakten Kern: erst ein leiser, klarer, gestützter Ton, dann die Rauigkeit in kleinster Dosis beimischen lassen — leise, kurz, mühelos. Mehr Luft ist nie die Lösung; wird der Klang nur mit Schub tragfähig, ist der Ansatz falsch. Vereinbare die bekannten Stoppregeln (Kratzen, Trockenheit, Räusperzwang beenden die Einheit) und empfiehl für den False-Cord-Aufbau ausdrücklich eine erfahrene Lehrperson."
+          "ursache": "Entspannter Luftstrom wird mit Schub verwechselt: Der gehauchte Ansatz ist der richtige Einstieg, aber die Luft wird ungestützt hinausgedrückt, statt gleichmäßig zu fließen. Die Taschenfalten kommen so nicht stabil ins Schwingen — das trocknet die Stimme aus und erschöpft sie, ohne Verzerrung zu erzeugen.",
+          "korrektur": "Führe zurück auf den Einstieg: offener Rachen wie beim Gähnen, ein warmes, gehauchtes Fauchen auf ruhigem, gestütztem Luftstrom, darauf ein kurzes, leises Seufz-„Bellen“. Mehr Schub ist nie die Lösung; trägt der Klang nur mit Nachdrücken, ist der Ansatz falsch. Vereinbare die bekannten Stoppregeln (Kratzen, Trockenheit, Räusperzwang beenden die Einheit) und empfiehl für den False-Cord-Aufbau ausdrücklich eine erfahrene Lehrperson."
         }
       }
     },
@@ -1139,7 +1139,7 @@
         "de": {
           "symptom": "Nach wenigen Shouts wird die Stimme rau, der Ruf klingt gequetscht statt wuchtig — und im Ensemble kleckern die Silben, statt als ein Schlag zu treffen.",
           "ursache": "Gerufen wird mit dem Hals statt mit dem Körper: kein Stütz-Impuls, enger Rachen, zu lange und zu laute Töne. Dazu fehlt die rhythmische Verabredung — jeder ruft gefühlt richtig, aber niemand exakt auf dem Schlag.",
-          "korrektur": "Die Rufe neu verankern: erst im Sprechton rhythmisch exakt zum Klick, dann halblaut aus der Stütze (Impuls aus der Körpermitte, kurze entschlossene Silben), Lautstärke nur so weit, wie es mühelos bleibt. Timing vor Wucht: Silben wie perkussive Schläge behandeln und im Ensemble auf EINEN gemeinsamen Schlag hin üben. Kratzen oder Heiserkeit heißt sofort leiser — und Aufwärmen gilt auch für Shouts."
+          "korrektur": "Die Rufe neu verankern: erst im Sprechton rhythmisch exakt zum Klick, dann halblaut aus der Stütze (Impuls aus der Körpermitte, kurze entschlossene Silben), Lautstärke nur so weit, wie es mühelos bleibt. Timing vor Wucht: Silben wie perkussive Schläge behandeln und im Ensemble auf EINEN gemeinsamen Schlag hin üben. Kratzen, Engegefühl oder Heiserkeit heißt sofort aufhören und die Stimme ruhen lassen; beim nächsten Mal leiser und wieder beim Sprechton anfangen. Hält die Heiserkeit an, gehört sie in die HNO-Praxis. Aufwärmen gilt auch für Shouts."
         }
       }
     },
@@ -2173,8 +2173,8 @@
       "erklaerteil": {
         "de": {
           "symptom": "Slides landen nicht sicher auf dem Zielton, Hammer-ons und Pull-offs werden verschluckt oder klingen ungleich laut.",
-          "ursache": "Das Ziel des Slides wird nicht klar angesteuert, und der Greifdruck bei Legato-Tönen ist zu schwach oder ungleichmäßig.",
-          "korrektur": "Slides mit festem Zielton langsam üben (Blick/Gehör aufs Ziel), Legato-Töne mit klarem, gleichmäßigem Fingeraufsatz. Erst bei sauberem Ergebnis das Tempo steigern."
+          "ursache": "Das Ziel des Slides wird nicht klar angesteuert, und beim Hammer-on trifft der Finger zu zaghaft oder zu weit vom Bund entfernt. Beim Pull-off wird er nur abgehoben, statt die Saite leicht seitlich anzuzupfen.",
+          "korrektur": "Slides mit festem Zielton langsam üben (Blick/Gehör aufs Ziel), den Hammer-on zügig und dicht am Bund aufsetzen, den Pull-off mit einem kleinen seitlichen Zupfer abziehen — Präzision statt mehr Druck. Erst wenn alle Töne gleich laut klingen, das Tempo steigern."
         }
       }
     },
@@ -2504,7 +2504,7 @@
         "de": {
           "symptom": "An der Tempogrenze wird der Double Bass ungleichmäßig, die Füße verkrampfen und ein Fuß ist deutlich schwächer.",
           "ursache": "Unökonomische Technik und Dauerspannung statt kleiner, entspannter Impulse; die Füße sind nicht gleich trainiert.",
-          "korrektur": "Eine Technik (Heel-up oder Slide) sauber halten, beide Füße gleich stark, knapp unter der Grenze. Kurze Intervalle mit Pausen; bei Verkrampfung stoppen."
+          "korrektur": "Eine Technik wählen (Swivel oder Heel-Toe) und sauber halten, beide Füße gleich stark, knapp unter der Grenze. Kurze Intervalle mit Pausen; bei Verkrampfung oder ziehendem Schmerz in Schienbein oder Achillessehne stoppen."
         }
       }
     },
@@ -2759,7 +2759,7 @@
         "de": {
           "symptom": "Das bewusst laid-back gespielte Feel kippt in unkontrolliertes Schleppen und wird instabil.",
           "ursache": "Bewusst hinter dem Beat zu liegen, wird mit Langsamerwerden verwechselt; der Klick wird nicht als Anker genutzt.",
-          "korrektur": "Den Klick als festen Anker halten und bewusst leicht hinter ihm bleiben, ohne das Tempo zu verlieren. Per Aufnahme prüfen, ob es stabil bleibt."
+          "korrektur": "Kick und Hi-Hat exakt auf dem Klick halten und nur die Snare minimal dahinter setzen, bei jedem Schlag mit demselben kleinen Abstand. Per Aufnahme gegen den Klick prüfen: Liegt die Kick auf dem Punkt und die Snare konstant dahinter? Driftet auch die Kick, wirst du langsamer."
         }
       }
     },
@@ -3419,7 +3419,7 @@
         "de": {
           "symptom": "Gutturals und Pig Squeals werden über Halsdruck erzwungen, es kratzt schnell.",
           "ursache": "Die Extreme werden aus Pressen statt aus kontrollierter Verzerrung und Luftführung erzeugt.",
-          "korrektur": "Leise aus Luftfluss und Resonanz ansetzen, nur in sehr kurzen Versuchen mit Pausen; bei Kratzen, Schmerz oder Blut im Speichel sofort stoppen. Extreme am besten mit erfahrener Anleitung, bei Beschwerden zur HNO."
+          "korrektur": "Gutturals leise aus Luftfluss und Resonanz ansetzen, nur in sehr kurzen Versuchen mit Pausen. Pig Squeals weglassen, bis eine Lehrperson für Extreme Vocals sie anleitet. Bei Kratzen oder Schmerz sofort stoppen; Blut im Speichel gehört in jedem Fall in die HNO-Praxis, ebenso anhaltende Heiserkeit."
         }
       }
     },

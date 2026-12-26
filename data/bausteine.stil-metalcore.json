@@ -50,176 +50,34 @@
         "takte": 2,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 1,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 2,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 4,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 6,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 7,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 8,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 9,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 10,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 12,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 14,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 15,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 16,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 16,
-            "saite": 3,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 16,
-            "saite": 2,
-            "bund": 6,
-            "technik": "normal"
-          },
-          {
-            "schritt": 18,
-            "saite": 3,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 18,
-            "saite": 2,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 20,
-            "saite": 3,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 20,
-            "saite": 2,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 22,
-            "saite": 3,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 22,
-            "saite": 2,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 24,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 24,
-            "saite": 3,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 24,
-            "saite": 2,
-            "bund": 6,
-            "technik": "normal"
-          },
-          {
-            "schritt": 26,
-            "saite": 3,
-            "bund": 9,
-            "technik": "normal"
-          },
-          {
-            "schritt": 26,
-            "saite": 2,
-            "bund": 8,
-            "technik": "normal"
-          },
-          {
-            "schritt": 28,
-            "saite": 3,
-            "bund": 10,
-            "technik": "normal"
-          },
-          {
-            "schritt": 28,
-            "saite": 2,
-            "bund": 10,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 1, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 2, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 4, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 6, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 7, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 8, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 9, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 10, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 12, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 14, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 15, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 16, "saite": 3, "bund": 7, "technik": "normal"},
+          {"schritt": 16, "saite": 2, "bund": 6, "technik": "normal"},
+          {"schritt": 18, "saite": 3, "bund": 5, "technik": "normal"},
+          {"schritt": 18, "saite": 2, "bund": 5, "technik": "normal"},
+          {"schritt": 20, "saite": 3, "bund": 3, "technik": "normal"},
+          {"schritt": 20, "saite": 2, "bund": 3, "technik": "normal"},
+          {"schritt": 22, "saite": 3, "bund": 5, "technik": "normal"},
+          {"schritt": 22, "saite": 2, "bund": 5, "technik": "normal"},
+          {"schritt": 24, "saite": 3, "bund": 7, "technik": "normal"},
+          {"schritt": 24, "saite": 2, "bund": 6, "technik": "normal"},
+          {"schritt": 26, "saite": 3, "bund": 9, "technik": "normal"},
+          {"schritt": 26, "saite": 2, "bund": 8, "technik": "normal"},
+          {"schritt": 28, "saite": 3, "bund": 10, "technik": "normal"},
+          {"schritt": 28, "saite": 2, "bund": 10, "technik": "normal"}
         ],
-        "hinweis": "Ein Takt Chugs auf der leeren tiefen C-Saite, dann die zweistimmige Linie in diatonischen Terzen (C-Moll) auf der zweiten und dritten Saite, zweimal von einem Chug darunter gestützt."
+        "hinweis": "Ein Takt Chugs auf der leeren tiefen C-Saite, dann die zweistimmige Linie in diatonischen Terzen (C-Moll) auf der zweiten und dritten Saite. Die tiefe Saite schweigt darunter."
       }
     },
     {
@@ -399,7 +257,7 @@
       "stil": ["metalcore"],
       "voraussetzungen": ["metalcore_groove", "halftime_china", "double_bass_patterns"],
       "erklaerteil": {
-        "de": "Metalcore-Drumming ist weniger eine Frage des Tempos als des Gefühls, das von Teil zu Teil wechselt — bei gleichbleibendem Puls. Die Strophe treibt mit einem geraden Beat: Hi-Hat-Achtel, Snare auf 2 und 4, eine Bassdrum, die die Chugs der Gitarre mitspielt, und kurze Double-Bass-Schübe am Taktende, die in die nächste Eins drücken. Im Refrain öffnet sich das Bild: Ride oder Crash statt Hi-Hat, damit die Clean-Melodie Raum und Schub bekommt.\n\nDann kippt das Feel. Im Half-Time rückt die Snare auf die Drei, das Tempo bleibt, aber alles fühlt sich doppelt so schwer an — der Two-Step-Moment, in dem der Pit zu tanzen beginnt. Im Breakdown wird das Schlagzeug Teil des Riffs: Die Bassdrum spielt jeden Chug, Crash und China markieren die schwersten Einschläge, dazwischen bleibt es leer. Anders als im Deathcore bleiben Metalcore-Breakdowns meist nah am Grundpuls und grooven, statt in extreme Zeitlupe abzustürzen.\n\nDie Kunst liegt in den Nahtstellen: Ein Fill, der in den Breakdown führt, darf kein Tempo kosten, und das erste Becken danach muss exakt mit der Gitarre einschlagen."
+        "de": "Metalcore-Drumming ist weniger eine Frage des Tempos als des Gefühls, das von Teil zu Teil wechselt — bei gleichbleibendem Puls. Die Strophe treibt mit einem geraden Beat: Hi-Hat-Achtel, Snare auf 2 und 4, eine Bassdrum, die die Chugs der Gitarre mitspielt, und kurze Double-Bass-Schübe am Taktende, die in die nächste Eins drücken. Im Refrain öffnet sich das Bild: Ride oder Crash statt Hi-Hat, damit die Clean-Melodie Raum und Schub bekommt.\n\nDann kippt das Feel. Im Half-Time rückt die Snare auf die Drei, das Tempo bleibt, aber alles fühlt sich doppelt so schwer an — der Moment, in dem der Pit vom Two-Step ins schwere Moshen kippt. Im Breakdown wird das Schlagzeug Teil des Riffs: Die Bassdrum spielt jeden Chug, Crash und China markieren die schwersten Einschläge, dazwischen bleibt es leer. Anders als im Deathcore bleiben Metalcore-Breakdowns meist nah am Grundpuls und grooven, statt in extreme Zeitlupe abzustürzen.\n\nDie Kunst liegt in den Nahtstellen: Ein Fill, der in den Breakdown führt, darf kein Tempo kosten, und das erste Becken danach muss exakt mit der Gitarre einschlagen."
       },
       "uebungsteil": {
         "de": {
@@ -463,7 +321,7 @@
       "stil": ["metalcore"],
       "voraussetzungen": ["clean_harsh_wechsel", "clean_refrain_hook", "aufwaermen_stimmgesundheit"],
       "erklaerteil": {
-        "de": "Die typische Rollenverteilung im Metalcore: harsche Strophe, cleaner Refrain, Breakdown wieder harsch. Wie du den einzelnen Wechsel stimmlich löst, zeigt der Baustein zum Clean-Harsh-Wechsel. Hier geht es um den ganzen Song — denn die Belastung entsteht in der Summe: Drei Minuten lang Register wechseln, während die Band laut ist, verführt zum Pressen, und der Refrain kommt immer genau dann, wenn die Stimme gerade aus dem Scream kommt.\n\nDrei Entscheidungen machen das tragfähig. Erstens die Tonlage der Hook: Der Refrain gehört in einen Bereich, den du auch müde noch frei erreichst, nicht an deine Obergrenze. Zweitens der Atemplan: Vor jedem Wechsel braucht es eine Lücke zum Einatmen und Lösen; fehlt sie, wird sie ins Arrangement eingebaut. Drittens die Mikrofonarbeit: nah für Clean, für Screams mit etwas Abstand — dann muss die Stimme nicht gegen die Band anschreien.\n\nDer Gesundheitsrahmen gilt ohne Abstriche: aufwärmen, leise aufbauen, bei Kratzen, Schmerz oder Engegefühl sofort stoppen. Begleite das mit einer Lehrperson für Extreme Vocals; anhaltende Heiserkeit gehört in die HNO-Praxis."
+        "de": "Die typische Rollenverteilung im Metalcore: harsche Strophe, cleaner Refrain, Breakdown wieder harsch. Wie du den einzelnen Wechsel stimmlich löst, zeigt der Baustein zum Clean-Harsh-Wechsel. Hier geht es um den ganzen Song — denn die Belastung entsteht in der Summe: Drei Minuten lang Register wechseln, während die Band laut ist, verführt zum Pressen, und der Refrain kommt immer genau dann, wenn die Stimme gerade aus dem Scream kommt.\n\nDrei Entscheidungen machen das tragfähig. Erstens die Tonlage der Hook: Der Refrain gehört in einen Bereich, den du auch müde noch frei erreichst, nicht an deine Obergrenze. Zweitens der Atemplan: Vor jedem Wechsel braucht es eine Lücke zum Einatmen und Lösen; fehlt sie, wird sie ins Arrangement eingebaut. Drittens die Mikrofonarbeit: Bleib grundsätzlich nah am Mikrofon und geh nur bei Screams, die deutlich lauter sind als dein Clean, ein paar Zentimeter zurück. Gegen das Anschreien helfen Nähe, passender Gain und ein Monitor, auf dem du dich hörst — nicht mehr Abstand.\n\nDer Gesundheitsrahmen gilt ohne Abstriche: aufwärmen, leise aufbauen, bei Kratzen, Schmerz oder Engegefühl sofort stoppen. Begleite das mit einer Lehrperson für Extreme Vocals; anhaltende Heiserkeit gehört in die HNO-Praxis."
       },
       "uebungsteil": {
         "de": {
@@ -473,7 +331,7 @@
             "Wärm die Stimme gründlich auf (Lippenflattern, Summen, sanfte Sirenen), erst dann die verzerrten Ansätze — leise. Ohne Aufwärmen beginnt diese Übung nicht.",
             "Nimm einen eigenen Songablauf (Strophe – Refrain – Strophe – Refrain – Breakdown – Refrain) und markier im Text jede Stelle, an der du einatmest. Fehlt vor einem Wechsel eine Atemlücke, kürz die Phrase davor oder lass eine Silbe weg.",
             "Prüf die Tonlage der Hook: Sing den Refrain direkt nach einer Scream-Phrase bei halber Lautstärke. Wird er eng oder kippt er, leg die Melodie tiefer oder ersetze den höchsten Ton — statt ihn zu erzwingen.",
-            "Sing den ganzen Ablauf zu einem Playback in Probe-, nicht in Show-Lautstärke. Mikrofon nah beim Clean, mit etwas Abstand beim Scream.",
+            "Sing den ganzen Ablauf zu einem Playback in Probe-, nicht in Show-Lautstärke. Mikrofon nah beim Clean; beim Scream nur so viel Abstand, wie er lauter ist.",
             "Mach nach jedem Durchlauf den Sprechtest und eine echte Pause. Zwei saubere Durchläufe sind das Ziel, nicht zehn."
           ],
           "steigerung": "Wenn der Ablauf über Wochen beschwerdefrei sitzt: den letzten Refrain mit mehr Energie gestalten (Dynamik statt Höhe) oder eine zweite Clean-Stimme bzw. Gang-Vocals planen, die die Hauptstimme im Refrain entlasten.",

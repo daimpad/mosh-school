@@ -42,119 +42,29 @@
         "tuning": ["E2", "A2", "D3", "G3", "B3", "E4"],
         "saiten_reihenfolge": "6_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 155,
+        "bpm": 120,
         "aufloesung": 16,
         "takte": 2,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 1,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 3,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 6,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 8,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 9,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 11,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 14,
-            "saite": 6,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 14,
-            "saite": 5,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 16,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 17,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 19,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 22,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 24,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 25,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 27,
-            "saite": 6,
-            "bund": 0,
-            "technik": "palm_mute"
-          },
-          {
-            "schritt": 30,
-            "saite": 6,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 30,
-            "saite": 5,
-            "bund": 5,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 1, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 3, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 6, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 8, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 9, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 11, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 14, "saite": 6, "bund": 3, "technik": "normal"},
+          {"schritt": 14, "saite": 5, "bund": 5, "technik": "normal"},
+          {"schritt": 16, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 17, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 19, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 22, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 24, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 25, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 27, "saite": 6, "bund": 0, "technik": "palm_mute"},
+          {"schritt": 30, "saite": 6, "bund": 5, "technik": "normal"},
+          {"schritt": 30, "saite": 5, "bund": 7, "technik": "normal"}
         ],
         "hinweis": "Der Bounce entsteht aus den Löchern, nicht aus den Tönen. Spiel die Pausen so genau wie die Anschläge — sonst wird aus dem Riff ein Brei."
       }
@@ -194,7 +104,7 @@
         "tuning": ["E1", "A1", "D2", "G2"],
         "saiten_reihenfolge": "4_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 170,
+        "bpm": 140,
         "aufloesung": 8,
         "takte": 2,
         "loop": true,
@@ -331,7 +241,7 @@
       "demonstration": {
         "typ": "pattern",
         "taktart": "4/4",
-        "bpm": 165,
+        "bpm": 180,
         "aufloesung": 8,
         "takte": 4,
         "loop": true,
@@ -375,7 +285,7 @@
             "Übe den Wechsel: eine Zeile normale Stimme oder Harsh-Ansatz, dann der Gang-Shout, dann zurück — der Shout darf die folgende Phrase nicht beschädigen."
           ],
           "steigerung": "Wenn du mit anderen üben kannst: Ruft die Parole zu zweit oder dritt und nehmt euch auf — das Ziel ist EIN gemeinsamer Schlag pro Silbe, nicht drei fast gleichzeitige.",
-          "selbstkontrolle": "Fühlt sich der Hals nach zehn Shouts neutral an? Sitzen alle Silben auf der Aufnahme exakt zusammen bzw. auf dem Klick? Heiserkeit oder Kratzen heißt: zu laut oder zu sehr aus dem Hals — leiser und zurück zu Schritt 2."
+          "selbstkontrolle": "Fühlt sich der Hals nach zehn Shouts neutral an? Sitzen alle Silben auf der Aufnahme exakt zusammen bzw. auf dem Klick? Heiserkeit oder Kratzen heißt: zu laut oder zu sehr aus dem Hals — aufhören, Stimme ruhen lassen und beim nächsten Mal leiser wieder bei Schritt 2 anfangen."
         }
       },
       "demonstration": {

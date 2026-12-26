@@ -73,7 +73,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Treibende, tight palm-gemutete Achtel auf der tiefen E-Saite mit chromatischen Ausflügen (G, F) — mit hartem Downpicking gespielt. Der Motor des Thrash; den Galopp („da-da-dumm“) legst du später über dieselben Töne."
+        "de": "Treibende, tight palm-gemutete Achtel auf der tiefen E-Saite mit chromatischen Ausflügen (G, F) — mit hartem Downpicking gespielt. Der Motor des Thrash; den Galopp („damm-da-da“) legst du später über dieselben Töne."
       }
     },
     {
@@ -189,7 +189,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Schnelles Tremolo-Picking mit chromatischen Halbtonrückungen auf der tiefen Saite (Drop D) — unheimlich und dicht. Sehr gleichmäßig und tight picken."
+        "de": "Schnelles Tremolo-Picking mit chromatischen Halbtonrückungen auf der tiefen Saite (Drop D) — unheimlich und dicht. Sehr gleichmäßig und tight picken. Das Raster zeigt die Melodie in Achteln; im Tremolo schlägst du jeden Ton doppelt an."
       }
     },
     {
@@ -305,7 +305,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Eine tremolo-gepickte Melodie auf der A-Saite, die über die Akkorde schwebt — Atmosphäre statt Wucht. Der Ton bleibt schneidend und dünn, nicht tief."
+        "de": "Eine tremolo-gepickte Melodie auf der A-Saite, die über die Akkorde schwebt — Atmosphäre statt Wucht. Der Ton bleibt schneidend und dünn, nicht tief. Das Raster zeigt die Melodie in Achteln; im Tremolo schlägst du jeden Ton doppelt an."
       }
     },
     {
@@ -376,7 +376,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Ein gebrochener Moll-Akkord, kalt und repetitiv über die mittleren Saiten getremolt — die „frostige“, melodische Seite des Black Metal jenseits des reinen Tremolo-Riffs."
+        "de": "Ein gebrochener Moll-Akkord, kalt und repetitiv über die mittleren Saiten gezupft — die „frostige“, melodische Seite des Black Metal jenseits des reinen Tremolo-Riffs."
       }
     },
     {
@@ -881,7 +881,7 @@
         ]
       },
       "hinweis": {
-        "de": "Die Hi-Hat hält stur den geraden Achtelpuls, während die Kick den Fünfer-Gruppen der Gitarre folgt (1, 6, 11, 14). Gerader Boden, wandernde Betonung."
+        "de": "Die Hi-Hat hält stur den geraden Achtelpuls, während die Kick den Paketen der Gitarre folgt (5+5+3+3, also Achtel 1, 6, 11 und 14). Gerader Boden, wandernde Betonung."
       }
     },
     {
@@ -1451,7 +1451,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Verzahnt die synkopierten Breakdown-Akzente exakt mit Kick und Gitarre — die Lücke ist Teil des Grooves, jeder Ton sitzt auf dem Schlag."
+        "de": "Verzahnt die synkopierten Breakdown-Akzente exakt mit Kick und Gitarre — die Lücke ist Teil des Grooves, und auch die Töne auf den Und-Zeiten sitzen genau."
       }
     },
     {
@@ -1931,7 +1931,7 @@
       "domaene": "schlagzeug",
       "typ": "drums",
       "titel": {
-        "de": "Death-Beat: Bomb Blast"
+        "de": "Death-Beat: Hammer Blast"
       },
       "bpm": 200,
       "spuren": {
@@ -1967,7 +1967,7 @@
         ]
       },
       "hinweis": {
-        "de": "Der Bomb Blast (Hammer Blast): Kick und Snare schlagen gleichzeitig auf jeder Achtel — eine dichte, wuchtige Wand statt der abwechselnden Schläge des traditionellen Blasts. Locker bleiben, sonst verkrampft der Unterarm."
+        "de": "Der Hammer Blast: Kick und Snare schlagen gleichzeitig auf jeder Achtel — eine dichte, wuchtige Wand statt der abwechselnden Schläge des traditionellen Blasts. Nicht verwechseln mit dem Bomb Blast, bei dem die Füße Sechzehntel unter der Snare durchlaufen. Locker bleiben, sonst verkrampft der Unterarm."
       }
     },
     {
@@ -2298,7 +2298,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Tremolo-gepickte Doppelgriffe in parallelen Quarten — offen und kalt statt warm, weil die Terz fehlt und der Klang sich nie nach Dur oder Moll auflöst. Der Ton bleibt dünn und hoch."
+        "de": "Tremolo-gepickte Doppelgriffe in parallelen Quarten — offen und kalt statt warm, weil die Terz fehlt und der Klang sich nie nach Dur oder Moll auflöst. Der Ton bleibt dünn und hoch. Das Raster zeigt die Folge in Achteln; im Tremolo schlägst du jeden Doppelgriff doppelt an."
       }
     },
     {
@@ -2595,7 +2595,7 @@
         []
       ],
       "hinweis": {
-        "de": "Verzahnt sich exakt mit den Mosh-Chugs von Gitarre und Kick — satt, direkt, jeder Ton sitzt auf dem Schlag. Die Lücke ist Teil des Grooves (Drop D)."
+        "de": "Verzahnt sich exakt mit den Mosh-Chugs von Gitarre und Kick: Eins, Zwei-und, Drei-und — satt und direkt. Die Lücke ist Teil des Grooves (Drop D)."
       }
     },
     {
@@ -2666,7 +2666,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Eine melodische, getremolte Linie auf den hohen Saiten über den Chugs — der melodische Kontrast zum harten Breakdown. Sauber und singend, nicht gehetzt."
+        "de": "Eine melodische, getremolte Linie auf den hohen Saiten über den Chugs — der melodische Kontrast zum harten Breakdown. Sauber und singend, nicht gehetzt. Das Raster zeigt die Melodie in Achteln; im Tremolo schlägst du jeden Ton doppelt an."
       }
     },
     {
@@ -2986,7 +2986,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Getremoltes Pedal auf der sehr tiefen Saite mit Tritonus-Stößen (b5) vor dem Breakdown — dicht und bedrohlich. Gleichmäßig picken, sauber dämpfen (Drop C)."
+        "de": "Getremoltes Pedal auf der sehr tiefen Saite mit Tritonus-Stößen (b5) vor dem Breakdown — dicht und bedrohlich. Gleichmäßig picken, sauber dämpfen (Drop C). Das Raster zeigt die Folge in Achteln; im Tremolo schlägst du jeden Ton doppelt an."
       }
     },
     {
@@ -3176,7 +3176,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Ein rasendes Tremolo-Riff bei extremem Tempo — roh und chaotisch, aber tight. Nur in kurzen Blöcken üben, Lockerheit vor Kraft, Gehörschutz."
+        "de": "Ein rasendes Tremolo-Riff bei extremem Tempo — roh und chaotisch, aber tight. Das Raster zeigt die Folge in Achteln; im Tremolo schlägst du jeden Ton doppelt an. Nur in kurzen Blöcken üben, Lockerheit vor Kraft, Gehörschutz."
       }
     },
     {
@@ -3631,7 +3631,7 @@
         []
       ],
       "hinweis": {
-        "de": "Sehr wenige, lang gehaltene Grundtöne, die aufschwellen und tragen — der Bass baut Spannung über Zeit, nicht über Noten. Voll ausklingen lassen (Drop D)."
+        "de": "Sehr wenige, lang gehaltene Grundtöne. Das Anschwellen machst du mit Volume-Pedal oder Volumenregler: zugedreht anschlagen, dann langsam aufdrehen. Der Bass baut Spannung über Zeit, nicht über Noten. Voll ausklingen lassen (Drop D)."
       }
     },
     {
@@ -3640,7 +3640,7 @@
       "domaene": "gitarre",
       "typ": "tab",
       "titel": {
-        "de": "Crust-Riff: Zwei-Akkord-Säge"
+        "de": "Crust-Riff: Drei-Akkord-Säge"
       },
       "stimmung": [
         "D2",
@@ -3789,7 +3789,7 @@
         ]
       },
       "hinweis": {
-        "de": "Der D-Beat als Motor des Crust: Kick auf der Eins, dem Und der Zwei und der Drei, Snare auf 2 und 4. Darüber rauscht offenes Becken statt einer geschlossenen Hi-Hat. Über Minuten gleich laut halten, Schultern unten."
+        "de": "Der D-Beat als Motor des Crust: Kick auf der Eins, dem Und der Zwei und der Drei, Snare auf 2 und 4. Live rauscht darüber oft ein offenes Becken (Crash oder halboffene Hi-Hat) statt der geschlossenen Hi-Hat aus dem Raster. Über Minuten gleich laut halten, Schultern unten."
       }
     },
     {
@@ -5499,7 +5499,7 @@
         ]
       ],
       "hinweis": {
-        "de": "Sieben Achtel, gefühlt als 2+2+3, mit einer echten Pause mitten im Muster. Die Pause zählt mit, und der Ton danach sitzt exakt. Zuerst die Gruppen laut sprechen, dann spielen."
+        "de": "Sieben Achtel, gefühlt als 2+2+3, mit zwei echten Pausen auf der dritten und sechsten Achtel. Die Pausen zählen mit, und der Ton danach sitzt exakt. Zuerst die Gruppen laut sprechen, dann spielen."
       }
     },
     {
@@ -5751,7 +5751,7 @@
         ]
       },
       "hinweis": {
-        "de": "Kick auf die Anfänge der Gruppen, Snare ans Ende der Zweier- und der Dreiergruppe. Die Hi-Hat läuft in geraden Achteln weiter. So pulsiert der ungerade Takt, statt zu stolpern."
+        "de": "Kick auf die Eins und auf den Anfang der Dreiergruppe, Snare auf den Anfang der zweiten Zweiergruppe und auf die letzte Achtel. Die Hi-Hat läuft in geraden Achteln weiter. So pulsiert der ungerade Takt, statt zu stolpern."
       }
     },
     {
