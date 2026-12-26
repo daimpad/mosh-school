@@ -194,6 +194,7 @@ export function renderWerkzeugTab(el, daten) {
       <section class="abschnitt">
         <h2 class="abschnitt-titel">${esc(t('wz_tab_eingabe'))}</h2>
         <p class="leise">${esc(t('wz_tab_hinweis'))}</p>
+        <p><a class="chip" href="#/werkzeug/noten"><i class="fa-solid fa-music" aria-hidden="true"></i> ${esc(t('wz_tab_zu_noten'))}</a></p>
         <label class="nur-sr" for="tab-text">${esc(t('wz_tab_eingabe'))}</label>
         <textarea id="tab-text" class="tab-eingabe" rows="8" spellcheck="false">${esc(aktuellerText())}</textarea>
         <p class="leise tab-befund" role="status">${esc(

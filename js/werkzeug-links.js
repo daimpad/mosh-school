@@ -142,6 +142,7 @@ const WERKZEUG_META = {
   struktur: { route: '#/werkzeug/struktur', labelKey: 'wz_struktur_titel' },
   recorder: { route: '#/werkzeug/recorder', labelKey: 'wz_recorder_titel' },
   griffbrett: { route: '#/werkzeug/griffbrett', labelKey: 'wz_griffbrett_titel' },
+  noten: { route: '#/werkzeug/noten', labelKey: 'wz_noten_titel' },
   mehrspur: { route: '#/werkzeug/mehrspur', labelKey: 'wz_mehrspur_titel' },
   explorer: { route: '#/werkzeug/explorer', labelKey: 'wz_explorer_titel' },
   landkarte: { route: '#/werkzeug/landkarte', labelKey: 'wz_landkarte_titel' },

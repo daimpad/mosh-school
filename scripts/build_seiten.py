@@ -363,6 +363,7 @@ WERKZEUG_META = {
     'struktur': ('#/werkzeug/struktur', 'wz_struktur_titel'),
     'recorder': ('#/werkzeug/recorder', 'wz_recorder_titel'),
     'griffbrett': ('#/werkzeug/griffbrett', 'wz_griffbrett_titel'),
+    'noten': ('#/werkzeug/noten', 'wz_noten_titel'),
     'mehrspur': ('#/werkzeug/mehrspur', 'wz_mehrspur_titel'),
     'explorer': ('#/werkzeug/explorer', 'wz_explorer_titel'),
     'landkarte': ('#/werkzeug/landkarte', 'wz_landkarte_titel'),

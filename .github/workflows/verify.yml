@@ -127,6 +127,12 @@ jobs:
       - name: Tonhoehen-Erkennung ueber den Stimmungs-Pool
         run: node scripts/pruefe_tonhoehe.mjs
 
+      # Zeitplan des Noten-Werkzeugs (Wiederholungen, Tempowechsel, Spielweisen,
+      # Schlagzeug-Zuordnung). Faengt auch ein alphaTab-Update ab, das sich
+      # anders verhaelt.
+      - name: Zeitplan des Noten-Werkzeugs
+        run: node scripts/pruefe_partitur.mjs
+
       # lift.py und build_index.py sind Generatoren mit eingecheckter Ausgabe.
       # Laufen sie hier und aendern etwas, wurden sie vor dem Commit vergessen.
       # images/bg/bilder.json ist hier bewusst NICHT dabei: Diese Datei gehoert
