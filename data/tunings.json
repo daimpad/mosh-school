@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "hinweis": "Datenquelle des Stimmungs-Werkzeugs (js/ansichten/stimmungen.js): kuratierte Metal-Tunings mit Genre-Zuordnung (stil-Vokabular) und Saitenstärke-Empfehlung. Notennamen wissenschaftlich (A4 = 440 Hz); die Ansicht errechnet die Frequenzen selbst. Sichtbare Namen stehen in labels/de.json unter vokabeln.stimmung."
+    "hinweis": "Datenquelle des Stimmungs-Werkzeugs (js/ansichten/stimmungen.js): kuratierte Metal-Tunings mit Genre-Zuordnung (stil-Vokabular) und Saitenstärke-Empfehlung. Notennamen wissenschaftlich (A4 = 440 Hz); die Ansicht errechnet die Frequenzen selbst. Sichtbare Namen stehen in labels/de.json unter vokabeln.stimmung. Intervalle, Akkorde und Skalen liest auch das Griffbrett (js/griffbrett.js); optional nennt `stufen` je Halbton die Stufe, wo sie von der üblichen abweicht (Ganzton: #4 statt b5)."
   },
   "stimmungen": [
     {
@@ -1114,6 +1114,12 @@
         6,
         9
       ],
+      "stufen": [
+        "1",
+        "b3",
+        "b5",
+        "bb7"
+      ],
       "hinweis": {
         "de": "Drei gestapelte kleine Terzen — maximal instabil und unheimlich. Das neoklassische/Death-Metal-Spannungswerkzeug."
       },
@@ -1339,6 +1345,15 @@
         8,
         10,
         12
+      ],
+      "stufen": [
+        "1",
+        "2",
+        "3",
+        "#4",
+        "#5",
+        "b7",
+        "1"
       ],
       "hinweis": {
         "de": "Nur Ganztöne — schwebend und tonal haltlos. Erzeugt Desorientierung, gern in dissonantem/technischem Metal."

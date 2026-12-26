@@ -108,6 +108,7 @@ export function renderLernen(el, daten) {
         titel: t('hub_lernen_wissen'),
         kacheln: [
           kachel({ href: '#/werkzeug/explorer', hue: 'pf-teal', icon: 'fa-microchip', titel: t('wz_explorer_titel'), text: t('wz_explorer_kurz') }),
+          kachel({ href: '#/werkzeug/griffbrett', hue: 'pf-teal', icon: 'fa-guitar', titel: t('wz_griffbrett_titel'), text: t('wz_griffbrett_kurz') }),
           kachel({ href: '#/koennenscheck', hue: 'pf-teal', icon: 'fa-flag-checkered', titel: t('nav_koennenscheck'), text: t('koennenscheck_untertitel') }),
           kachel({ href: '#/brand-alert', hue: 'pf-magenta', icon: 'fa-triangle-exclamation', titel: t('nav_brand_alert'), text: t('ba_untertitel') }),
           kachel({ href: '#/pfad/themen/kontext', hue: 'pf-sky', icon: 'fa-people-group', titel: t('nav_kontext'), text: t('kontext_untertitel') }),
@@ -135,6 +136,7 @@ export function renderUeben(el, daten) {
         kacheln: [
           kachel({ href: '#/werkzeug/metronom', hue: 'pf-teal', icon: 'fa-stopwatch', titel: t('wz_metronom_titel'), text: t('wz_metronom_kurz') }),
           kachel({ href: '#/werkzeug/stimmgeraet', hue: 'pf-teal', icon: 'fa-wave-square', titel: t('wz_stimmgeraet_titel'), text: t('wz_stimmgeraet_kurz') }),
+          kachel({ href: '#/werkzeug/griffbrett', hue: 'pf-teal', icon: 'fa-guitar', titel: t('wz_griffbrett_titel'), text: t('wz_griffbrett_kurz') }),
           kachel({ href: '#/werkzeug/loops', hue: 'pf-teal', icon: 'fa-drum', titel: t('wz_loops_titel'), text: t('wz_loops_kurz') }),
           kachel({ href: '#/patterns', hue: 'pf-indigo', icon: 'fa-repeat', titel: t('nav_patterns'), text: t('pattern_untertitel') }),
         ].join(''),

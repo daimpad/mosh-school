@@ -111,6 +111,11 @@ const SHELL = [
   'js/ansichten/zerrtypen.js',
   'js/ansichten/werkzeug-zerrlabor.js',
   'js/ansichten/werkzeug-tab.js',
+  'js/ansichten/werkzeug-griffbrett.js',
+  'js/griffbrett.js',
+  // Zeichnet das Griffbrett; wird per import() erst im Werkzeug geholt, muss
+  // aber offline da sein (vendor/fretzee/HERKUNFT.md).
+  'vendor/fretzee/fretzee.js',
   'js/ansichten/songs.js',
   'js/ansichten/shows.js',
   'js/ansichten/shows-editor.js',
