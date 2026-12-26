@@ -421,70 +421,18 @@
         "takte": 4,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 2,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 4,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 4,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 8,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 10,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 12,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 14,
-            "saite": 4,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 16,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal",
-            "betonung": 1
-          },
-          {
-            "schritt": 24,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal",
-            "betonung": 1
-          }
+          {"schritt": 0, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 2, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 4, "saite": 4, "bund": 3, "technik": "normal"},
+          {"schritt": 6, "saite": 4, "bund": 5, "technik": "normal"},
+          {"schritt": 8, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 10, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 12, "saite": 4, "bund": 3, "technik": "normal"},
+          {"schritt": 14, "saite": 4, "bund": 5, "technik": "normal"},
+          {"schritt": 16, "saite": 4, "bund": 0, "technik": "normal", "betonung": 1},
+          {"schritt": 24, "saite": 4, "bund": 0, "technik": "normal", "betonung": 1}
         ],
-        "hinweis": "Takt 1 und 2 verdoppelt der Bass die Gitarre Ton für Ton. Takt 3 und 4 hält er nur die Grundtöne. Dieselbe Stelle, zwei Rollen — hört, was die Verdopplung dem Part gibt und was sie ihm nimmt."
+        "hinweis": "Takt 1 und 2 verdoppelt der Bass die Gitarre Ton für Ton. Takt 3 und 4 hält er nur den Grundton E. Dieselbe Stelle, zwei Rollen — hört, was die Verdopplung dem Part gibt und was sie ihm nimmt."
       }
     },
     {

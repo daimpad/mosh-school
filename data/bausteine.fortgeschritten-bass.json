@@ -1225,66 +1225,16 @@
         "takte": 2,
         "loop": true,
         "events": [
-          {
-            "schritt": 0,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 2,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 4,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 6,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 8,
-            "saite": 4,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 10,
-            "saite": 4,
-            "bund": 3,
-            "technik": "normal"
-          },
-          {
-            "schritt": 12,
-            "saite": 4,
-            "bund": 5,
-            "technik": "normal"
-          },
-          {
-            "schritt": 13,
-            "saite": 4,
-            "bund": 7,
-            "technik": "normal"
-          },
-          {
-            "schritt": 14,
-            "saite": 3,
-            "bund": 0,
-            "technik": "normal"
-          },
-          {
-            "schritt": 15,
-            "saite": 3,
-            "bund": 2,
-            "technik": "normal"
-          }
+          {"schritt": 0, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 2, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 4, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 6, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 8, "saite": 4, "bund": 0, "technik": "normal"},
+          {"schritt": 10, "saite": 4, "bund": 3, "technik": "normal"},
+          {"schritt": 12, "saite": 4, "bund": 5, "technik": "normal"},
+          {"schritt": 13, "saite": 4, "bund": 7, "technik": "normal"},
+          {"schritt": 14, "saite": 3, "bund": 3, "technik": "normal"},
+          {"schritt": 15, "saite": 3, "bund": 5, "technik": "normal"}
         ],
         "hinweis": "Takt 1 hält den Grundton, Takt 2 läuft hinauf zum Zielton des nächsten Teils. Ein Fill ist kein Solo — es zeigt an, wohin es geht."
       }
@@ -1326,7 +1276,7 @@
             "Begleite ihn nacheinander mit durchgehendem Strom, mit Half-Time-Grundtönen und — wenn machbar — mit einzelnen Kicks.",
             "Vergleich, welche Variante bei diesem Tempo stabil bleibt und am meisten Druck erzeugt."
           ],
-          "steigerung": "Innerhalb einer Passage kontrolliert zwischen zwei Strategien wechseln, ohne das Timing zu verlieren. Brennen oder Ziehen in Handgelenk, Unterarm oder Schienbein heißt Pause — nicht durchbeißen; kommt es wieder, lass es ärztlich abklären.",
+          "steigerung": "Innerhalb einer Passage kontrolliert zwischen zwei Strategien wechseln, ohne das Timing zu verlieren. Brennen oder Ziehen in Fingern, Handgelenk oder Unterarm heißt Pause — nicht durchbeißen; kommt es wieder, lass es ärztlich abklären.",
           "selbstkontrolle": "Jede Variante läuft stabil im Timing; der Wechsel zwischen ihnen ist eine bewusste, saubere Entscheidung."
         }
       },

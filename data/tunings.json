@@ -791,7 +791,7 @@
         1
       ],
       "hinweis": {
-        "de": "Maximale Reibung — der Halbton direkt über dem Grundton. Das Gründungsintervall von Black Metal und Doom."
+        "de": "Maximale Reibung — der Halbton direkt über dem Grundton. Der Kern der phrygischen Farbe, allgegenwärtig in Black und Death Metal."
       },
       "genres": [
         "black_metal",
@@ -873,7 +873,8 @@
         "black_metal",
         "death_metal",
         "thrash",
-        "deathcore"
+        "deathcore",
+        "doom"
       ]
     },
     {

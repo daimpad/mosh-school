@@ -531,7 +531,7 @@ def _ghost():
     n = 16
     t = raster(n) + [X(14, 30, 4), C(14, 60, 5, 2), C(14, 90, 5, fill=True)]
     t += [X(spalte(i, n), 30, 4) for i in range(0, 16, 2)]
-    for i in (2, 4, 8, 10, 12, 14):
+    for i in (4, 7, 9, 12, 15):
         t.append(C(spalte(i, n), 60, 7, 3) if i in (4, 12) else C(spalte(i, n), 60, 3, 1.5))
     t += [C(spalte(i, n), 90, 6, fill=True) for i in (0, 6, 8)]
     return t
@@ -729,13 +729,13 @@ S["bass_akkordspiel"] = _akkord()
 # Fill zum nächsten Teil (Tonhöhe über der Zeit): Takt 1 hält den Grundton,
 # Takt 2 läuft hinauf (Bund 3, 5, 7, A-Saite leer und 2) und landet auf der Eins.
 def _fill():
-    folge = [(0, 0), (2, 0), (4, 0), (6, 0), (8, 0), (10, 3), (12, 5), (13, 7), (14, 5), (15, 7)]
-    y = lambda h: 96 - 8 * h
+    folge = [(0, 0), (2, 0), (4, 0), (6, 0), (8, 0), (10, 3), (12, 5), (13, 7), (14, 8), (15, 10)]
+    y = lambda h: 98 - 6.4 * h
     t = raster(16) + [L(X1, 20, X1, 108, 2.5)]
     pts = [(spalte(s, 16), y(h)) for s, h in folge]
     t += [C(x, yy, 5.5, fill=True) for x, yy in pts]
     t += [P("M" + " L".join(f"{x:.1f},{yy:.1f}" for x, yy in pts[4:]), 1.6)]
-    t += [PD(f"M{pts[-1][0]:.1f},{pts[-1][1]:.1f} L{X1 - 9:.1f},{pts[-1][1]:.1f}", 1.6), C(X1, pts[-1][1], 8, 2.5)]
+    t += [C(X1, y(12), 6.5, 2.5)]
     return t
 S["bass_fills_uebergaenge"] = _fill()
 

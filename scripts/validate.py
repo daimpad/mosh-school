@@ -185,6 +185,11 @@ def pruefe_tempo(bid, b, fehler):
     if 'puls' in tempo and tempo['puls'] not in TEMPO_PULSE:
         fehler.append(f'{bid}: tempo.puls "{tempo["puls"]}" ungültig ({"|".join(sorted(TEMPO_PULSE))})')
     unten, oben = sorted((tempo['start'], tempo['ziel']))
+    # Das Hörbeispiel darf nicht schneller (oder langsamer) laufen als die Übung,
+    # die es vormacht — vorher lagen 19 Demos daneben, meist über dem Zieltempo.
+    demo_bpm = (b.get('demonstration') or {}).get('bpm')
+    if demo_bpm is not None and not unten <= demo_bpm <= oben:
+        fehler.append(f'{bid}: Hörbeispiel läuft mit {demo_bpm} BPM, tempo sagt {tempo["start"]}–{tempo["ziel"]}')
     text = json.dumps((b.get('uebungsteil') or {}).get('de') or {}, ensure_ascii=False)
     for m in TEXT_BPM.finditer(text):
         for zahl in (int(z) for z in m.groups() if z):
@@ -238,6 +243,12 @@ def pruefe_demonstration(bid, demo, fehler):
                 elif isinstance(schritte, list) and any(b and not s for b, s in zip(bet, schritte)):
                     fehler.append(f'{bid}: demonstration-betonung setzt einen Wert auf eine Pause')
     elif typ == 'tab':
+        # `klang: "clean"` (optional): ohne das Feld spielt die Demo verzerrt.
+        if 'klang' in demo and (demo['klang'] != 'clean' or demo.get('instrument') != 'gitarre'):
+            fehler.append(f'{bid}: demonstration-klang "{demo["klang"]}" — erlaubt nur "clean" an einem Gitarren-Tab')
+        # Ohne das Feld steht die tiefste Saite im Raster oben — verkehrt herum.
+        if not re.fullmatch(r'\d_ist_tiefste', demo.get('saiten_reihenfolge') or ''):
+            fehler.append(f'{bid}: demonstration(tab) ohne saiten_reihenfolge ("6_ist_tiefste"/"4_ist_tiefste")')
         events = demo.get('events')
         if not isinstance(events, list) or not events:
             fehler.append(f'{bid}: demonstration(tab) ohne events')

@@ -36,8 +36,8 @@
   "hash": "3b8142df7a1ecb42"
  },
  "baustein/anschlaghand_grundlagen/": {
-  "datum": "2026-10-20",
-  "hash": "0ddfccf0d27f2bef"
+  "datum": "2026-12-26",
+  "hash": "70a66c347b68e674"
  },
  "baustein/anschlagpunkt_ton/": {
   "datum": "2026-10-20",
@@ -84,12 +84,12 @@
   "hash": "91b2945188c08c40"
  },
  "baustein/aufwaermen_routine_stimme/": {
-  "datum": "2026-10-20",
-  "hash": "1165a281ea94718a"
+  "datum": "2026-12-26",
+  "hash": "2119db4456835619"
  },
  "baustein/aufwaermen_stimmgesundheit/": {
-  "datum": "2026-10-20",
-  "hash": "de2a89affc4f6e07"
+  "datum": "2026-12-26",
+  "hash": "019a70ab9dfc4047"
  },
  "baustein/awareness_strukturen/": {
   "datum": "2026-10-20",
@@ -164,8 +164,8 @@
   "hash": "edf92b0995698398"
  },
  "baustein/bass_blast_begleitung/": {
-  "datum": "2026-10-20",
-  "hash": "9c8689cd6f0c1f37"
+  "datum": "2026-12-26",
+  "hash": "b8ba3392f8414167"
  },
  "baustein/bass_buehnenpraesenz/": {
   "datum": "2026-10-20",
@@ -248,8 +248,8 @@
   "hash": "03efe8a8e4a9535a"
  },
  "baustein/bass_slides_legato/": {
-  "datum": "2026-10-20",
-  "hash": "fca3c3b20237044f"
+  "datum": "2026-12-26",
+  "hash": "b2f2cd2cab39a287"
  },
  "baustein/bass_synkopen/": {
   "datum": "2026-10-20",
@@ -288,8 +288,8 @@
   "hash": "400dc02b619d203d"
  },
  "baustein/becken_detail/": {
-  "datum": "2026-10-20",
-  "hash": "0f6dfa15f8998e62"
+  "datum": "2026-12-26",
+  "hash": "2178ccc901c2fa2c"
  },
  "baustein/becken_typen/": {
   "datum": "2026-10-20",
@@ -360,12 +360,12 @@
   "hash": "67203b0a71c5b28b"
  },
  "baustein/box_grundlagen/": {
-  "datum": "2026-10-20",
-  "hash": "8c85933897bea69d"
+  "datum": "2026-12-26",
+  "hash": "46de1e6d8812e47d"
  },
  "baustein/brand_alert/": {
-  "datum": "2026-10-20",
-  "hash": "7850151e8fac8b37"
+  "datum": "2026-12-26",
+  "hash": "a95b84a32b53bbd8"
  },
  "baustein/buehne_aufstellung_show/": {
   "datum": "2026-10-20",
@@ -464,8 +464,8 @@
   "hash": "46e5cafff353c70b"
  },
  "baustein/death_gear_stimmung/": {
-  "datum": "2026-10-20",
-  "hash": "c67b25493d06db4d"
+  "datum": "2026-12-26",
+  "hash": "882c58b6f3ae7f49"
  },
  "baustein/death_growl_tiefe/": {
   "datum": "2026-10-20",
@@ -492,8 +492,8 @@
   "hash": "b43121e8b390e841"
  },
  "baustein/deathcore_breakdown_wucht/": {
-  "datum": "2026-10-20",
-  "hash": "68aaafc97b2642bb"
+  "datum": "2026-12-26",
+  "hash": "1850afce57c1f7ff"
  },
  "baustein/deathcore_downtempo/": {
   "datum": "2026-10-20",
@@ -508,8 +508,8 @@
   "hash": "12d07f6dd95f5cd1"
  },
  "baustein/deathcore_gravity_blast/": {
-  "datum": "2026-10-20",
-  "hash": "b6957e15d88076cd"
+  "datum": "2026-12-26",
+  "hash": "346861a417574c96"
  },
  "baustein/deathcore_gutturals_squeals/": {
   "datum": "2026-10-20",
@@ -576,8 +576,8 @@
   "hash": "0b698c926edd5767"
  },
  "baustein/djent_gitarre_pocket/": {
-  "datum": "2026-10-20",
-  "hash": "0878d8ed79d30149"
+  "datum": "2026-12-26",
+  "hash": "38619d0cff3de26a"
  },
  "baustein/djent_koerper_praezision/": {
   "datum": "2026-10-20",
@@ -644,8 +644,8 @@
   "hash": "4334c968478b9f32"
  },
  "baustein/doom_sustain_feedback/": {
-  "datum": "2026-10-20",
-  "hash": "a9ea41cc6504098e"
+  "datum": "2026-12-26",
+  "hash": "f5ee749ed78f8cd8"
  },
  "baustein/doom_vocals_getragen/": {
   "datum": "2026-10-20",
@@ -660,8 +660,8 @@
   "hash": "684103504022bbea"
  },
  "baustein/double_bass_extremtempo/": {
-  "datum": "2026-10-20",
-  "hash": "3d51a3513b479766"
+  "datum": "2026-12-26",
+  "hash": "98a34896bc3ca935"
  },
  "baustein/double_bass_patterns/": {
   "datum": "2026-10-20",
@@ -864,12 +864,12 @@
   "hash": "8889e44a75204e70"
  },
  "baustein/erstes_konzert_besuchen/": {
-  "datum": "2026-10-20",
-  "hash": "daf1c7f57e523ce6"
+  "datum": "2026-12-26",
+  "hash": "308910a50ae754ba"
  },
  "baustein/erweiterte_harmonik/": {
-  "datum": "2026-10-20",
-  "hash": "3caf516aa171fae0"
+  "datum": "2026-12-26",
+  "hash": "4e3f511cf28361d5"
  },
  "baustein/experiment_dokumentieren/": {
   "datum": "2026-10-20",
@@ -880,8 +880,8 @@
   "hash": "da8e89f5e979e381"
  },
  "baustein/false_cord_ansatz/": {
-  "datum": "2026-10-20",
-  "hash": "59a44e36ae378919"
+  "datum": "2026-12-26",
+  "hash": "8ffec3935d344c80"
  },
  "baustein/feedback_als_instrument/": {
   "datum": "2026-10-20",
@@ -900,12 +900,12 @@
   "hash": "29be4bfdc95520bd"
  },
  "baustein/felle_grundlagen/": {
-  "datum": "2026-10-20",
-  "hash": "65d232887a1035be"
+  "datum": "2026-12-26",
+  "hash": "6f1c97c4ae28a692"
  },
  "baustein/felle_sound_genre/": {
-  "datum": "2026-10-20",
-  "hash": "a077446de05f4f7b"
+  "datum": "2026-12-26",
+  "hash": "dd0791b578f8cfb0"
  },
  "baustein/felle_stimmung/": {
   "datum": "2026-10-20",
@@ -996,8 +996,8 @@
   "hash": "54db3d5757ea9e14"
  },
  "baustein/genrekunde_extreme_familie/": {
-  "datum": "2026-10-20",
-  "hash": "05b253f1beb25dcb"
+  "datum": "2026-12-26",
+  "hash": "e009ed064d06bc81"
  },
  "baustein/genres_als_werkzeug/": {
   "datum": "2026-10-20",
@@ -1072,8 +1072,8 @@
   "hash": "6a5c2c3dade8ebe6"
  },
  "baustein/grind_vocals_extrem/": {
-  "datum": "2026-10-20",
-  "hash": "430b9c234d59624c"
+  "datum": "2026-12-26",
+  "hash": "2d03b67f242f1fdd"
  },
  "baustein/grind_vocals_wechsel/": {
   "datum": "2026-10-20",
@@ -1124,8 +1124,8 @@
   "hash": "b241b3a82cf3b1b1"
  },
  "baustein/hardcore_gangshouts/": {
-  "datum": "2026-10-20",
-  "hash": "5440d7747926f139"
+  "datum": "2026-12-26",
+  "hash": "39a535282a6240e6"
  },
  "baustein/hardcore_groove_bounce/": {
   "datum": "2026-10-20",
@@ -1192,12 +1192,12 @@
   "hash": "97dadfb5dcdd7c6f"
  },
  "baustein/headbangen_nacken/": {
-  "datum": "2026-10-20",
-  "hash": "a51adbff6e66350b"
+  "datum": "2026-12-26",
+  "hash": "b6d3d1984673a6ad"
  },
  "baustein/herta_verzierungen/": {
-  "datum": "2026-10-20",
-  "hash": "00575735c6164ce8"
+  "datum": "2026-12-26",
+  "hash": "bbe5076780065af1"
  },
  "baustein/holz_und_resonanz/": {
   "datum": "2026-10-20",
@@ -1212,8 +1212,8 @@
   "hash": "f2f0335a70d77db4"
  },
  "baustein/kessel_material_groesse/": {
-  "datum": "2026-10-20",
-  "hash": "c460a32189e6d33f"
+  "datum": "2026-12-26",
+  "hash": "c3475aa5e70e9183"
  },
  "baustein/kit_ergonomie/": {
   "datum": "2026-10-20",
@@ -1284,8 +1284,8 @@
   "hash": "b8b92c4580c8f09d"
  },
  "baustein/konzert_selbst_organisieren/": {
-  "datum": "2026-10-20",
-  "hash": "0ebaab7716cc199f"
+  "datum": "2026-12-26",
+  "hash": "e0165468c9626284"
  },
  "baustein/koordination/": {
   "datum": "2026-10-20",
@@ -1348,8 +1348,8 @@
   "hash": "a137d6b4fdc55850"
  },
  "baustein/metalcore_drums_feelwechsel/": {
-  "datum": "2026-10-20",
-  "hash": "dbe8baff659e0531"
+  "datum": "2026-12-26",
+  "hash": "783c70e7a1366b62"
  },
  "baustein/metalcore_groove/": {
   "datum": "2026-10-20",
@@ -1376,8 +1376,8 @@
   "hash": "8fcb2112a17a131c"
  },
  "baustein/metalcore_vocals_refrain/": {
-  "datum": "2026-10-20",
-  "hash": "3f3a5af36a8ca0ae"
+  "datum": "2026-12-26",
+  "hash": "3269f4ac9d02adf9"
  },
  "baustein/metrische_modulation/": {
   "datum": "2026-10-20",
@@ -1460,8 +1460,8 @@
   "hash": "b25d3a38c39818fc"
  },
  "baustein/noise_management/": {
-  "datum": "2026-10-20",
-  "hash": "fcd4b891e0256bf0"
+  "datum": "2026-12-26",
+  "hash": "8d31596dc9d494fb"
  },
  "baustein/noise_tunings/": {
   "datum": "2026-10-20",
@@ -1500,8 +1500,8 @@
   "hash": "c44723ea4aa874d7"
  },
  "baustein/pickup_hoehe_einstellen/": {
-  "datum": "2026-10-20",
-  "hash": "182a0c633cb54df2"
+  "datum": "2026-12-26",
+  "hash": "e7e62b57e2692c3e"
  },
  "baustein/pinch_harmonics/": {
   "datum": "2026-10-20",
@@ -1512,8 +1512,8 @@
   "hash": "e9cda3be790aa0a4"
  },
  "baustein/pit_sicherheit/": {
-  "datum": "2026-10-20",
-  "hash": "7e9b34db44eb0f37"
+  "datum": "2026-12-26",
+  "hash": "1cfc8d9b8e4fa8d1"
  },
  "baustein/plateau_ueberwinden/": {
   "datum": "2026-10-20",
@@ -1536,8 +1536,8 @@
   "hash": "2a1e82d7f9329cc5"
  },
  "baustein/polyrhythmik_theorie/": {
-  "datum": "2026-10-20",
-  "hash": "b27d7fe92d2ad92d"
+  "datum": "2026-12-26",
+  "hash": "ea246f52a972efa8"
  },
  "baustein/postmetal_drums_crescendo/": {
   "datum": "2026-10-20",
@@ -1700,8 +1700,8 @@
   "hash": "5fa754cad0c62af4"
  },
  "baustein/sattel_typen/": {
-  "datum": "2026-10-20",
-  "hash": "32eae993c2338d31"
+  "datum": "2026-12-26",
+  "hash": "43ce9c34629e3708"
  },
  "baustein/schlaf_regeneration/": {
   "datum": "2026-10-20",
@@ -1744,16 +1744,16 @@
   "hash": "dae514658ed11a8a"
  },
  "baustein/show_lautstaerke_gehoer/": {
-  "datum": "2026-10-20",
-  "hash": "54da516e0110ced9"
+  "datum": "2026-12-26",
+  "hash": "d2462cd6bbb903c6"
  },
  "baustein/signal_aufnehmen/": {
   "datum": "2026-10-20",
   "hash": "d889242583ed7b9c"
  },
  "baustein/signalkette_grundlagen/": {
-  "datum": "2026-10-20",
-  "hash": "cd5609018ae38ab3"
+  "datum": "2026-12-26",
+  "hash": "63df3e5da1d059c2"
  },
  "baustein/skank_beat/": {
   "datum": "2026-10-20",
@@ -1768,8 +1768,8 @@
   "hash": "6f1941227846f0fe"
  },
  "baustein/sludge_drums_hinterm_beat/": {
-  "datum": "2026-10-20",
-  "hash": "247bb40f1549d3e4"
+  "datum": "2026-12-26",
+  "hash": "c25f660f1ea2d409"
  },
  "baustein/sludge_erstes_riff/": {
   "datum": "2026-10-20",
@@ -1812,8 +1812,8 @@
   "hash": "8ce0aba0043a2908"
  },
  "baustein/sound_death_wall/": {
-  "datum": "2026-10-20",
-  "hash": "02c9804706768754"
+  "datum": "2026-12-26",
+  "hash": "3600b19dfae7cebc"
  },
  "baustein/sound_thrash_attack/": {
   "datum": "2026-10-20",
@@ -1836,8 +1836,8 @@
   "hash": "c93cc97b24838515"
  },
  "baustein/stagediving_crowdsurfing/": {
-  "datum": "2026-10-20",
-  "hash": "5f50bfb6179cb694"
+  "datum": "2026-12-26",
+  "hash": "e28e991ca3cb81b8"
  },
  "baustein/steg_typen/": {
   "datum": "2026-10-20",
@@ -1852,8 +1852,8 @@
   "hash": "8f989416ea361749"
  },
  "baustein/stimme_schuetzen_alltag/": {
-  "datum": "2026-10-20",
-  "hash": "3da247974aa1d5c6"
+  "datum": "2026-12-26",
+  "hash": "9f0b13043671890d"
  },
  "baustein/stimmen_systematik/": {
   "datum": "2026-10-20",
@@ -1888,8 +1888,8 @@
   "hash": "7189c37a42eb3149"
  },
  "baustein/stoner_sound_gear/": {
-  "datum": "2026-10-20",
-  "hash": "cd00e330e8ada0ce"
+  "datum": "2026-12-26",
+  "hash": "41de13b46c1cfedf"
  },
  "baustein/string_skipping/": {
   "datum": "2026-10-20",
@@ -1900,8 +1900,8 @@
   "hash": "24f9fb0e53e26a37"
  },
  "baustein/sweep_ausbau/": {
-  "datum": "2026-10-20",
-  "hash": "555acfbba9ba4ac6"
+  "datum": "2026-12-26",
+  "hash": "4665a0f8d8e0b7d5"
  },
  "baustein/sweep_picking_einstieg/": {
   "datum": "2026-10-20",
@@ -1940,16 +1940,16 @@
   "hash": "2bc02bf1382015e0"
  },
  "baustein/thrash_bass_attack/": {
-  "datum": "2026-10-20",
-  "hash": "e3f62e4b75221a3e"
+  "datum": "2026-12-26",
+  "hash": "cbd6afa060923b16"
  },
  "baustein/thrash_downpicking_riff/": {
-  "datum": "2026-10-20",
-  "hash": "49c6fda87c165e09"
+  "datum": "2026-12-26",
+  "hash": "b51201ed2260de7b"
  },
  "baustein/thrash_koerper_unterarm/": {
-  "datum": "2026-10-20",
-  "hash": "670933bf8dab7cff"
+  "datum": "2026-12-26",
+  "hash": "f4e20499e6dfdf88"
  },
  "baustein/thrash_riffbau_kaskade/": {
   "datum": "2026-10-20",
@@ -2004,8 +2004,8 @@
   "hash": "7c4a6bf6652fb61e"
  },
  "baustein/transfer_riff_genrefarbe/": {
-  "datum": "2026-10-20",
-  "hash": "3cee09926f22aa9e"
+  "datum": "2026-12-26",
+  "hash": "6a47fa0bd59cd77c"
  },
  "baustein/transfer_vocals_genrefarbe/": {
   "datum": "2026-10-20",
@@ -2044,8 +2044,8 @@
   "hash": "40043f304d8badc3"
  },
  "baustein/tuning_landkarte/": {
-  "datum": "2026-10-20",
-  "hash": "260300dcf01fc12b"
+  "datum": "2026-12-26",
+  "hash": "5250356afc44710f"
  },
  "baustein/twinkly_arpeggien/": {
   "datum": "2026-10-20",
@@ -2072,8 +2072,8 @@
   "hash": "34d765e873423595"
  },
  "baustein/ueberlastung_praevention/": {
-  "datum": "2026-10-20",
-  "hash": "8f5d6af27e5f8b34"
+  "datum": "2026-12-26",
+  "hash": "7aa2212a418e4f6c"
  },
  "baustein/ueberlastung_vermeiden/": {
   "datum": "2026-10-20",
@@ -2128,8 +2128,8 @@
   "hash": "fd21b4266d51d841"
  },
  "baustein/vocals_live_monitoring/": {
-  "datum": "2026-10-20",
-  "hash": "8606bd636b731b2a"
+  "datum": "2026-12-26",
+  "hash": "8ae50422fcc40d2e"
  },
  "baustein/vocals_studio/": {
   "datum": "2026-10-20",
@@ -2232,68 +2232,68 @@
   "hash": "af02b70d0477f48f"
  },
  "pfad/stil/black_metal/": {
-  "datum": "2026-11-09",
-  "hash": "d03f16d120a6240f"
+  "datum": "2026-12-26",
+  "hash": "037be68c83b4576a"
  },
  "pfad/stil/crust/": {
-  "datum": "2026-11-09",
-  "hash": "1ee3d5d76c7261fc"
+  "datum": "2026-12-26",
+  "hash": "81ae388487f1a3ea"
  },
  "pfad/stil/death_metal/": {
-  "datum": "2026-11-09",
-  "hash": "fe3360b4593e9fb6"
+  "datum": "2026-12-26",
+  "hash": "0279131fc38ce932"
  },
  "pfad/stil/deathcore/": {
-  "datum": "2026-11-09",
-  "hash": "671616c6a26960d7"
+  "datum": "2026-12-26",
+  "hash": "a5b31ead01346e0b"
  },
  "pfad/stil/djent/": {
-  "datum": "2026-11-09",
-  "hash": "d170acbb5a119ce3"
+  "datum": "2026-12-26",
+  "hash": "f8b20f19463dad0e"
  },
  "pfad/stil/doom/": {
   "datum": "2026-11-09",
   "hash": "3504d90852b39f27"
  },
  "pfad/stil/grindcore/": {
-  "datum": "2026-11-09",
-  "hash": "47dc2e490415c92f"
+  "datum": "2026-12-26",
+  "hash": "31a9dd3df949e471"
  },
  "pfad/stil/hardcore/": {
-  "datum": "2026-11-09",
-  "hash": "962a3d058614a803"
+  "datum": "2026-12-26",
+  "hash": "4ff2ada5dc939406"
  },
  "pfad/stil/mathcore/": {
-  "datum": "2026-11-09",
-  "hash": "54dc1a9e94e62125"
+  "datum": "2026-12-26",
+  "hash": "9cc165e92c848935"
  },
  "pfad/stil/metalcore/": {
-  "datum": "2026-11-09",
-  "hash": "048f07ece3802766"
+  "datum": "2026-12-26",
+  "hash": "2f9c7a6dc5625a89"
  },
  "pfad/stil/noise_rock/": {
   "datum": "2026-11-09",
   "hash": "a0ecc12fe5ff8413"
  },
  "pfad/stil/powerviolence/": {
-  "datum": "2026-11-09",
-  "hash": "e8762e52cf21939f"
+  "datum": "2026-12-26",
+  "hash": "af9a6c807358e838"
  },
  "pfad/stil/screamo/": {
-  "datum": "2026-11-09",
-  "hash": "e474c6837cd28189"
+  "datum": "2026-12-26",
+  "hash": "fdda57860ebc177c"
  },
  "pfad/stil/sludge/": {
   "datum": "2026-11-09",
   "hash": "566edcae90c20e7c"
  },
  "pfad/stil/stoner_post/": {
-  "datum": "2026-11-09",
-  "hash": "a07311f7db11f08c"
+  "datum": "2026-12-26",
+  "hash": "1657db696bdefdd9"
  },
  "pfad/stil/thrash/": {
-  "datum": "2026-11-09",
-  "hash": "7d9637934587ec7a"
+  "datum": "2026-12-26",
+  "hash": "b7b37164c6024ac1"
  },
  "pfad/themen/": {
   "datum": "2026-10-20",

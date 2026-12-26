@@ -32,7 +32,7 @@
         "sound": "Tief gestimmte, tighte High-Gain-Gitarren, oft in Drop-Tunings; klar produziert für Wucht und Definition.",
         "vocals": "Zweistimmig im Prinzip: harsches Screaming/Growling in den harten Parts, cleaner Gesang im Refrain.",
         "struktur": "Strophe-Refrain-Logik mit eingebautem Breakdown als Höhepunkt; Melodie und Härte im Wechsel.",
-        "herkunft": "Ende der 1990er/2000er aus der Verschmelzung von Hardcore und Melodic Death (Göteborg); prägend u. a. Killswitch Engage, As I Lay Dying."
+        "herkunft": "Anfang der 1990er aus Hardcore mit Metal-Riffs (Integrity, Earth Crisis, Converge); Ende der 1990er/2000er kam die melodische Welle mit Einflüssen aus dem Göteborger Melodic Death dazu, prägend u. a. Killswitch Engage, As I Lay Dying."
       },
       "klischees": [
         "Geschrien in der Strophe, clean im Refrain — immer nach demselben Bauplan.",
@@ -137,7 +137,7 @@
         "sound": "Extrem verzerrte, bassige Gitarren; absichtlich rau und übersteuert für maximalen Dreck.",
         "vocals": "Bellend-geschrien, oft im Wechsel hoch/tief, mit Parolen zu Krieg, System und Widerstand.",
         "struktur": "Kurz und wuchtig wie Hardcore, aber mit Metal-Riffs unterfüttert; D-Beat als roter Faden.",
-        "herkunft": "Mitte der 1980er aus dem UK-Anarcho-Punk (Amebix, Antisect), auf dem D-Beat von Discharge aufbauend; Stenchcore und schwedischer Käng führten es weiter."
+        "herkunft": "Mitte der 1980er aus dem UK-Anarcho-Punk (Amebix, Antisect), auf dem D-Beat von Discharge aufbauend; der schwedische Käng (Anti Cimex) lief parallel und prägte mit, „Stenchcore“ war ein früher Name für dieselbe Musik."
       },
       "klischees": [
         "Der D-Beat auf Dauerschleife als einziger Rhythmus.",
@@ -179,7 +179,7 @@
         "sound": "Roh und trocken, bass-lastig; bewusst unpoliert, näher am Punk als am Metal.",
         "vocals": "Geschrien und angepisst, oft mehrstimmig; Wut ohne Umweg.",
         "struktur": "Winzige Songs mit abrupten Stopps und Starts; die Unberechenbarkeit ist das Stilmittel.",
-        "herkunft": "Frühe 1990er an der US-Westküste (Infest, Man Is the Bastard, No Comment) aus dem Hardcore heraus."
+        "herkunft": "Ende der 1980er/Anfang der 1990er an der US-Westküste (Infest, Man Is the Bastard, No Comment) aus dem Hardcore heraus."
       },
       "klischees": [
         "Der Fast-Slow-Wechsel an immer derselben, vorhersehbaren Stelle.",
@@ -236,9 +236,9 @@
       ]
     },
     "djent": {
-      "kurz": "Djent dreht sich um einen Sound: den hoch gegainten, palm-gemuteten Chug auf einer sehr tiefen Saite, dessen Klang dem Genre den Namen gab. Polyrhythmen, verschobene Betonungen und mathematische Präzision treffen auf luftige, atmosphärische Weiten. Kopf und Nacken zugleich.",
+      "kurz": "Djent dreht sich um einen Sound: den hoch gegainten, palm-gemuteten Chug auf einer sehr tiefen Saite, dessen Klang dem Genre den Namen gab. Polymetrik, verschobene Betonungen und mathematische Präzision treffen auf luftige, atmosphärische Weiten. Kopf und Nacken zugleich.",
       "einordnung": {
-        "tempo": "Moderat, aber rhythmisch komplex; ungerade Taktarten und Polyrhythmen verschieben das Metrum bewusst.",
+        "tempo": "Moderat, aber rhythmisch komplex; Riff-Gruppen von krummer Länge wandern über einen meist geraden 4/4-Puls (Polymetrik), ungerade Taktarten kommen dazu.",
         "sound": "Sehr tief (7-/8-Saiter, erweiterte Mensur), extrem tight und mittenbetont — der namensgebende Chug.",
         "vocals": "Wechsel aus Screaming und cleanem, oft atmosphärischem Gesang; die Stimme trägt die Melodie über dem Rhythmus.",
         "struktur": "Groove- und rhythmusgetrieben mit Ambient-Flächen; Spannung aus Metrik statt aus Tempo.",
@@ -246,7 +246,7 @@
       },
       "klischees": [
         "Der 0-0-0-Chug auf der tiefsten Saite als ganze Riff-Idee.",
-        "Polyrhythmus als Selbstzweck — kompliziert ist nicht automatisch interessant.",
+        "Polymetrik als Selbstzweck — kompliziert ist nicht automatisch interessant.",
         "Die Ambient-Clean-Bridge an exakt derselben Stelle jedes Songs.",
         "Der namensgebende „djent“-Ton als Ersatz für ein Riff."
       ],
@@ -279,7 +279,7 @@
     "screamo": {
       "kurz": "Screamo dreht Emo-Intensität ins Extrem: zerbrechliche, verwobene Gitarrenlinien, die unvermittelt in kollektives Geschrei und Chaos kippen. Emotionale Entladung über technische Perfektion — roh, dringlich und bei aller Härte melodisch.",
       "einordnung": {
-        "herkunft": "Mitte der 1990er aus dem US-Hardcore (San Diego, D.C.); prägend u. a. Heroin und Antioch Arrow, später Orchid und City of Caterpillar.",
+        "herkunft": "Anfang der 1990er aus US-Hardcore und Emo (San Diego, mit Wurzeln in D.C.); prägend u. a. Heroin und Antioch Arrow, später Orchid und City of Caterpillar.",
         "sound": "Klirrende, oft unverzerrt-arpeggierte Gitarren neben plötzlichen Verzerrungswänden; wenig Tieftuning, dafür extreme Dynamik statt reiner Wucht.",
         "struktur": "Ruhe gegen Ausbruch als Grundprinzip: leise, verwobene Parts schlagen unvermittelt in dichte Entladungen um; oft kurze, intensive Stücke.",
         "tempo": "Sehr wechselhaft — schleppende, zerbrechliche Passagen kippen in hektische, treibende Ausbrüche.",

@@ -481,7 +481,7 @@
         "tuning": ["C1", "F1", "Bb1", "Eb2"],
         "saiten_reihenfolge": "4_ist_tiefste",
         "taktart": "4/4",
-        "bpm": 58,
+        "bpm": 60,
         "aufloesung": 8,
         "takte": 2,
         "loop": true,

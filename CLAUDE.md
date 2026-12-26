@@ -641,9 +641,12 @@ Struktur, statt neue Inhalte zu verlangen. Der Unterbau (§0 der Übergabe):
   `validate.py` prüft Grenzen (40..260 wie die Metronom-Regler) **und dass jede
   BPM-Zahl im Übungstext in die Spanne passt** (±5) — Text und Tempo-Zeile stehen
   auf derselben Seite, wie Lehrgrafik und Hörbeispiel.
+  Dieselbe Prüfung gilt für `demonstration.bpm`: Das Hörbeispiel muss in der Spanne
+  der Übung liegen (vorher lagen 19 Demos daneben, meist über dem Zieltempo).
 - **Optionales Baustein-Feld `demonstration`** (rückwärtskompatibel): `pattern`
   (Rhythmus-Raster, `spuren[].instrument/schritte`), `tab` (Saite × Zeit,
-  `events[].saite/bund/technik`) oder `hoerbeispiel` (`verweis_genre`). Abgespielt
+  `events[].saite/bund/technik`; `saiten_reihenfolge` ist Pflicht, sonst steht das Tab
+  kopf; `klang: "clean"` spielt die cleane statt der verzerrten Gitarre) oder `hoerbeispiel` (`verweis_genre`). Abgespielt
   über den **Audio-Kern der Werkzeuge** (Sample-Bank, Synthese als Rückfall). `validate.py`
   akzeptiert Abwesenheit und prüft bei Anwesenheit die Struktur (erlaubte
   Instrumente/Techniken, Rasterlänge = `aufloesung*takte`, `saite` 1..6).

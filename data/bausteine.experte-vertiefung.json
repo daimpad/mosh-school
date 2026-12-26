@@ -305,7 +305,7 @@
       "demonstration": {
         "typ": "pattern",
         "taktart": "4/4",
-        "bpm": 120,
+        "bpm": 90,
         "aufloesung": 16,
         "takte": 2,
         "loop": true,

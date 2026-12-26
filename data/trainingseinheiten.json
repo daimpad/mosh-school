@@ -610,7 +610,7 @@
         "de": "Blast-Varianten, Fuß-Teppich, Ausdauer"
       },
       "beschreibung": {
-        "de": "Die Blast-Session: Traditional und Bomb sauber trennen, den Sechzehntel-Teppich der Füße glätten und Ausdauer in Intervallen aufbauen. Verkrampfung beendet den Durchgang — immer."
+        "de": "Die Blast-Session: Traditional und Hammer sauber trennen, den Sechzehntel-Teppich der Füße glätten und Ausdauer in Intervallen aufbauen. Verkrampfung beendet den Durchgang — immer."
       },
       "phasen": {
         "erwaermung": [
@@ -631,7 +631,7 @@
           {
             "baustein": "blast_varianten",
             "hinweis": {
-              "de": "Jeder Takt ist eindeutig Traditional oder Bomb — nichts dazwischen."
+              "de": "Jeder Takt ist eindeutig Traditional oder Hammer — nichts dazwischen."
             }
           },
           {

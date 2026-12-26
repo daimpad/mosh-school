@@ -55,7 +55,7 @@
       "id": "gl_007",
       "kategorie": "Konzert & Bühne",
       "begriff": "In-Ears",
-      "erklaerung": "Ohrhörer statt Monitorboxen; leiser auf der Bühne und besser fürs Gehör.",
+      "erklaerung": "Ohrhörer statt Monitorboxen; leiser auf der Bühne und schonender fürs Gehör — wenn sie dicht sitzen, beide drin sind und der Mix moderat bleibt.",
       "bezug": "gehoerschutz_lautstaerke"
     },
     {
@@ -477,7 +477,7 @@
       "id": "gl_071",
       "kategorie": "Musik & Spielweise",
       "begriff": "Galopp",
-      "erklaerung": "Rhythmusfigur aus einer Achtel und zwei Sechzehnteln („da-da-dam“), typisch für Thrash und klassischen Metal.",
+      "erklaerung": "Rhythmusfigur aus einer Achtel und zwei Sechzehnteln („damm-da-da“), typisch für Thrash und klassischen Metal.",
       "bezug": "galopp_rhythmus"
     },
     {
@@ -554,7 +554,7 @@
       "id": "gl_082",
       "kategorie": "Musik & Spielweise",
       "begriff": "Polyrhythmik / Polymetrik",
-      "erklaerung": "Mehrere Rhythmen oder Taktlängen gleichzeitig, die sich erst nach einer Weile wieder treffen.",
+      "erklaerung": "Polyrhythmik: zwei Unterteilungen im selben Zeitraum, etwa drei gegen vier — sie treffen sich auf jeder Eins. Polymetrik: Figuren verschiedener Länge laufen gegeneinander und treffen sich erst nach mehreren Takten wieder.",
       "bezug": "polyrhythmik_theorie"
     },
     {
@@ -645,7 +645,7 @@
       "id": "gl_095",
       "kategorie": "Stimme",
       "begriff": "False Cord / Taschenfalten",
-      "erklaerung": "Verzerrung über die Taschenfalten oberhalb der Stimmlippen — rau, ohne die Stimmlippen selbst zu belasten.",
+      "erklaerung": "Verzerrung über die Taschenfalten oberhalb der Stimmlippen — rau; richtig gestützt bleiben die Stimmlippen dabei weitgehend entlastet. Kratzt oder schmerzt es, sofort aufhören.",
       "bezug": "false_cord_ansatz"
     },
     {
@@ -716,7 +716,7 @@
       "kategorie": "Sound & Ausrüstung",
       "begriff": "Kompression / Kompressor",
       "erklaerung": "Verringert den Abstand zwischen leisen und lauten Stellen; Zerre komprimiert immer mit.",
-      "bezug": "grind_kompression"
+      "bezug": "pedalboard_grundlagen"
     },
     {
       "id": "gl_106",
