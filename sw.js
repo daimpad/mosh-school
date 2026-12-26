@@ -112,7 +112,12 @@ const SHELL = [
   'js/ansichten/werkzeug-zerrlabor.js',
   'js/ansichten/werkzeug-tab.js',
   'js/ansichten/werkzeug-griffbrett.js',
+  // vendor/alphatab (1,5 MB mit Notenschrift) steht bewusst NICHT hier: Die Hülle
+  // wird bei jedem Release neu geladen. Es kommt beim ersten Öffnen des
+  // Noten-Werkzeugs und liegt danach über bedieneRest() im Cache.
+  'js/ansichten/werkzeug-noten.js',
   'js/griffbrett.js',
+  'js/partitur.js',
   // Zeichnet das Griffbrett; wird per import() erst im Werkzeug geholt, muss
   // aber offline da sein (vendor/fretzee/HERKUNFT.md).
   'vendor/fretzee/fretzee.js',

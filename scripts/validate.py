@@ -293,6 +293,17 @@ def pruefe_demonstration(bid, demo, fehler):
 # bewusst im Diff hochgesetzt — mit Begruendung, von einem Menschen.
 DATEI_GRENZE = 1 * 1024 * 1024        # 1 MB je eingecheckter Datei
 GESAMT_GRENZE = 30 * 1024 * 1024      # 30 MB ueber alle eingecheckten Dateien
+# Einzelne Dateien mit eigener, enger Grenze statt einer hoeheren fuer alle.
+# alphaTab gibt es nur als EINE Datei (1,15 MB); zerlegen oder kuerzen hiesse,
+# eine veraenderte Fassung zu pflegen. Jeder weitere Eintrag braucht hier
+# denselben Nachweis.
+DATEI_AUSNAHMEN = {
+    'vendor/alphatab/alphatab.core.min.js': 1_300_000,
+}
+# Per import() nachgeladene Bibliotheken, die absichtlich NICHT in SHELL stehen:
+# zu schwer fuer einen Vorablad bei jedem Release (wie die Sample-Bank). Sie
+# landen beim ersten Oeffnen im Cache; die Ansicht muss den Offline-Fall melden.
+VENDOR_OHNE_SHELL = {'vendor/alphatab/alphatab.core.min.js'}
 
 
 def pruefe_groessen(fehler):
@@ -317,10 +328,11 @@ def pruefe_groessen(fehler):
             continue
         groesse = os.path.getsize(voll)
         gesamt += groesse
-        if groesse > DATEI_GRENZE:
+        grenze = DATEI_AUSNAHMEN.get(pfad, DATEI_GRENZE)
+        if groesse > grenze:
             fehler.append(
                 f'{pfad}: {groesse / 1048576:.1f} MB ueberschreitet die Grenze von '
-                f'{DATEI_GRENZE / 1048576:.0f} MB je Datei — gehoert sie wirklich ins Repo?')
+                f'{grenze / 1048576:.1f} MB je Datei — gehoert sie wirklich ins Repo?')
     if gesamt > GESAMT_GRENZE:
         fehler.append(
             f'Eingecheckter Bestand {gesamt / 1048576:.0f} MB ueberschreitet die Grenze von '
@@ -1217,6 +1229,9 @@ def main():
             for ziel in re.findall(r"import\('[./]*(vendor/[^']+)'\)", f.read()):
                 if not os.path.exists(os.path.join(ROOT, ziel)):
                     fehler.append(f'{pfad}: import() auf fehlende Datei "{ziel}"')
+                elif ziel in VENDOR_OHNE_SHELL:
+                    if ziel in sw_shell:
+                        fehler.append(f'sw.js: "{ziel}" gehoert nicht in SHELL (Gewicht)')
                 elif ziel not in sw_shell:
                     fehler.append(f'sw.js: "{ziel}" fehlt in SHELL ({pfad} laedt sie nach)')
 

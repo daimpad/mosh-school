@@ -182,8 +182,8 @@ unbekannte ID (Baustein, Show, Stufe, Genre) fängt die View **selbst** ab und r
 ## Werkzeuge (Audio) — `#/werkzeuge`
 
 Der Bereich **Werkzeuge** bündelt interaktive Werkzeuge, die die Lern-Bausteine
-praktisch stützen — derzeit 14: Gear-Explorer, Klick/Metronom, Play-along-Loops,
-Stimmgerät, Griffbrett, Tabulatur, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
+praktisch stützen — derzeit 15: Gear-Explorer, Klick/Metronom, Play-along-Loops,
+Stimmgerät, Griffbrett, Tabulatur, Noten & Guitar Pro, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
 Amp/Box, Zerr-Labor, Gefühlslandkarte, Genre-Mix. Referenzbereich wie
 Stimmungen/Patterns — **NICHT im Baustein-Pool, kein Fortschritt**. Hub-View
 `js/ansichten/werkzeuge.js` (die Liste dort ist die Quelle der Wahrheit), je
@@ -677,6 +677,7 @@ python3 scripts/pruefe_zerrlabor_mutation.py  # …und die Pruefung schlaegt bei
 python3 scripts/pruefe_boxen.py          # Box-Impulsantworten treffen ihre Beschreibung
 python3 scripts/pruefe_boxen_mutation.py # …und die Pruefung schlaegt bei Fehlern auch an
 node scripts/pruefe_tonhoehe.mjs         # Stimmgeraet deckt den ganzen Stimmungs-Pool ab
+node scripts/pruefe_partitur.mjs         # Zeitplan des Noten-Werkzeugs (Wiederholungen, Tempo, Spielweisen)
 node scripts/build_gitarrenprobe.mjs --check  # Klangproben aus dem Rohbestand reproduzierbar
 node scripts/build_samples.mjs --check   # Sample-Bank aus den ElevenLabs-Rohdateien, Grundtöne ±10 Cent
 node scripts/build_samples.mjs --beispiele --check  # Pegel der Klangbeispiele ±1 dB
@@ -1152,6 +1153,29 @@ Tokens**, nie harte Farben.
   `?instrument=`, `?grundton=`, `?skala=`/`?akkord=`/`?intervall=`, `?lage=` —
   Baustein-Regeln in `js/werkzeug-links.js` **und** in der Kopie in
   `scripts/build_seiten.py` (`ID_REGELN`).
+- **Noten & Guitar Pro** (`#/werkzeug/noten`, `js/ansichten/werkzeug-noten.js`,
+  Zeitplan DOM-frei in `js/partitur.js`): eigene Guitar-Pro- oder MusicXML-Datei öffnen,
+  als Noten und Tab sehen, langsamer und in Schleife mitspielen. Gelesen und gezeichnet
+  wird mit **alphaTab** (MPL 2.0), unverändert unter `vendor/alphatab/` (Herkunft,
+  Prüfsummen, Update-Weg in `HERKUNFT.md` dort). Die App liefert **keine fremden Stücke**
+  aus, nur ein eigenes kurzes Übungsstück; die geöffnete Datei bleibt auf dem Gerät und
+  wird nicht gespeichert.
+  - **Der Hinweis „♪ alphaTab.net“** steht in Stücken ab elf Takten über der ersten
+    Notenzeile. Entfernen, verdecken oder beschneiden braucht die Erlaubnis des Projekts
+    (https://alphatab.net/docs/attribution) — auch dann, wenn jemand darum bittet. Er hat
+    die Farbe der Notenlinien, die muss also in beiden Themen lesbar bleiben.
+  - **alphaTabs eigener Synthesizer wird nicht benutzt.** Sein MIDI-Generator schreibt nur
+    die Zeiten aus (Wiederholungen, Vorschläge, Tremolo, Tempowechsel); gespielt wird über
+    Scheduler und Stimmen des gemeinsamen Audio-Kerns. Was der nicht kann (Bending, Slide,
+    Vibrato …), klingt als einfacher Anschlag, und die Seite sagt es.
+  - **Zwei benannte Ausnahmen in `validate.py`:** `DATEI_AUSNAHMEN` (die Datei hat 1,15 MB,
+    die Grenze liegt sonst bei 1 MB) und `VENDOR_OHNE_SHELL` (1,5 MB bei jedem Release wären
+    zu viel — sie kommt beim ersten Öffnen in den Cache, der Offline-Fall davor hat eine
+    eigene Meldung).
+  - **Fallstrick „Saiten“:** `isStringed` ist in echten Guitar-Pro-Dateien auch bei Gesang
+    und Schlagzeug wahr. Ob es ein Tab gibt, sagt nur `showTablature` (`saitenZeile()`);
+    mit „Nur Tab“ und ohne Tab-Zeile bricht alphaTab ab. Titel und Urheber stehen als Text
+    auf der Seite, weil sie im Blatt nicht umbrechen.
 - **Zerr-Labor** (`#/werkzeug/zerrlabor`, `js/ansichten/werkzeug-zerrlabor.js`):
   Werkzeug auf dem gemeinsamen Audio-Kern. Die Kennlinien liegen DOM-frei in
   `js/audio/zerre.js` (Kette Hochpass → WaveShaper → Tiefpass), die Daten in
