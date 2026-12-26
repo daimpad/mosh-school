@@ -34,6 +34,23 @@ const ID_REGELN = {
   duo_bv_tonzentrum: [{ werkzeug: 'stimmgeraet', params: { note: 'E2' } }],
   duo_gv_tonart_melodie: [{ werkzeug: 'stimmgeraet', params: { note: 'E2' } }],
   tonhoehe_clean: [{ werkzeug: 'stimmgeraet', params: { note: 'A2' } }],
+  // Töne-, Skalen- und Akkord-Bausteine öffnen das Griffbrett mit genau dem, worum
+  // es im Baustein geht.
+  intervalle_grundlagen: [{ werkzeug: 'griffbrett', params: { intervall: 'quinte' } }],
+  intervalle_hoeren: [{ werkzeug: 'griffbrett', params: { intervall: 'kleine_sekunde' } }],
+  tritonus_dissonanz: [{ werkzeug: 'griffbrett', params: { intervall: 'tritonus' } }],
+  dissonante_intervalle: [{ werkzeug: 'griffbrett', params: { intervall: 'tritonus' } }],
+  powerchord_theorie: [{ werkzeug: 'griffbrett', params: { akkord: 'powerchord' } }],
+  bass_akkordspiel: [{ werkzeug: 'griffbrett', params: { instrument: 'bass', akkord: 'powerchord' } }],
+  moll_phrygisch: [{ werkzeug: 'griffbrett', params: { skala: 'phrygisch' } }],
+  modi_im_metal: [{ werkzeug: 'griffbrett', params: { skala: 'phrygisch' } }],
+  modale_faerbung: [{ werkzeug: 'griffbrett', params: { skala: 'dorisch' } }],
+  einen_ton_veraendern: [{ werkzeug: 'griffbrett', params: { skala: 'moll_natuerlich' } }],
+  harmonisch_moll_exotik: [{ werkzeug: 'griffbrett', params: { skala: 'harmonisch_moll' } }],
+  pentatonik_leads: [{ werkzeug: 'griffbrett', params: { skala: 'moll_pentatonik', grundton: 'A', lage: '5' } }],
+  gitarre_improvisation: [{ werkzeug: 'griffbrett', params: { skala: 'moll_pentatonik' } }],
+  chromatik_und_bewegung: [{ werkzeug: 'griffbrett', params: { skala: 'chromatisch' } }],
+  doom_harmonik: [{ werkzeug: 'griffbrett', params: { intervall: 'tritonus' } }],
   // Signalketten-/Sound-Bausteine öffnen den Pedalboard-Baukasten (und den
   // Amp-/Box-Baukasten als Fortsetzung der Signalkette Pedalboard → Amp → Box).
   pedalboard_grundlagen: [{ werkzeug: 'pedalboard' }, { werkzeug: 'ampbox' }],
@@ -124,6 +141,7 @@ const WERKZEUG_META = {
   ampbox: { route: '#/werkzeug/ampbox', labelKey: 'wz_ampbox_titel' },
   struktur: { route: '#/werkzeug/struktur', labelKey: 'wz_struktur_titel' },
   recorder: { route: '#/werkzeug/recorder', labelKey: 'wz_recorder_titel' },
+  griffbrett: { route: '#/werkzeug/griffbrett', labelKey: 'wz_griffbrett_titel' },
   mehrspur: { route: '#/werkzeug/mehrspur', labelKey: 'wz_mehrspur_titel' },
   explorer: { route: '#/werkzeug/explorer', labelKey: 'wz_explorer_titel' },
   landkarte: { route: '#/werkzeug/landkarte', labelKey: 'wz_landkarte_titel' },

@@ -172,6 +172,7 @@ export function renderStimmungen(el, daten) {
             .join(' ')}</dd>
         </dl>
         <p>${esc(text(gewaehlt.hinweis) || '')}</p>
+        <p><a class="chip" href="#/werkzeug/griffbrett?stimmung=${esc(gewaehlt.id)}"><i class="fa-solid fa-guitar" aria-hidden="true"></i> ${esc(t('wz_griffbrett_aus_stimmung'))}</a></p>
       </section>`
     : '';
 

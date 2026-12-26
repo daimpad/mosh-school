@@ -220,8 +220,8 @@ export function renderStil(el, daten, stil) {
 // Kacheln), mit Instrument die gebündelte Seite: Technik nach Stufe, Ausrüstung,
 // eingebetteter Könnens-Check und passende Werkzeuge. Ziel des mobilen „Lernen".
 const INSTR_WERKZEUGE = {
-  gitarre: ['stimmgeraet', 'metronom', 'pedalboard', 'ampbox', 'loops', 'recorder'],
-  bass: ['stimmgeraet', 'metronom', 'pedalboard', 'ampbox', 'loops', 'recorder'],
+  gitarre: ['stimmgeraet', 'griffbrett', 'metronom', 'pedalboard', 'ampbox', 'loops', 'recorder'],
+  bass: ['stimmgeraet', 'griffbrett', 'metronom', 'pedalboard', 'ampbox', 'loops', 'recorder'],
   schlagzeug: ['metronom', 'loops', 'struktur', 'recorder', 'mehrspur'],
   gesang: ['stimmgeraet', 'recorder', 'metronom', 'loops', 'struktur'],
 };
@@ -233,6 +233,7 @@ const WZ_ICON = {
   explorer: 'fa-magnifying-glass', metronom: 'fa-stopwatch', loops: 'fa-drum',
   stimmgeraet: 'fa-wave-square', pedalboard: 'fa-layer-group', ampbox: 'fa-volume-high',
   struktur: 'fa-list-check', recorder: 'fa-microphone', mehrspur: 'fa-sliders',
+  griffbrett: 'fa-guitar',
 };
 const INSTR_STUFEN = ['einsteiger', 'fortgeschritten', 'experte'];
 function instrumentStufe(baustein) {

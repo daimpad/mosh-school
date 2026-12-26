@@ -182,8 +182,8 @@ unbekannte ID (Baustein, Show, Stufe, Genre) fängt die View **selbst** ab und r
 ## Werkzeuge (Audio) — `#/werkzeuge`
 
 Der Bereich **Werkzeuge** bündelt interaktive Werkzeuge, die die Lern-Bausteine
-praktisch stützen — derzeit 13: Gear-Explorer, Klick/Metronom, Play-along-Loops,
-Stimmgerät, Tabulatur, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
+praktisch stützen — derzeit 14: Gear-Explorer, Klick/Metronom, Play-along-Loops,
+Stimmgerät, Griffbrett, Tabulatur, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
 Amp/Box, Zerr-Labor, Gefühlslandkarte, Genre-Mix. Referenzbereich wie
 Stimmungen/Patterns — **NICHT im Baustein-Pool, kein Fortschritt**. Hub-View
 `js/ansichten/werkzeuge.js` (die Liste dort ist die Quelle der Wahrheit), je
@@ -1135,6 +1135,23 @@ Tokens**, nie harte Farben.
   `pruefe_patterns()` in `validate.py` prüft Struktur und warnt, wenn ein Genre aus
   `vokabulare.stil` keine Patterns hat — die Ansicht baut ihre Genre-Chips aus den
   vorhandenen Einträgen, ein fehlendes Genre fiel dort nie auf.
+- **Griffbrett** (`#/werkzeug/griffbrett`, `js/ansichten/werkzeug-griffbrett.js`):
+  Skalen, Akkorde und Intervalle auf dem Hals, in jeder Stimmung. **Alle Daten kommen
+  aus `data/tunings.json`** (dort auch das optionale Feld `stufen`, wo die Stufe von der
+  üblichen abweicht: Ganzton #4 statt b5; `validate.py` prüft es). Welche Töne wo liegen
+  und wie sie heißen, rechnet `js/griffbrett.js` DOM-frei — jede Stufe bekommt ihren
+  eigenen Buchstaben (die große Terz über E ist G♯, nicht A♭). Gezeichnet wird mit
+  **fretzee** (MIT), unverändert eingecheckt unter `vendor/fretzee/` (Herkunft, Prüfsumme
+  und Update-Weg in `HERKUNFT.md` dort). Geladen wird sie per `import()` erst beim Öffnen,
+  steht aber in `SHELL`; `validate.py` prüft das für jedes `import()` aus `vendor/`.
+  Die Bibliothek setzt feste Farben als SVG-Attribute — das Thema legt sich in
+  `css/app.css` über die Klassen `.fretzee-*` darüber. Leere Saiten zeichnet sie ohne
+  Kreis, die Ansicht ergänzt ihn. Der Grundton ist gefüllt, die übrigen Töne sind offen
+  (nicht-farbliches Signal). Der Hals ist EIN Tabstopp mit Pfeiltasten. Schluss ist bei
+  Bund 17, weil die Gitarrenproben dort enden. Vorbelegung: `?stimmung=`,
+  `?instrument=`, `?grundton=`, `?skala=`/`?akkord=`/`?intervall=`, `?lage=` —
+  Baustein-Regeln in `js/werkzeug-links.js` **und** in der Kopie in
+  `scripts/build_seiten.py` (`ID_REGELN`).
 - **Zerr-Labor** (`#/werkzeug/zerrlabor`, `js/ansichten/werkzeug-zerrlabor.js`):
   Werkzeug auf dem gemeinsamen Audio-Kern. Die Kennlinien liegen DOM-frei in
   `js/audio/zerre.js` (Kette Hochpass → WaveShaper → Tiefpass), die Daten in

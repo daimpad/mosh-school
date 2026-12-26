@@ -1082,6 +1082,23 @@ def main():
         for g in s.get('genres') or []:
             if not gueltig(voka.get('stil'), g):
                 fehler.append(f'stimmung {sid}: unbekanntes Genre "{g}"')
+    # Intervalle, Akkorde, Skalen: `stufen` ist optional, muss aber je Halbton genau
+    # eine passende Stufe nennen — das Griffbrett leitet daraus die Tonnamen ab.
+    vokabeln = lade('data/labels/de.json').get('vokabeln', {})
+    leiter = {'1': 0, '2': 2, '3': 4, '4': 5, '5': 7, '6': 9, '7': 11}
+    for feld, art in (('intervalle', 'intervall'), ('akkorde', 'akkord'), ('skalen', 'skala')):
+        for e in (lade('data/tunings.json').get(feld) or []) if stimmungen else []:
+            if e.get('id') not in (vokabeln.get(art) or {}):
+                fehler.append(f'{art} {e.get("id")}: kein Label (vokabeln.{art} in labels/de.json)')
+            if 'stufen' not in e:
+                continue
+            if len(e['stufen']) != len(e.get('halbtoene') or []):
+                fehler.append(f'{art} {e["id"]}: {len(e["stufen"])} stufen fuer {len(e.get("halbtoene") or [])} halbtoene')
+                continue
+            for halbton, stufe in zip(e['halbtoene'], e['stufen']):
+                m = re.match(r'^(b*|#*)([1-7])$', str(stufe))
+                if not m or (leiter[m.group(2)] + m.group(1).count('#') - m.group(1).count('b') - halbton) % 12:
+                    fehler.append(f'{art} {e["id"]}: Stufe "{stufe}" passt nicht zu {halbton} Halbtoenen')
     if stimmungen:
         arten = Counter(s.get('art') for s in stimmungen)
         print(f'  Stimmungen: {len(stimmungen)} ({dict(arten)})')
@@ -1191,6 +1208,17 @@ def main():
         if pfad not in sw_shell:
             fehler.append(f'sw.js: JS-Modul "{pfad}" fehlt in SHELL '
                           f'(offline eine weisse Seite, online unauffaellig)')
+
+    # Fremdbibliotheken unter vendor/, die ein Modul per import() nachlaedt: Der
+    # Browser holt sie erst beim Oeffnen der Ansicht — fehlt der SHELL-Eintrag,
+    # bleibt genau diese Ansicht offline leer.
+    for pfad in js_module:
+        with open(os.path.join(ROOT, pfad), encoding='utf-8') as f:
+            for ziel in re.findall(r"import\('[./]*(vendor/[^']+)'\)", f.read()):
+                if not os.path.exists(os.path.join(ROOT, ziel)):
+                    fehler.append(f'{pfad}: import() auf fehlende Datei "{ziel}"')
+                elif ziel not in sw_shell:
+                    fehler.append(f'sw.js: "{ziel}" fehlt in SHELL ({pfad} laedt sie nach)')
 
     # Dieselbe Pruefung fuer Referenzdaten, die NICHT in INHALTSDATEIEN stehen
     # und deshalb oben durchfielen. data/shows.json gehoert in die Huelle,

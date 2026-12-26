@@ -2279,7 +2279,7 @@ svg.grafik-icon.baustein-icon { width: 2.1rem; height: 2.1rem; vertical-align: -
    schlagen (gleiche Spezifität, aber diese Regel kommt später) — sonst bliebe der
    Aktiv-Zustand nur an der Textfarbe erkennbar. */
 .chip-waehlbar.chip-akzent { background: var(--primaer); color: var(--auf-primaer); border-color: var(--primaer); }
-.chip-waehlbar svg { width: 1em; height: 1em; vertical-align: -0.15em; }
+.chip-waehlbar svg { display: inline-block; width: 1em; height: 1em; vertical-align: -0.15em; }
 /* Gruppenzeile über den Stimmungs-Chips (Standard/Drop/Offen). Kleine, ruhige
    Zwischenüberschrift — sie sortiert nur, sie ist kein eigener Abschnitt. */
 .stimm-art-titel { margin: 0.8rem 0 0.25rem; font-size: 0.72rem; letter-spacing: 0.08em; text-transform: uppercase; }
@@ -2309,6 +2309,36 @@ svg.grafik-icon.baustein-icon { width: 2.1rem; height: 2.1rem; vertical-align: -
   padding: 0.6rem 0.7rem;
   resize: vertical;
 }
+/* Griffbrett-Werkzeug. Den Hals zeichnet vendor/fretzee mit festen Farben als
+   SVG-Attributen; CSS schlägt Attribute, also liegen hier die Themenfarben
+   darüber. Der Grundton ist gefüllt, alle anderen Töne sind offene Kreise — der
+   Unterschied hängt damit nicht an der Farbe. */
+.griffbrett-hals { overflow-x: auto; margin: 0.6rem 0; padding-bottom: 0.5rem; min-height: 8rem; }
+.griffbrett-hals svg { display: block; width: 100%; height: auto; max-width: 30rem; overflow: visible; }
+.griffbrett-lang svg { min-width: 38rem; max-width: none; }
+.griffbrett-hals text { font-family: Roboto, sans-serif; fill: var(--tinte-2); }
+.griffbrett-hals .fretzee-string { stroke: var(--tinte-3); }
+.griffbrett-hals .fretzee-fret { stroke: var(--linie-stark); }
+/* Der Sattel ist die erste Bundlinie — nur, wenn die leeren Saiten zu sehen sind. */
+.griffbrett-hals .mit-sattel .fretzee-frets > line:first-child { stroke: var(--tinte); stroke-width: 6; }
+.griffbrett-hals text.fretzee-inlay { transform: translateY(6px); }
+.griffbrett-hals .fretzee-inlay-dot { fill: var(--trennlinie); }
+.griffbrett-hals .fretzee-tuning-label { fill: var(--tinte); }
+.griffbrett-ton { cursor: pointer; outline: none; }
+.griffbrett-ton .fretzee-fingering-circle { fill: var(--flaeche); stroke: var(--tinte); stroke-width: 1.5; }
+.griffbrett-ton text { fill: var(--tinte); pointer-events: none; }
+.griffbrett-ton.grundton .fretzee-fingering-circle { fill: var(--primaer); stroke: var(--primaer); }
+.griffbrett-ton.grundton text { fill: var(--auf-primaer); }
+.griffbrett-ton:hover .fretzee-fingering-circle { stroke-width: 3; }
+.griffbrett-ton:focus-visible .fretzee-fingering-circle { stroke: var(--tinte); stroke-width: 4; }
+/* Klingt gerade: dicker Ring in Tinte, auch auf dem gefüllten Grundton. */
+.griffbrett-ton.jetzt .fretzee-fingering-circle { stroke: var(--tinte); stroke-width: 5; }
+.griffbrett-legende { display: flex; flex-wrap: wrap; gap: 0.2rem 1rem; font-size: 0.82rem; }
+.griffbrett-punkt { display: inline-block; vertical-align: -0.12em; width: 0.9rem; height: 0.9rem; border-radius: 50%; border: 1.5px solid var(--tinte); }
+.griffbrett-punkt.grundton { background: var(--primaer); border-color: var(--primaer); }
+.griffbrett-toene { display: flex; flex-wrap: wrap; gap: 0.3rem 1.1rem; list-style: none; padding: 0; margin: 0.8rem 0; }
+#griffbrett-lage { width: 18rem; max-width: 100%; accent-color: var(--primaer); }
+
 /* Tabulatur-Werkzeug (div-Raster). Die Pattern-Seite nutzt dieselben Klassennamen
    für ihre <table> — ohne die Eingrenzung auf div/.tab-zellen machte das Flex-Layout
    hier aus jeder Pattern-Tabelle eine einzige senkrechte Spalte. */
