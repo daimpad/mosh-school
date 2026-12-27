@@ -122,6 +122,14 @@ Dinge tragen den alten Namen weiter, und zwar mit Absicht:
   geerbten Achsen sind ungleich belegt: **Spielform** ist derzeit inhaltlich unbespielt (dormant), **Umgebung** trägt als Kontext-Achse (`#/pfad/umgebung`, Menüpunkt „Kontext“) die Bausteine mit `typ: "umgebungs_baustein"` — die
   Home-Kacheln blenden sich bei 0 Treffern aus.
 
+**Kapitel langer Themenseiten** (`data/themen-kapitel.json`): `#/pfad/themen/theorie` war eine
+flache Liste mit fast 100 Einträgen, die Grundlagen standen mittendrin. Je Domäne steht dort
+jetzt eine Folge von Kapiteln mit Baustein-IDs in Lesereihenfolge; `themenpfad()` ordnet danach,
+auch für „Weiter“ in der Baustein-Ansicht, und `kapitel_html()` in `build_seiten.py` gliedert die
+statische Seite genauso. Eine Domäne ohne Eintrag bleibt eine schlichte Liste. **Ein neuer
+Theorie-Baustein gehört in ein Kapitel**, sonst landet er unter „Weitere“; `validate.py` warnt
+dann, ebenso wenn ein Baustein vor seiner Voraussetzung steht.
+
 ## Informationsarchitektur (Navigation)
 
 Die App ist nach **Tätigkeit** geordnet, nicht nach Inhaltstyp. Vier Aktivitäts-Hubs
@@ -182,8 +190,8 @@ unbekannte ID (Baustein, Show, Stufe, Genre) fängt die View **selbst** ab und r
 ## Werkzeuge (Audio) — `#/werkzeuge`
 
 Der Bereich **Werkzeuge** bündelt interaktive Werkzeuge, die die Lern-Bausteine
-praktisch stützen — derzeit 17: Gear-Explorer, Klick/Metronom, Play-along-Loops,
-Stimmgerät, Griffbrett, Tabulatur, Noten & Guitar Pro, Zeitlupe, Song-Struktur, Riff- und Mehrspur-Rekorder, Verstärker, Pedalboard,
+praktisch stützen — derzeit 18: Gear-Explorer, Klick/Metronom, Play-along-Loops,
+Stimmgerät, Töne & Akkorde, Griffbrett, Tabulatur, Noten & Guitar Pro, Zeitlupe, Song-Struktur, Riff- und Mehrspur-Rekorder, Verstärker, Pedalboard,
 Amp/Box, Zerr-Labor, Gefühlslandkarte, Genre-Mix. Referenzbereich wie
 Stimmungen/Patterns — **NICHT im Baustein-Pool, kein Fortschritt**. Hub-View
 `js/ansichten/werkzeuge.js` (die Liste dort ist die Quelle der Wahrheit), je
@@ -335,7 +343,7 @@ Title/Snippet. `scripts/build_seiten.py` erzeugt deshalb einen **zusätzlichen, 
 Seiten-Layer** unter echten Pfad-URLs, 1:1 auf die Hash-Routen gespiegelt (kein Build-Schritt
 zur Laufzeit, wie `data/index.json`/`data/grafiken.json` ein eingechecktes Artefakt):
 
-- `baustein/<id>/index.html` — je Pool-Baustein (derzeit 546), **nicht** für Fehlerbilder (keine
+- `baustein/<id>/index.html` — je Pool-Baustein (derzeit 552), **nicht** für Fehlerbilder (keine
   eigene Route; sie erscheinen stattdessen als Trainer-Layer-Abschnitt auf der Seite ihres
   Basis-Bausteins).
 - `pfad/stil/<stil>/`, `pfad/kompetenz/<stufe>/`, `pfad/themen/<domaene>/` — Landingpages,
@@ -679,6 +687,7 @@ python3 scripts/pruefe_boxen_mutation.py # …und die Pruefung schlaegt bei Fehl
 node scripts/pruefe_tonhoehe.mjs         # Stimmgeraet deckt den ganzen Stimmungs-Pool ab
 node scripts/pruefe_partitur.mjs         # Zeitplan des Noten-Werkzeugs (Wiederholungen, Tempo, Spielweisen)
 node scripts/pruefe_schlagzeugnoten.mjs  # Schlagzeugnoten: dieselben Schläge wie im Raster, jeder Takt genau gefüllt
+node scripts/pruefe_tonlehre.mjs        # „Töne & Akkorde“: Stufen, Akkordnamen, Akkorde einer Tonart
 node scripts/pruefe_zeitlupe.mjs         # Zeitlupe: Tonhöhe bleibt, Tempo und Schleife stimmen (echtes WASM)
 node scripts/build_gitarrenprobe.mjs --check  # Klangproben aus dem Rohbestand reproduzierbar
 node scripts/build_samples.mjs --check   # Sample-Bank aus den ElevenLabs-Rohdateien, Grundtöne ±10 Cent
@@ -1146,6 +1155,16 @@ Tokens**, nie harte Farben.
   Instrument braucht dort eine Zeile in `LAGE`, eine neue Rasterdichte eine in
   `SCHRITTBREITE`. Eine Note gilt bis zum nächsten Einsatz derselben Stimme, höchstens bis
   zum Ende der Zählzeit — so braucht es keine Haltebögen. alphaTab wäre dafür 1,2 MB.
+- **Töne & Akkorde** (`#/werkzeug/toene`, `js/ansichten/werkzeug-toene.js`, Rechnen DOM-frei in
+  `js/tonlehre.js`): Musiktheorie zum Hören, sechs Schritte (Ton, Abstand, Tonleiter, Akkord,
+  Tonart, Hörtest) an EINER Saite mit zwölf Bünden. Intervalle, Skalen und Akkorde kommen aus
+  `data/tunings.json`, die Notennamen aus `js/griffbrett.js`; römische Zahlen und Akkorde einer
+  Tonart werden gerechnet, nicht gepflegt (`node scripts/pruefe_tonlehre.mjs`). Clean und
+  verzerrt spielen dieselben Töne: Verzerrt laufen sie zusammen durch EINE Zerrstufe, sonst
+  gäbe es keine Intermodulation, und genau die erklärt den Powerchord. `ZERR_PEGEL` ist
+  gemessen, damit der Wechsel nicht lauter wird. Vorbelegung: `?schritt=`, dazu `grundton`,
+  `intervall`, `skala`, `akkord`, `test`. Bausteine zeigen es als große Karte („Hör es dir an“),
+  Regeln in `js/werkzeug-links.js` **und** in der Kopie in `scripts/build_seiten.py`.
 - **Griffbrett** (`#/werkzeug/griffbrett`, `js/ansichten/werkzeug-griffbrett.js`):
   Skalen, Akkorde und Intervalle auf dem Hals, in jeder Stimmung. **Alle Daten kommen
   aus `data/tunings.json`** (dort auch das optionale Feld `stufen`, wo die Stufe von der
@@ -1397,7 +1416,7 @@ Tokens**, nie harte Farben.
   Tremolo-Picking). So bleibt der Bausteintext, wie er
   ist; ihn zu ändern, nur damit ein Verlinker ihn nicht falsch liest, wäre der falsche
   Weg. `baueGlossarVerlinker(glossar, bausteinId)` bekommt die ID von `baustein.js`.
-  Das Glossar (`data/glossar.json`, 111 Einträge in sieben Kategorien) trägt neben der
+  Das Glossar (`data/glossar.json`, 122 Einträge in sieben Kategorien) trägt neben der
   Szene-Sprache auch das Spiel-, Stimm- und Sound-Vokabular (Powerchord, Growl, Gain …) —
   sonst bliebe genau der Wortschatz unverlinkt, der im Fließtext am häufigsten steht.
   `bezug` ist eine Baustein-ID (Vertiefen-Link) und deshalb vom Umlaut-Scan ausgenommen.

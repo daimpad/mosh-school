@@ -10,7 +10,7 @@
     "Stimme",
     "Sound & Ausrüstung"
   ],
-  "anzahl": 111,
+  "anzahl": 122,
   "begriffe": [
     {
       "id": "gl_001",
@@ -759,6 +759,83 @@
       "begriff": "Pedalboard",
       "erklaerung": "Brett mit fest verkabelten Effektpedalen und Stromversorgung — die eigene Signalkette zum Mitnehmen.",
       "bezug": "pedalboard_grundlagen"
+    },
+    {
+      "id": "gl_112",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Grundton",
+      "erklaerung": "Der Ton, von dem aus alles gezählt wird. Er gibt einem Akkord oder einer Tonart den Namen.",
+      "bezug": "tonleiter_und_stufen"
+    },
+    {
+      "id": "gl_113",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Halbton / Ganzton",
+      "erklaerung": "Der kleinste Schritt zwischen zwei Tönen, auf Gitarre und Bass genau ein Bund. Zwei Halbtöne sind ein Ganzton.",
+      "bezug": "zwoelf_toene"
+    },
+    {
+      "id": "gl_114",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Oktave",
+      "erklaerung": "Zwölf Halbtöne Abstand. Der höhere Ton schwingt doppelt so schnell und trägt denselben Namen.",
+      "bezug": "ton_und_tonhoehe"
+    },
+    {
+      "id": "gl_115",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Intervall",
+      "erklaerung": "Der Abstand zwischen zwei Tönen, gemessen in Halbtönen. Er bestimmt, ob es ruhig klingt oder reibt.",
+      "bezug": "intervalle_grundlagen"
+    },
+    {
+      "id": "gl_116",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Quinte",
+      "erklaerung": "Sieben Halbtöne Abstand. Klingt fest und offen und ist der zweite Ton im Powerchord.",
+      "bezug": "intervalle_grundlagen"
+    },
+    {
+      "id": "gl_117",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Terz",
+      "erklaerung": "Drei oder vier Halbtöne Abstand. Die kleine Terz macht einen Akkord zu Moll, die große zu Dur.",
+      "bezug": "dreiklang_bauen"
+    },
+    {
+      "id": "gl_118",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Tonleiter / Skala",
+      "erklaerung": "Eine Auswahl aus den zwölf Tönen in fester Schrittfolge, etwa Dur, Moll oder Phrygisch.",
+      "bezug": "tonleiter_und_stufen"
+    },
+    {
+      "id": "gl_119",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Dreiklang",
+      "erklaerung": "Der einfachste volle Akkord: Grundton, Terz und Quinte.",
+      "bezug": "dreiklang_bauen"
+    },
+    {
+      "id": "gl_120",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Tonart",
+      "erklaerung": "Eine Tonleiter samt den Akkorden, die sich aus ihren Tönen bauen lassen.",
+      "bezug": "akkorde_einer_tonart"
+    },
+    {
+      "id": "gl_121",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Dissonanz",
+      "erklaerung": "Ein Zusammenklang, der reibt und nach Auflösung verlangt, etwa kleine Sekunde oder Tritonus.",
+      "bezug": "dissonanz_gezielt"
+    },
+    {
+      "id": "gl_122",
+      "kategorie": "Musik & Spielweise",
+      "begriff": "Umkehrung",
+      "erklaerung": "Derselbe Akkord, aber mit einem anderen Ton als dem Grundton ganz unten.",
+      "bezug": "akkorde_lagern"
     }
   ]
 }

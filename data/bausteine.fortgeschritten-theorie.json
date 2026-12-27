@@ -76,6 +76,205 @@
       }
     },
     {
+      "id": "akkorde_einer_tonart",
+      "anzeigetitel": {
+        "de": "Tonart: die Familie der Akkorde"
+      },
+      "domaene": [
+        "theorie",
+        "gitarre"
+      ],
+      "kompetenzstufe": [
+        "fortgeschritten"
+      ],
+      "typ": "micro",
+      "voraussetzungen": [
+        "dreiklang_bauen"
+      ],
+      "erklaerteil": {
+        "de": "Baust du auf jedem Ton einer Tonleiter einen Dreiklang und nimmst dafür nur Töne aus dieser Leiter, bekommst du sieben Akkorde. Sie passen zusammen, weil sie aus demselben Vorrat kommen. Leiter und Akkorde zusammen nennt man Tonart.\n\nWelcher Akkord Dur und welcher Moll wird, suchst du dir nicht aus, das ergibt sich aus der Leiter. In E-Moll sind es Em, F♯dim, G, Am, Bm, C und D. Man schreibt sie mit römischen Zahlen: i, ii°, ♭III, iv, v, ♭VI, ♭VII. Große Zahlen stehen für Dur, kleine für Moll, der Kreis für vermindert. Diese Reihenfolge gilt in jeder Moll-Tonart.\n\nIm Metal hörst du meist nur die Grundtöne als Powerchords. Die Tonart bleibt trotzdem hörbar, denn schon die Folge der Grundtöne verrät sie: E, D, C klingt nach Moll, E, F nach Phrygisch. Wer die sieben Akkorde kennt, weiß also auch, welche Powerchords ohne Reibung zusammenpassen.\n\nRegeln sind das keine. Viele starke Stellen entstehen gerade dadurch, dass ein Akkord von außerhalb kommt. Damit das auffällt, muss vorher klar sein, was innerhalb liegt."
+      },
+      "uebungsteil": {
+        "de": {
+          "titel": "Die sieben Powerchords einer Tonart",
+          "ziel": "Zu einem Grundton alle passenden Powerchords finden und eine eigene Folge bauen.",
+          "schritte": [
+            "Such auf der tiefen Saite die Moll-Leiter ab E: Bund 0, 2, 3, 5, 7, 8, 10.",
+            "Spiel auf jedem dieser Töne einen Powerchord. Nur auf Bund 2 reibt etwas: Dort liegt der verminderte Akkord, die normale Quinte gehört nicht zur Tonart.",
+            "Spiel die Folge i, ♭VII, ♭VI, also Bund 0, 10 und 8. Lass jeden Akkord einen Takt stehen.",
+            "Bau aus drei oder vier der Akkorde eine eigene Folge, die auf dem Grundton beginnt."
+          ],
+          "steigerung": "Tausch einen Akkord gegen einen von außerhalb der Tonart und hör, ob er stört oder überrascht.",
+          "selbstkontrolle": "Du kannst für einen beliebigen Grundton sagen, welche sechs Powerchords ohne Reibung dazugehören."
+        }
+      },
+      "demonstration": {
+        "typ": "tab",
+        "instrument": "gitarre",
+        "tuning": [
+          "E2",
+          "A2",
+          "D3",
+          "G3",
+          "B3",
+          "E4"
+        ],
+        "saiten_reihenfolge": "6_ist_tiefste",
+        "taktart": "4/4",
+        "bpm": 100,
+        "aufloesung": 8,
+        "takte": 4,
+        "loop": true,
+        "events": [
+          {
+            "schritt": 0,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 0,
+            "saite": 5,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 0,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 5,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 6,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 5,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 4,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 6,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 5,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 4,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 16,
+            "saite": 6,
+            "bund": 8,
+            "technik": "normal"
+          },
+          {
+            "schritt": 16,
+            "saite": 5,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 16,
+            "saite": 4,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 20,
+            "saite": 6,
+            "bund": 8,
+            "technik": "normal"
+          },
+          {
+            "schritt": 20,
+            "saite": 5,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 20,
+            "saite": 4,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 24,
+            "saite": 6,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 24,
+            "saite": 5,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 24,
+            "saite": 4,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 28,
+            "saite": 6,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 28,
+            "saite": 5,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 28,
+            "saite": 4,
+            "bund": 12,
+            "technik": "normal"
+          }
+        ],
+        "hinweis": "i, ♭VII, ♭VI, ♭VII in E-Moll als Powerchords: E, D, C, D. Eine der häufigsten Bewegungen im Metal."
+      }
+    },
+    {
       "id": "akkordfolgen_metal",
       "anzeigetitel": {
         "de": "Akkordfolgen: warum Riffs funktionieren"
@@ -88,7 +287,8 @@
       ],
       "typ": "micro",
       "voraussetzungen": [
-        "powerchord_theorie"
+        "powerchord_theorie",
+        "akkorde_einer_tonart"
       ],
       "erklaerteil": {
         "de": "Auch Powerchord-Riffs erzählen harmonische Geschichten. Die Metal-Grammatik ist dabei eigen: Statt der Dur-Pop-Formeln regieren Bewegungen wie i–bVII–bVI (die absteigende Moll-Treppe), die Pendelbewegung zum bII (der phrygische Nachbar) und Quint- oder Tritonus-Sprünge, die Stabilität gegen Kippen tauschen.\n\nDer Schlüssel zum Verstehen ist die Stufen-Denkweise: Nicht „E, D, C“, sondern „i, bVII, bVI“ — dieselbe Bewegung funktioniert in jeder Tonart, und du erkennst sie in hunderten Songs wieder. Ein Riff, das dich packt, tut das selten zufällig: Meist läuft unter den Powerchords eine dieser bewährten Bewegungen.\n\nAnalysiere Riffs deshalb zweistufig: erst den Grundton-Verlauf notieren, dann in Stufen übersetzen. Nach zehn analysierten Riffs besitzt du ein Vokabular an Bewegungen — und beim Schreiben greifst du bewusst hinein, statt zu würfeln."
@@ -105,6 +305,124 @@
           "steigerung": "Spiel dieselbe Stufen-Bewegung in einer anderen Tonart und hör, dass die Wirkung erhalten bleibt.",
           "selbstkontrolle": "Du kannst zu jedem analysierten Riff die Stufenfolge benennen und die Bewegung wiedererkennen."
         }
+      }
+    },
+    {
+      "id": "akkorde_lagern",
+      "anzeigetitel": {
+        "de": "Akkorde lagern: Umkehrung, eng und weit"
+      },
+      "domaene": [
+        "theorie",
+        "gitarre"
+      ],
+      "kompetenzstufe": [
+        "fortgeschritten"
+      ],
+      "typ": "micro",
+      "voraussetzungen": [
+        "dreiklang_bauen",
+        "powerchord_theorie"
+      ],
+      "erklaerteil": {
+        "de": "Ein Akkord ist eine Auswahl von Tönen, keine feste Reihenfolge. E-Moll bleibt E-Moll, egal ob das E, das G oder das B unten liegt. Liegt nicht der Grundton unten, spricht man von einer Umkehrung. Der Akkord heißt gleich, steht aber weniger fest.\n\nAm Powerchord merkst du das sofort. Drehst du Grundton und Quinte um, liegt die Quinte unten und der Abstand wird zur Quarte. Auf Gitarre und Bass sind das zwei Saiten im selben Bund. Der Griff ist leicht, klingt offener und schiebt mehr nach vorn. Viele Riffs wechseln zwischen beiden Formen, um dieselbe Harmonie in Bewegung zu halten.\n\nGenauso wichtig ist, wie weit die Töne auseinanderliegen. Eng heißt, alle liegen dicht beieinander. Weit heißt, einer rückt eine Oktave höher. Unter Verzerrung entscheidet das oft, ob ein Akkord trägt: Eine Terz direkt über dem tiefen Grundton wird zu Brei, dieselbe Terz eine Oktave höher bleibt erkennbar.\n\nDaraus folgt eine einfache Regel für volle Akkorde mit Zerre: unten Grundton und Quinte, die Farbe nach oben, und im Zweifel weniger Gain."
+      },
+      "uebungsteil": {
+        "de": {
+          "titel": "Dieselben Töne, vier Klänge",
+          "ziel": "Umkehrung und weite Lage am Klang erkennen und unter Zerre einsetzen.",
+          "schritte": [
+            "Spiel den Powerchord E: tiefe Saite leer, A-Saite Bund 2.",
+            "Spiel die Umkehrung: A-Saite Bund 2 und D-Saite Bund 2. Jetzt liegt das B unten und das E darüber.",
+            "Spiel E-Moll eng: D-Saite Bund 2, G-Saite leer, B-Saite leer.",
+            "Spiel E-Moll weit: tiefe Saite leer, A-Saite Bund 2, G-Saite leer. Die Terz liegt jetzt über einer Oktave.",
+            "Wiederhol alles verzerrt und notier, was klar bleibt."
+          ],
+          "steigerung": "Bau eine Folge aus drei Powerchords und ersetz einen davon durch seine Umkehrung.",
+          "selbstkontrolle": "Du hörst, ob der Grundton unten liegt, und weißt, wohin die Terz gehört, wenn viel Gain im Spiel ist."
+        }
+      },
+      "demonstration": {
+        "typ": "tab",
+        "instrument": "gitarre",
+        "tuning": [
+          "E2",
+          "A2",
+          "D3",
+          "G3",
+          "B3",
+          "E4"
+        ],
+        "saiten_reihenfolge": "6_ist_tiefste",
+        "taktart": "4/4",
+        "bpm": 80,
+        "aufloesung": 8,
+        "takte": 4,
+        "loop": false,
+        "klang": "clean",
+        "events": [
+          {
+            "schritt": 0,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 0,
+            "saite": 5,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 5,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 16,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 16,
+            "saite": 3,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 16,
+            "saite": 2,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 24,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 24,
+            "saite": 5,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 24,
+            "saite": 3,
+            "bund": 0,
+            "technik": "normal"
+          }
+        ],
+        "hinweis": "Vier Klänge nacheinander: Powerchord, seine Umkehrung als Quarte, E-Moll eng, E-Moll weit."
       }
     },
     {

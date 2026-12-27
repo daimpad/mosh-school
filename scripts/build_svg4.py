@@ -1020,6 +1020,58 @@ def _pruefe_tab_rhythmen():
                 assert ist == soll[b["id"]], f'{b["id"]}: Zeichnung {soll[b["id"]]}, Hörbeispiel {ist}'
 _pruefe_tab_rhythmen()
 
+# ---------- v255: Theorie-Grundlagen (Töne, Leitern, Akkorde) ----------
+def welle(x0, x1, y, hub, perioden):
+    n = 24 * perioden
+    pkt = [(x0 + (x1 - x0) * i / n, y - hub * math.sin(2 * math.pi * perioden * i / n)) for i in range(n + 1)]
+    return P("M" + " L".join(f"{x:.1f},{y:.1f}" for x, y in pkt), 2.5)
+
+# Ton: ganze und halbe Saite, rechts daneben die Schwingung — halb so lang heißt
+# doppelt so schnell.
+def saite(y, x0, x1, hub):
+    return [L(14, y - 10, 14, y + 10, 4), L(104, y - 10, 104, y + 10, 4), L(14, y, 104, y, 1),
+            P(f"M{x0},{y} Q{(x0 + x1) / 2},{y - hub} {x1},{y} Q{(x0 + x1) / 2},{y + hub} {x0},{y}", 2)]
+S["ton_und_tonhoehe"] = (
+    saite(34, 14, 104, 26) + [welle(128, 228, 34, 14, 3)]
+    + saite(88, 59, 104, 20) + [C(59, 88, 6, fill=True), welle(128, 228, 88, 14, 6)]
+)
+# Zwölf Töne ab E: gefüllt die sieben einfachen Namen, Ringe die fünf dazwischen.
+S["zwoelf_toene"] = (
+    lineal(markante=(0, 12))
+    + [grad(i, 7, fill=True) for i in (0, 1, 3, 5, 7, 8, 10, 12)] + [grad(i, 4) for i in (2, 4, 6, 9, 11)]
+)
+# Dur oben, Moll unten: gleiche Stufen verbunden — drei Linien laufen schräg.
+DUR, MOLL = (0, 2, 4, 5, 7, 9, 11, 12), (0, 2, 3, 5, 7, 8, 10, 12)
+S["tonleiter_und_stufen"] = (
+    [L(RX0, 32, RX1, 32, 1), L(RX0, 88, RX1, 88, 1)]
+    + [L(hpos(a), 42, hpos(b), 78, 3 if a != b else 1) for a, b in zip(DUR, MOLL)]
+    + [C(hpos(i), 32, 6.5, fill=True) for i in DUR]
+    + [C(hpos(b), 88, 6.5, 2.5, fill=a == b) for a, b in zip(DUR, MOLL)]
+)
+# Dreiklang (Moll): Grundton, kleine Terz, Quinte; der kleine Ring ist die große Terz.
+S["dreiklang_bauen"] = (
+    lineal(markante=(0, 3, 7, 12))
+    + [grad(i, 7, fill=True) for i in (0, 3, 7)] + [grad(4, 4)]
+    + [spanne(0, 3, 16), spanne(3, 7, 16)]
+)
+# Tonart: sieben Akkorde einer Moll-Tonart. Höhe = Tonhöhe, unten gefüllt der Grundton.
+def turm(x, toene, y0=108, k=5.3):
+    ys = [y0 - k * h for h in toene]
+    return [L(x, ys[0], x, ys[-1], 1.5)] + ys
+S["akkorde_einer_tonart"] = []
+for _i, _g in enumerate(MOLL[:7]):
+    _x = 27 + _i * 31
+    _t = [_g] + [MOLL[(_i + s) % 7] + 12 * ((_i + s) // 7) for s in (2, 4)]
+    S["akkorde_einer_tonart"] += [turm(_x, _t)[0], C(_x, 108 - 5.3 * _t[0], 6, fill=True)]
+    S["akkorde_einer_tonart"] += [C(_x, 108 - 5.3 * h, 5, 2.5) for h in _t[1:]]
+# Lagen: dieselben Töne E (Punkt), G (Kreuz), B (Ring); waagerecht die E-Linien.
+_EGB = {0: "e", 3: "g", 7: "b"}
+S["akkorde_lagern"] = [L(14, 106, 226, 106, 1), L(14, 48, 226, 48, 1)]
+for _x, _toene in ((40, (0, 7)), (93, (7, 12)), (147, (12, 15, 19)), (200, (0, 7, 15))):
+    for _h in _toene:
+        _y, _n = 106 - 58 * _h / 12, _EGB[_h % 12]
+        S["akkorde_lagern"] += [C(_x, _y, 7, fill=True) if _n == "e" else X(_x, _y, 6, 3) if _n == "g" else C(_x, _y, 6, 2.5)]
+
 ALLE = ["grundbeat", "d_beat", "blastbeat", "skank_beat", "powerchords", "palm_muting",
         "drop_tuning", "tremolo_picking", "chugs_breakdown", "plektrum_technik",
         "sludge_erstes_riff", "pv_stopp_spiel",
@@ -1031,6 +1083,9 @@ ALLE = ["grundbeat", "d_beat", "blastbeat", "skank_beat", "powerchords", "palm_m
         "slides_bends", "vibrato", "pinch_harmonics", "sweep_picking_einstieg",
         "pedalboard_grundlagen", "metronom_prinzip", "drums_ghostnotes", "halftime_china",
         "triolen_fills", "rudiments_grundlage", "bass_ghostnotes", "mikrofontechnik",
+        # v255: Theorie-Grundlagen
+        "ton_und_tonhoehe", "zwoelf_toene", "tonleiter_und_stufen", "dreiklang_bauen",
+        "akkorde_einer_tonart", "akkorde_lagern",
         # v234: Bass
         "bass_greifhand", "greifhand_daempfen", "fingerstyle", "lock_zur_bassdrum", "grundton_folgen",
         "bass_dreifinger", "bass_synkopen", "bass_akkordspiel", "bass_fills_uebergaenge",

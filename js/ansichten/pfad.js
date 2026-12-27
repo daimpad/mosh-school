@@ -98,6 +98,46 @@ export function renderKompetenzpfad(el, daten, stufe) {
   bindeSkip(el, daten, kontext, pfad.stationen);
 }
 
+// Welche Kapitel auf- oder zugeklappt wurden: Wer aus einem Baustein zurückkommt,
+// findet die Seite so vor, wie er sie verlassen hat.
+const offeneKapitel = new Map();
+
+// Offen ist am Anfang nur das erste Kapitel, in dem noch etwas zu tun ist.
+function kapitelHtml(kapitel, domaene) {
+  const aktuell = Math.max(0, kapitel.findIndex((k) => k.stationen.some((s) => !s.status.absolviert)));
+  return kapitel
+    .map((k, i) => {
+      const schluessel = `${domaene}:${i}`;
+      const offen = offeneKapitel.get(schluessel) ?? i === aktuell;
+      const fertig = k.stationen.filter((s) => s.status.absolviert).length;
+      return `
+      <details class="karte klapp-abschnitt kapitel" data-kapitel="${esc(schluessel)}" ${offen ? 'open' : ''}>
+        <summary>
+          <span class="kapitel-kopf">
+            <h2>${esc(k.titel || t('kapitel_weitere'))}</h2>
+            <span class="leise">${esc(t('kapitel_stand', { fertig, gesamt: k.stationen.length }))}</span>
+            ${k.text ? `<span class="kapitel-text">${esc(k.text)}</span>` : ''}
+          </span>
+        </summary>
+        ${stationslisteHtml(k.stationen, `themen:${domaene}`)}
+      </details>`;
+    })
+    .join('');
+}
+
+// Einstieg über das Ohr: das Werkzeug steht vor der Lektüre.
+function toeneKarteHtml() {
+  return `
+    <a class="wz-prominent-karte kapitel-einstieg" href="#/werkzeug/toene">
+      <span class="wz-prominent-icon" aria-hidden="true"><i class="fa-solid fa-music"></i></span>
+      <span class="wz-prominent-text">
+        <span class="wz-prominent-titel">${esc(t('theorie_einstieg_titel'))}</span>
+        <span class="wz-prominent-kurz leise">${esc(t('theorie_einstieg_text'))}</span>
+      </span>
+      <span class="wz-prominent-pfeil" aria-hidden="true"><i class="fa-solid fa-arrow-right"></i></span>
+    </a>`;
+}
+
 export function renderThemen(el, daten, domaene) {
   if (!domaene) {
     // Nur belegte Domänen zeigen (wie die Startseiten-Chips). Eine reine
@@ -125,10 +165,15 @@ export function renderThemen(el, daten, domaene) {
   const inhalt =
     pfad.stationen.length === 0
       ? leerHtml(t('leer_domaene'), 'fa-compass', entdeckenAktion())
-      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${stationslisteHtml(pfad.stationen, `themen:${domaene}`)}`;
+      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfad.kapitel ? kapitelHtml(pfad.kapitel, domaene) : stationslisteHtml(pfad.stationen, `themen:${domaene}`)}`;
   el.innerHTML = `
     ${landingHeroHtml('fa-layer-group', label('domaene', domaene), t('vorgeschlagene_reihenfolge'), 'pf-teal', `themen-${domaene}`)}
+    ${domaene === 'theorie' ? toeneKarteHtml() : ''}
     ${inhalt}`;
+  // `toggle` steigt nicht auf, deshalb je Kapitel ein Horcher.
+  for (const d of el.querySelectorAll('details[data-kapitel]')) {
+    d.addEventListener('toggle', () => offeneKapitel.set(d.dataset.kapitel, d.open));
+  }
 }
 
 // Genre-Achse (Stil): Hub über alle belegten Genres, dann je Genre eine
@@ -220,10 +265,10 @@ export function renderStil(el, daten, stil) {
 // Kacheln), mit Instrument die gebündelte Seite: Technik nach Stufe, Ausrüstung,
 // eingebetteter Könnens-Check und passende Werkzeuge. Ziel des mobilen „Lernen".
 const INSTR_WERKZEUGE = {
-  gitarre: ['stimmgeraet', 'griffbrett', 'metronom', 'pedalboard', 'verstaerker', 'ampbox', 'loops', 'noten', 'zeitlupe', 'recorder'],
-  bass: ['stimmgeraet', 'griffbrett', 'metronom', 'pedalboard', 'ampbox', 'loops', 'noten', 'zeitlupe', 'recorder'],
+  gitarre: ['stimmgeraet', 'griffbrett', 'toene', 'metronom', 'pedalboard', 'verstaerker', 'ampbox', 'loops', 'noten', 'zeitlupe', 'recorder'],
+  bass: ['stimmgeraet', 'griffbrett', 'toene', 'metronom', 'pedalboard', 'ampbox', 'loops', 'noten', 'zeitlupe', 'recorder'],
   schlagzeug: ['metronom', 'loops', 'noten', 'zeitlupe', 'struktur', 'recorder', 'mehrspur'],
-  gesang: ['stimmgeraet', 'recorder', 'zeitlupe', 'metronom', 'loops', 'struktur'],
+  gesang: ['stimmgeraet', 'toene', 'recorder', 'zeitlupe', 'metronom', 'loops', 'struktur'],
 };
 // Instrument -> Schema des Gear-Explorers (js/ansichten/werkzeug-explorer.js).
 const EXPLORER_ANSICHT = {
@@ -234,7 +279,7 @@ const WZ_ICON = {
   stimmgeraet: 'fa-wave-square', pedalboard: 'fa-layer-group', ampbox: 'fa-volume-high',
   struktur: 'fa-list-check', recorder: 'fa-microphone', mehrspur: 'fa-sliders',
   griffbrett: 'fa-guitar', noten: 'fa-music', zeitlupe: 'fa-hourglass-start',
-  verstaerker: 'fa-volume-high',
+  verstaerker: 'fa-volume-high', toene: 'fa-music',
 };
 const INSTR_STUFEN = ['einsteiger', 'fortgeschritten', 'experte'];
 function instrumentStufe(baustein) {
@@ -270,7 +315,7 @@ function instrumentReiterInhalt(daten, domaene, pfad, id) {
       ? gruppen.map(({ stufe, st }) => `<h3 class="instr-stufe-titel"><span class="chip chip-stufe chip-stufe-${esc(stufe)}">${esc(label('kompetenzstufe', stufe))}</span></h3>${stationslisteHtml(st, kontext)}`).join('')
       : `<p class="leise">${esc(t('instrument_leer_abschnitt'))}</p>`;
   };
-  if (id === 'theorie') return `${balkenHtml(projektion(pfad.theorie.map((s) => s.baustein)))}${stufenListe(pfad.theorie)}`;
+  if (id === 'theorie') return `<p class="chip-zeile"><a class="chip chip-akzent instr-wz-chip" href="#/pfad/themen/theorie"><i class="fa-solid fa-book-open" aria-hidden="true"></i> ${esc(t('theorie_nach_kapiteln'))}</a></p>${balkenHtml(projektion(pfad.theorie.map((s) => s.baustein)))}${stufenListe(pfad.theorie)}`;
   if (id === 'praxis') return `${balkenHtml(projektion(pfad.praxis.map((s) => s.baustein)))}${stufenListe(pfad.praxis)}`;
   if (id === 'tools') {
     const chips = (INSTR_WERKZEUGE[domaene] || [])

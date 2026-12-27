@@ -306,6 +306,35 @@ DATEI_AUSNAHMEN = {
 VENDOR_OHNE_SHELL = {'vendor/alphatab/alphatab.core.min.js', 'vendor/neural-amp-modeler-wasm/index.js'}
 
 
+def pruefe_themen_kapitel(fehler, warnung, bausteine, domaenen):
+    """Kapitel langer Themenseiten: bekannte Domäne, jeder Baustein genau einmal,
+    keiner fehlt, und Voraussetzungen stehen vor dem, was auf ihnen aufbaut."""
+    for domaene, kapitel in lade('data/themen-kapitel.json').items():
+        if domaene == '_meta':
+            continue
+        if domaene not in domaenen:
+            fehler.append(f'themen-kapitel: unbekannte Domäne "{domaene}"')
+        soll = {b['id']: b for b in bausteine
+                if domaene in b['domaene'] and b.get('typ') != 'umgebungs_baustein'
+                and b['kompetenzstufe'] != ['trainer']}
+        platz = {}
+        for k in kapitel:
+            if not k.get('titel') or not k.get('text'):
+                fehler.append(f'themen-kapitel {domaene}: Kapitel ohne titel oder text')
+            for bid in k['bausteine']:
+                if bid in platz:
+                    fehler.append(f'themen-kapitel {domaene}: "{bid}" steht doppelt')
+                platz[bid] = len(platz)
+        for bid in sorted(platz.keys() - soll.keys()):
+            fehler.append(f'themen-kapitel {domaene}: "{bid}" gehört nicht zu dieser Domäne')
+        for bid in sorted(soll.keys() - platz.keys()):
+            warnung.append(f'themen-kapitel {domaene}: "{bid}" fehlt und landet unter „Weitere“')
+        for bid in platz.keys() & soll.keys():
+            for vor in soll[bid].get('voraussetzungen') or []:
+                if platz.get(vor, -1) > platz[bid]:
+                    warnung.append(f'themen-kapitel {domaene}: "{bid}" steht vor seiner Voraussetzung "{vor}"')
+
+
 def pruefe_verstaerker(fehler, sw_shell):
     """Verstärker-Aufnahmen: Datei da und lesbar, Herkunft vermerkt, nicht in SHELL.
     Und die drei Engine-Dateien liegen nebeneinander (index.js sucht die anderen)."""
@@ -910,6 +939,8 @@ def main():
     idset = set(quelle)
 
     titel = lade('data/labels/de.json').get('bausteine', {})
+
+    pruefe_themen_kapitel(fehler, warnung, bausteine, voka.get('domaene') or [])
 
     for b in bausteine:
         bid = b['id']

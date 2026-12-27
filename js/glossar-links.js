@@ -43,6 +43,17 @@ const ZUSATZFORMEN = {
   gl_093: ['Shouts'],
   gl_099: ['Overdrives'],
   gl_110: ['Signalketten'],
+  gl_112: ['Grundtöne'],
+  gl_113: ['Halbtöne', 'Ganztöne'],
+  gl_114: ['Oktaven'],
+  // „Intervallen“ fehlt mit Absicht: „in Intervallen üben“ meint Belastung und Pause.
+  gl_115: ['Intervalle'],
+  gl_116: ['Quinten'],
+  gl_117: ['Terzen'],
+  gl_118: ['Tonleitern', 'Skalen'],
+  gl_119: ['Dreiklänge'],
+  gl_120: ['Tonarten'],
+  gl_121: ['Dissonanzen'],
 };
 
 // Begriffe, die in einem bestimmten Baustein etwas ANDERES meinen als im Glossar

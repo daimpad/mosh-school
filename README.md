@@ -45,11 +45,11 @@ ausdrücklich **nicht** ist: [`docs/ueber-zerrer.md`](docs/ueber-zerrer.md).
 
 | | |
 | --- | --- |
-| **509** Bausteine | über 61 Inhaltsdateien, 4 Instrumente + 5 Querschnitts-Domänen |
+| **552** Bausteine | über 66 Inhaltsdateien, 4 Instrumente + 5 Querschnitts-Domänen |
 | **288** Fehlerbilder | Trainer-Layer: typische Fehler als Diagnose |
 | **41** Trainingseinheiten | kuratierte Sitzungen (Erwärmung → Hauptteil → Ausklang) |
 | **16** Genres | von Hardcore bis Noise Rock |
-| **823** SVG-Grafiken | 797 Motive (509 Bausteine + 288 Fehlerbilder) + 26 Lehrgrafiken, alle deterministisch erzeugt |
+| **919** SVG-Grafiken | 840 Motive (552 Bausteine + 288 Fehlerbilder) + 79 Lehrgrafiken, alle deterministisch erzeugt |
 | **16** Werkzeuge | die klingenden auf einem gemeinsamen, DOM-freien Audio-Kern |
 
 ## Features
@@ -59,14 +59,14 @@ ausdrücklich **nicht** ist: [`docs/ueber-zerrer.md`](docs/ueber-zerrer.md).
 | 🎸 **Vier Instrumente** | Gitarre, Bass, Schlagzeug, Gesang — je nach Könnensstufe (Einsteiger → Fortgeschritten → Profi). |
 | 🔥 **Genre-Achse** | Hardcore, Metalcore, Thrash, Death, Black, Doom, Crust, Grindcore, Powerviolence, Sludge, Deathcore, Djent, Stoner/Post-Metal, Screamo, Mathcore, Noise Rock. |
 | 🧭 **Nach Tätigkeit geordnet** | Lernen · Üben · Songwriting · Experimentieren — Werkzeuge tauchen dort auf, wo man sie braucht. |
-| 🛠️ **Werkzeuge** | Metronom mit Tempo-Ramp, Stimmgerät (deckt den ganzen Tuning-Pool ab, bis hinunter zu 27,5 Hz), Play-along-Loops, Pattern-Bibliothek, Griffbrett für Skalen und Akkorde, ASCII-Tabulatur, Guitar-Pro-Dateien als Noten und Tab mit Mitspiel-Tempo, Zeitlupe für eigene Aufnahmen (langsamer bei gleicher Tonhöhe), Gear-Explorer, Verstärker-Simulator mit High-Gain-Aufnahmen (auch für die eigene Gitarre), Pedalboard- & Amp/Box-Baukasten, Song-Struktur, Riff- & Mehrspur-Recorder. |
+| 🛠️ **Werkzeuge** | Metronom mit Tempo-Ramp, Stimmgerät (deckt den ganzen Tuning-Pool ab, bis hinunter zu 27,5 Hz), Play-along-Loops, Pattern-Bibliothek, „Töne & Akkorde“ (Musiktheorie zum Hören und Bauen, mit Hörtest), Griffbrett für Skalen und Akkorde, ASCII-Tabulatur, Guitar-Pro-Dateien als Noten und Tab mit Mitspiel-Tempo, Zeitlupe für eigene Aufnahmen (langsamer bei gleicher Tonhöhe), Gear-Explorer, Verstärker-Simulator mit High-Gain-Aufnahmen (auch für die eigene Gitarre), Pedalboard- & Amp/Box-Baukasten, Song-Struktur, Riff- & Mehrspur-Recorder. |
 | 🎛️ **Zerr-Labor** | Zehn Zerrkennlinien und fünf synthetisierte Boxen-Impulsantworten — hörbar **und** sichtbar als Übertragungskurve. Als Signal fünf Clips aus echten Gitarren-Einzeltönen im Direktsignal (ohne Verstärker, ohne Zerre): Chugs, Anschlagsdynamik, Powerchord, stehender Ton, hohe Lage. |
 | 🩺 **Trainer-Layer** | Typische Fehlerbilder als Diagnose — mit abstrakten, monochromen SVG-Grafiken. |
 | 🖼️ **Shows** | Vergangene Abende des Kollektivs (`#/shows`), dokumentiert über ihre Flyer — ein Mikro-CMS aus zwei Orten: `data/shows.json` und `images/shows/`, beides über die GitHub-Weboberfläche pflegbar, ohne Build-Schritt. |
 | ✍️ **Editor im Browser** | Unter `#/shows/login` ein Formular für eine Show: Markdown-Text, Flyer-Bild wird im Browser auf Zielmaß gerechnet, Live-Vorschau mit demselben Code, der auch die echte Seite rendert. Speichert Bild und JSON als **einen** Commit auf einen Zweig — ohne Server, ohne Backend, über die GitHub-API. |
 | 🎲 **Experimentieren** | Impuls-Karten, Gefühlslandkarte (Gefühl → Genre) und Genre-Mix-Generator. |
 | 📴 **Offline-first PWA** | Service Worker cacht die ganze Hülle; einmal geladen, läuft alles ohne Netz. Nur Fotos und Klangproben bleiben bewusst draußen — sie kommen beim ersten Gebrauch und werden dann mitgecacht. |
-| 🔎 **Crawlbare Zwillingsseiten** | 546 statische Seiten unter echten Pfad-URLs — für Suchmaschinen, die hinter `#/` nicht schauen. |
+| 🔎 **Crawlbare Zwillingsseiten** | 589 statische Seiten unter echten Pfad-URLs — für Suchmaschinen, die hinter `#/` nicht schauen. |
 
 ## Live ausprobieren
 

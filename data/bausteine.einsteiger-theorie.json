@@ -33,6 +33,169 @@
   ],
   "bausteine": [
     {
+      "id": "ton_und_tonhoehe",
+      "anzeigetitel": {
+        "de": "Was ein Ton ist"
+      },
+      "domaene": [
+        "theorie"
+      ],
+      "kompetenzstufe": [
+        "einsteiger"
+      ],
+      "typ": "micro",
+      "erklaerteil": {
+        "de": "Zupfst du eine Saite, schwingt sie hin und her und stößt dabei die Luft an. Kommt diese Bewegung regelmäßig, hörst du einen Ton. Ist sie unregelmäßig, hörst du ein Geräusch, etwa ein Becken oder das Kratzen des Plektrums.\n\nWie hoch der Ton klingt, hängt nur davon ab, wie oft die Saite pro Sekunde schwingt. Das misst man in Hertz (Hz). Die tiefe E-Saite einer Gitarre schwingt gut 82-mal pro Sekunde, also mit 82 Hz. Kürzer, dünner oder straffer heißt schneller, und schneller heißt höher. Deshalb klingt ein gegriffener Ton höher als die leere Saite, und deshalb stimmt man tiefer, indem man die Saite lockert.\n\nGreifst du die Saite genau in der Mitte, am zwölften Bund, schwingt sie doppelt so schnell. Das klingt nach demselben Ton, nur höher. Dieser Abstand heißt Oktave, und beide Töne tragen denselben Namen.\n\nDass eine Gitarre anders klingt als eine Stimme auf demselben Ton, liegt an den Obertönen. Neben der Grundschwingung schwingt die Saite gleichzeitig in Hälften, Dritteln und Vierteln. Das hörst du nicht als einzelne Töne, sondern als Klangfarbe. Verzerrung hebt genau diese Obertöne stark an."
+      },
+      "uebungsteil": {
+        "de": {
+          "titel": "Eine Saite, drei Tonhöhen",
+          "ziel": "Hören, wie Saitenlänge und Tonhöhe zusammenhängen.",
+          "schritte": [
+            "Spiel eine leere Saite und lass sie ausklingen.",
+            "Greif dieselbe Saite am zwölften Bund. Hör auf das „gleich, nur höher“.",
+            "Geh vom zwölften Bund einen Bund nach unten und wieder zurück. Achte darauf, wie schnell „gleich“ zu „falsch“ wird.",
+            "Leg den Finger nur leicht über den zwölften Bund, ohne zu drücken, und zupf. Das ist der erste Oberton: Die Saite schwingt in zwei Hälften."
+          ],
+          "steigerung": "Such die Obertöne auch über dem siebten und dem fünften Bund. Sie klingen noch höher.",
+          "selbstkontrolle": "Du kannst in einem Satz erklären, warum der zwölfte Bund genauso heißt wie die leere Saite."
+        }
+      }
+    },
+    {
+      "id": "zwoelf_toene",
+      "anzeigetitel": {
+        "de": "Zwölf Töne: Halbton und Ganzton"
+      },
+      "domaene": [
+        "theorie"
+      ],
+      "kompetenzstufe": [
+        "einsteiger"
+      ],
+      "typ": "micro",
+      "voraussetzungen": [
+        "ton_und_tonhoehe"
+      ],
+      "erklaerteil": {
+        "de": "Zwischen einem Ton und seiner Oktave liegen zwölf gleich große Schritte. Einer davon heißt Halbton und ist auf Gitarre und Bass genau ein Bund. Zwei Halbtöne ergeben einen Ganzton, also zwei Bünde. Mehr Töne gibt es in fast aller westlichen Musik nicht. Jedes Riff, das du kennst, besteht aus diesen zwölf.\n\nSieben davon haben einfache Namen: C, D, E, F, G, A, B. Die fünf dazwischen bekommen ein Zeichen: ♯ heißt einen Halbton höher, ♭ einen Halbton tiefer. F♯ und G♭ sind also derselbe Bund. Zwischen E und F und zwischen B und C liegt kein Ton dazwischen, dort ist der Abstand schon ein Halbton.\n\nEin Stolperstein: Im deutschen Musikunterricht heißt das B oft H, und unser B♭ heißt dort B. In Tabs, Stimmgeräten und in der Szene ist die englische Schreibweise üblich, deshalb steht sie auch hier.\n\nMehr als das Zählen von Bünden brauchst du am Anfang nicht. Alles Weitere, also Intervalle, Tonleitern und Akkorde, ist nur die Frage, welche der zwölf Töne du nimmst und wie weit sie auseinanderliegen."
+      },
+      "uebungsteil": {
+        "de": {
+          "titel": "Alle zwölf Töne einmal durch",
+          "ziel": "Die Namen auf einer Saite finden und Halb- von Ganztönen am Klang unterscheiden.",
+          "schritte": [
+            "Spiel die tiefe E-Saite Bund für Bund von 0 bis 12 und sprich die Namen mit: E, F, F♯, G, G♯, A, B♭, B, C, C♯, D, E♭, E.",
+            "Spiel nur Halbtöne hin und her, zum Beispiel Bund 0 und 1. Merk dir die Enge.",
+            "Spiel nur Ganztöne, zum Beispiel Bund 0 und 2. Das klingt nach einem normalen Schritt.",
+            "Wechsle zwischen beiden, ohne hinzusehen, und sag jedes Mal, was es war."
+          ],
+          "steigerung": "Such denselben Ton auf einer zweiten Saite. Das E liegt auch auf der A-Saite im siebten Bund.",
+          "selbstkontrolle": "Du findest auf der tiefen Saite jeden der sieben einfachen Töne in ein paar Sekunden."
+        }
+      },
+      "demonstration": {
+        "typ": "tab",
+        "instrument": "gitarre",
+        "tuning": [
+          "E2",
+          "A2",
+          "D3",
+          "G3",
+          "B3",
+          "E4"
+        ],
+        "saiten_reihenfolge": "6_ist_tiefste",
+        "taktart": "4/4",
+        "bpm": 90,
+        "aufloesung": 8,
+        "takte": 2,
+        "loop": false,
+        "klang": "clean",
+        "events": [
+          {
+            "schritt": 0,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 1,
+            "saite": 6,
+            "bund": 1,
+            "technik": "normal"
+          },
+          {
+            "schritt": 2,
+            "saite": 6,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 3,
+            "saite": 6,
+            "bund": 3,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 6,
+            "bund": 4,
+            "technik": "normal"
+          },
+          {
+            "schritt": 5,
+            "saite": 6,
+            "bund": 5,
+            "technik": "normal"
+          },
+          {
+            "schritt": 6,
+            "saite": 6,
+            "bund": 6,
+            "technik": "normal"
+          },
+          {
+            "schritt": 7,
+            "saite": 6,
+            "bund": 7,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 6,
+            "bund": 8,
+            "technik": "normal"
+          },
+          {
+            "schritt": 9,
+            "saite": 6,
+            "bund": 9,
+            "technik": "normal"
+          },
+          {
+            "schritt": 10,
+            "saite": 6,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 11,
+            "saite": 6,
+            "bund": 11,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 6,
+            "bund": 12,
+            "technik": "normal"
+          }
+        ],
+        "hinweis": "Alle zwölf Töne auf der tiefen E-Saite, Bund für Bund. Der letzte Ton heißt wieder E: eine Oktave höher."
+      }
+    },
+    {
       "id": "intervalle_grundlagen",
       "anzeigetitel": {
         "de": "Intervalle: das Rohmaterial"
@@ -45,24 +208,306 @@
       ],
       "typ": "micro",
       "erklaerteil": {
-        "de": "Ein Intervall ist der Abstand zwischen zwei Tönen — das Rohmaterial, aus dem Riffs und Akkorde gebaut sind. Für Metal sind vor allem drei Klangcharaktere wichtig: Die Oktave klingt wie „derselbe Ton, nur höher“, die Quinte klingt stabil und kraftvoll, und die kleine Sekunde — zwei direkt benachbarte Töne — klingt eng und spannungsgeladen.\n\nGenau diese Charaktere hörst du in der Musik wieder: Die Quinte trägt den Powerchord, die kleine Sekunde sorgt für das Bedrohliche in vielen Death- und Black-Metal-Riffs. Wer Intervalle am Klang erkennt, versteht Riffs schneller und kann sie leichter nachspielen oder selbst bauen.\n\nDu brauchst dafür kein Notenlesen: Es reicht, die Abstände bewusst zu hören und zu benennen. Jedes Instrument (oder eine Piano-App) taugt als Tonquelle."
+        "de": "Ein Intervall ist der Abstand zwischen zwei Tönen — das Rohmaterial, aus dem Riffs und Akkorde gebaut sind. Für Metal sind vor allem drei Klangcharaktere wichtig: Die Oktave klingt wie „derselbe Ton, nur höher“, die Quinte klingt stabil und kraftvoll, und die kleine Sekunde — zwei direkt benachbarte Töne — klingt eng und spannungsgeladen.\n\nGenau diese Charaktere hörst du in der Musik wieder: Die Quinte trägt den Powerchord, die kleine Sekunde sorgt für das Bedrohliche in vielen Death- und Black-Metal-Riffs. Wer Intervalle am Klang erkennt, versteht Riffs schneller und kann sie leichter nachspielen oder selbst bauen.\n\nDu brauchst dafür kein Notenlesen: Es reicht, die Abstände bewusst zu hören und zu benennen. Jedes Instrument taugt als Tonquelle. Hast du gerade keins da, spielt dir das Werkzeug „Töne & Akkorde“ alle Abstände vor."
       },
       "uebungsteil": {
         "de": {
           "titel": "Drei Intervalle am Klang erkennen",
           "ziel": "Oktave, Quinte und kleine Sekunde sicher unterscheiden.",
           "schritte": [
-            "Spiel auf einem Instrument oder einer App einen Grundton und dazu die Oktave — hör auf das „gleich, nur höher“.",
+            "Spiel auf deinem Instrument oder im Werkzeug „Töne & Akkorde“ einen Grundton und dazu die Oktave — hör auf das „gleich, nur höher“.",
             "Spiel denselben Grundton mit der Quinte darüber und merk dir den stabilen, offenen Klang.",
             "Spiel den Grundton mit dem direkt benachbarten Ton (kleine Sekunde) und vergleich die Reibung mit den beiden anderen Klängen."
           ],
-          "steigerung": "Lass dir die drei Intervalle in zufälliger Reihenfolge vorspielen (App oder eine zweite Person) und benenne sie nur nach Gehör.",
+          "steigerung": "Mach den Hörtest im Werkzeug „Töne & Akkorde“ und benenne die drei Intervalle nur nach Gehör.",
           "selbstkontrolle": "Du erkennst die drei Intervalle zuverlässig, ohne hinzusehen."
         }
       },
       "transfer_herkunft": [
         "KLV"
+      ],
+      "voraussetzungen": [
+        "zwoelf_toene"
       ]
+    },
+    {
+      "id": "tonleiter_und_stufen",
+      "anzeigetitel": {
+        "de": "Tonleitern: Muster aus Schritten"
+      },
+      "domaene": [
+        "theorie"
+      ],
+      "kompetenzstufe": [
+        "einsteiger"
+      ],
+      "typ": "micro",
+      "voraussetzungen": [
+        "zwoelf_toene",
+        "intervalle_grundlagen"
+      ],
+      "erklaerteil": {
+        "de": "Eine Tonleiter ist eine Auswahl aus den zwölf Tönen, meist sind es sieben. Sie beginnt auf einem Grundton und läuft bis zu seiner Oktave. Ihren Charakter bekommt sie nicht vom Anfangston, sondern vom Muster der Schritte dazwischen.\n\nDur geht so: ganz, ganz, halb, ganz, ganz, ganz, halb. Natürliches Moll geht so: ganz, halb, ganz, ganz, halb, ganz, ganz. Verschiebst du das Muster auf einen anderen Grundton, bleibt der Charakter gleich. Deshalb kannst du ein Riff in Drop C lernen und in E spielen, und es ist noch dasselbe Riff.\n\nDie Töne einer Leiter zählt man durch und nennt sie Stufen. Die 1 ist der Grundton, die 5 die Quinte. Gemessen wird an Dur: Liegt ein Ton tiefer als dort, bekommt er ein ♭. Moll hat eine ♭3, eine ♭6 und eine ♭7. Drei Töne sind einen Bund tiefer gerutscht, und aus hell wird dunkel. Phrygisch senkt zusätzlich die 2, das ist die drohende Farbe vieler Death- und Black-Metal-Riffs.\n\nDie Zahlen sind praktischer als Tonnamen. „1, ♭2, 1“ beschreibt ein Riff in jeder Stimmung, „E, F, E“ nur in einer."
+      },
+      "uebungsteil": {
+        "de": {
+          "titel": "Dur zu Moll umbauen",
+          "ziel": "Hören, welche drei Töne den Unterschied zwischen Dur und Moll machen.",
+          "schritte": [
+            "Spiel Dur auf der tiefen Saite: Bund 0, 2, 4, 5, 7, 9, 11, 12.",
+            "Spiel natürliches Moll: Bund 0, 2, 3, 5, 7, 8, 10, 12.",
+            "Spiel nur die Stellen, an denen sich beide unterscheiden, nacheinander: 4 und 3, 9 und 8, 11 und 10.",
+            "Senk in der Moll-Leiter jetzt noch Bund 2 auf Bund 1. Das ist Phrygisch."
+          ],
+          "steigerung": "Spiel dasselbe Muster ab einem anderen Bund und prüf, ob der Charakter bleibt.",
+          "selbstkontrolle": "Du hörst nach wenigen Tönen, ob eine Leiter Dur oder Moll ist, und kannst sagen, welcher Ton es verrät."
+        }
+      },
+      "demonstration": {
+        "typ": "tab",
+        "instrument": "gitarre",
+        "tuning": [
+          "E2",
+          "A2",
+          "D3",
+          "G3",
+          "B3",
+          "E4"
+        ],
+        "saiten_reihenfolge": "6_ist_tiefste",
+        "taktart": "4/4",
+        "bpm": 100,
+        "aufloesung": 8,
+        "takte": 2,
+        "loop": false,
+        "klang": "clean",
+        "events": [
+          {
+            "schritt": 0,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 1,
+            "saite": 6,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 2,
+            "saite": 6,
+            "bund": 4,
+            "technik": "normal"
+          },
+          {
+            "schritt": 3,
+            "saite": 6,
+            "bund": 5,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 6,
+            "bund": 7,
+            "technik": "normal"
+          },
+          {
+            "schritt": 5,
+            "saite": 6,
+            "bund": 9,
+            "technik": "normal"
+          },
+          {
+            "schritt": 6,
+            "saite": 6,
+            "bund": 11,
+            "technik": "normal"
+          },
+          {
+            "schritt": 7,
+            "saite": 6,
+            "bund": 12,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 6,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 9,
+            "saite": 6,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 10,
+            "saite": 6,
+            "bund": 3,
+            "technik": "normal"
+          },
+          {
+            "schritt": 11,
+            "saite": 6,
+            "bund": 5,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 6,
+            "bund": 7,
+            "technik": "normal"
+          },
+          {
+            "schritt": 13,
+            "saite": 6,
+            "bund": 8,
+            "technik": "normal"
+          },
+          {
+            "schritt": 14,
+            "saite": 6,
+            "bund": 10,
+            "technik": "normal"
+          },
+          {
+            "schritt": 15,
+            "saite": 6,
+            "bund": 12,
+            "technik": "normal"
+          }
+        ],
+        "hinweis": "Erst Dur, dann natürliches Moll, beide ab dem tiefen E. Nur drei Töne liegen einen Bund tiefer."
+      }
+    },
+    {
+      "id": "dreiklang_bauen",
+      "anzeigetitel": {
+        "de": "Wie ein Akkord entsteht"
+      },
+      "domaene": [
+        "theorie"
+      ],
+      "kompetenzstufe": [
+        "einsteiger"
+      ],
+      "typ": "micro",
+      "voraussetzungen": [
+        "tonleiter_und_stufen"
+      ],
+      "erklaerteil": {
+        "de": "Ein Akkord sind mehrere Töne, die zusammen klingen. Der einfachste volle Akkord ist der Dreiklang. Das Rezept: Nimm aus der Tonleiter jeden zweiten Ton, also die Stufen 1, 3 und 5. Sie heißen Grundton, Terz und Quinte.\n\nJeder der drei hat eine Aufgabe. Der Grundton gibt dem Akkord den Namen. Die Quinte gibt ihm Halt. Die Terz entscheidet über die Stimmung: Liegt sie vier Halbtöne über dem Grundton, klingt der Akkord nach Dur, bei drei Halbtönen nach Moll. Ein einziger Bund macht also den ganzen Unterschied. E-Dur besteht aus E, G♯ und B, E-Moll aus E, G und B.\n\nLässt du die Terz weg, bleibt der Powerchord. Er ist weder Dur noch Moll. Ersetzt du die Terz durch die Sekunde oder die Quarte, bekommst du einen Sus-Akkord, der schwebt und weiterwill. Senkst du beim Moll-Akkord auch noch die Quinte, entsteht ein verminderter Akkord, der jeden Halt verliert. Legst du auf den Dreiklang noch eine Terz, kommt die Septime dazu.\n\nMehr steckt nicht dahinter. Auf der Gitarre greifst du oft fünf oder sechs Saiten, aber es sind dieselben drei Töne, nur mehrfach."
+      },
+      "uebungsteil": {
+        "de": {
+          "titel": "Dur, Moll und Powerchord aus drei Tönen",
+          "ziel": "Einen Dreiklang selbst zusammensetzen und die Wirkung der Terz hören.",
+          "schritte": [
+            "Greif E-Dur auf drei Saiten: D-Saite Bund 2 (E), G-Saite Bund 1 (G♯), B-Saite leer (B). Spiel erst einzeln, dann zusammen.",
+            "Nimm den Finger von der G-Saite. Aus G♯ wird G, aus Dur wird Moll.",
+            "Wechsle ein paar Mal hin und her und hör nur auf diesen einen Ton.",
+            "Spiel nur Grundton und Quinte, also D-Saite Bund 2 und die leere B-Saite. Das ist der Klang ohne Terz."
+          ],
+          "steigerung": "Spiel alle drei Varianten verzerrt. Achte darauf, welche fest bleibt und welche rau wird.",
+          "selbstkontrolle": "Du kannst sagen, welcher Ton Dur von Moll trennt, und ihn im Griff zeigen."
+        }
+      },
+      "demonstration": {
+        "typ": "tab",
+        "instrument": "gitarre",
+        "tuning": [
+          "E2",
+          "A2",
+          "D3",
+          "G3",
+          "B3",
+          "E4"
+        ],
+        "saiten_reihenfolge": "6_ist_tiefste",
+        "taktart": "4/4",
+        "bpm": 80,
+        "aufloesung": 8,
+        "takte": 2,
+        "loop": false,
+        "klang": "clean",
+        "events": [
+          {
+            "schritt": 0,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 1,
+            "saite": 3,
+            "bund": 1,
+            "technik": "normal"
+          },
+          {
+            "schritt": 2,
+            "saite": 2,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 3,
+            "bund": 1,
+            "technik": "normal"
+          },
+          {
+            "schritt": 4,
+            "saite": 2,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 8,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 9,
+            "saite": 3,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 10,
+            "saite": 2,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 4,
+            "bund": 2,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 3,
+            "bund": 0,
+            "technik": "normal"
+          },
+          {
+            "schritt": 12,
+            "saite": 2,
+            "bund": 0,
+            "technik": "normal"
+          }
+        ],
+        "hinweis": "Erst E-Dur (E, G♯, B), dann E-Moll (E, G, B), jeweils einzeln und dann zusammen. Nur der mittlere Ton ändert sich, um einen Bund."
+      }
     },
     {
       "id": "powerchord_theorie",
@@ -77,7 +522,8 @@
       ],
       "typ": "micro",
       "voraussetzungen": [
-        "intervalle_grundlagen"
+        "intervalle_grundlagen",
+        "dreiklang_bauen"
       ],
       "erklaerteil": {
         "de": "Der Powerchord besteht nur aus Grundton und Quinte — die Terz, die einen Akkord nach Dur oder Moll klingen lässt, fehlt bewusst. Das ist kein Zufall, sondern Physik: Starke Verzerrung erzeugt zu jedem gespielten Ton zusätzliche Obertöne und Kombinationstöne. Je mehr unterschiedliche Intervalle im Akkord stecken, desto mehr dieser Zusatztöne reiben sich — der Klang wird matschig.\n\nGrundton und Quinte vertragen sich dabei besonders gut, weil ihre Obertonreihen stark überlappen. Deshalb bleibt der Powerchord auch unter extremer Verzerrung klar und wuchtig, während ein voller Dur-Akkord zerfällt.\n\nDiese eine Idee erklärt viel Metal-Harmonik: Das Genre baut auf Powerchords und Einzeltonlinien, und Farben wie Dur oder Moll entstehen eher durch die Melodie- und Riff-Töne drumherum als durch volle Akkorde."
@@ -103,7 +549,8 @@
         "black_metal"
       ],
       "voraussetzungen": [
-        "intervalle_grundlagen"
+        "intervalle_grundlagen",
+        "tonleiter_und_stufen"
       ],
       "erklaerteil": {
         "de": "Die meisten Metal-Riffs schöpfen aus Moll — der Tonleiter, die dunkler und schwerer klingt als Dur. Noch eine Stufe düsterer wird es mit Phrygisch: Diese Tonleiter unterscheidet sich vom natürlichen Moll durch einen einzigen Ton, die tiefergelegte zweite Stufe. Genau dieser Halbton direkt über dem Grundton (die kleine Sekunde) erzeugt das Bedrohliche, „Böse“, das du aus unzähligen Death- und Black-Metal-Riffs kennst.\n\nDu musst dafür keine Tonleitern auswendig lernen. Wichtiger ist, die Farbe zu hören: Dur klingt offen, Moll dunkel, Phrygisch bedrohlich eng. Riffs pendeln oft zwischen dem Grundton und dieser kleinen Sekunde, um Spannung aufzubauen.\n\nWenn du diese Farbe erkennst, verstehst du, warum ein Riff so klingt, wie es klingt — und kannst beim eigenen Schreiben gezielt danach greifen."

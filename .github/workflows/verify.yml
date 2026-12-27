@@ -137,6 +137,10 @@ jobs:
       - name: Schlagzeugnoten zeigen dieselben Schlaege wie das Raster
         run: node scripts/pruefe_schlagzeugnoten.mjs
 
+      # Stufen, Akkordnamen und die Akkorde einer Tonart im Werkzeug „Toene & Akkorde".
+      - name: Tonleitern, Akkorde und Tonarten
+        run: node scripts/pruefe_tonlehre.mjs
+
       # Tempo, Tonhoehe und Schleife der Zeitlupe, gerechnet mit dem echten WASM
       # aus vendor/signalsmith-stretch. Mit deren Vorgabewerten faellt sie durch.
       - name: Tonhoehe und Tempo der Zeitlupe

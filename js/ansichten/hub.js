@@ -108,6 +108,7 @@ export function renderLernen(el, daten) {
         titel: t('hub_lernen_wissen'),
         kacheln: [
           kachel({ href: '#/werkzeug/explorer', hue: 'pf-teal', icon: 'fa-microchip', titel: t('wz_explorer_titel'), text: t('wz_explorer_kurz') }),
+          kachel({ href: '#/werkzeug/toene', hue: 'pf-teal', icon: 'fa-music', titel: t('wz_toene_titel'), text: t('wz_toene_kurz') }),
           kachel({ href: '#/werkzeug/griffbrett', hue: 'pf-teal', icon: 'fa-guitar', titel: t('wz_griffbrett_titel'), text: t('wz_griffbrett_kurz') }),
           kachel({ href: '#/koennenscheck', hue: 'pf-teal', icon: 'fa-flag-checkered', titel: t('nav_koennenscheck'), text: t('koennenscheck_untertitel') }),
           kachel({ href: '#/brand-alert', hue: 'pf-magenta', icon: 'fa-triangle-exclamation', titel: t('nav_brand_alert'), text: t('ba_untertitel') }),
