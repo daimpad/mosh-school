@@ -4656,4 +4656,5 @@ a.stufen-anker:hover, a.stufen-anker:focus-visible { border-color: var(--primaer
 .zerr-beschreibung { flex: 1 1 16rem; min-width: 0; }
 .zerr-beschreibung h3 { margin-top: 0; }
 .zerr-beschreibung code { font-size: 0.82rem; word-break: break-word; }
-.zerrlabor-seite input[type="range"] { width: min(22rem, 100%); }
+.zerrlabor-seite input[type="range"], .verstaerker-seite input[type="range"] { width: min(22rem, 100%); accent-color: var(--primaer); }
+.verstaerker-seite .wz-feld label { display: block; }

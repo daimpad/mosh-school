@@ -9,7 +9,7 @@
       "mikro_abstand_cm/mikro_pegel": "Laufzeit des zweiten Schallwegs — erzeugt den Kammfilter der Mikrofonposition",
       "reflexion_ms/_pegel": "abklingende Gehäuse-Reflexionen; offene Gehäuse länger und lauter als geschlossene",
       "dauer_ms": "Länge der Impulsantwort",
-      "ausgleich": "Ausgangs-Gain, damit die Bauarten gleich laut vergleichbar sind"
+      "ausgleich": "Ausgangs-Gain, damit das Signal mit Box so laut ist wie ohne (gemessen an Gitarrenclips, geprüft in scripts/pruefe_boxen.py)"
     }
   },
   "boxen": [
@@ -32,7 +32,7 @@
         { "hz": 4200, "db": -3.0, "guete": 5 }
       ],
       "dauer_ms": 70,
-      "ausgleich": 2.4,
+      "ausgleich": 0.18,
       "hinweis": {
         "de": "Die Standardbauart im Metal: geschlossenes Gehäuse, vier Zwölfzöller. Straffer Bass ohne Rückwandatmung, kräftiger Präsenzbuckel um 2,4 kHz — daher kommt der Biss, den ein Riff im Bandkontext braucht."
       }
@@ -55,7 +55,7 @@
         { "hz": 3600, "db": 2.0, "guete": 4 }
       ],
       "dauer_ms": 90,
-      "ausgleich": 2.6,
+      "ausgleich": 0.18,
       "hinweis": {
         "de": "Offenes Gehäuse, ein Zwölfzöller: weniger Tiefbass, mehr Luft und Raum. Für Punk, Crust und alles, was eher schneiden als drücken soll — im dichten Mix setzt sich das schlechter durch als eine geschlossene Box."
       }
@@ -78,7 +78,7 @@
         { "hz": 2600, "db": 1.5, "guete": 4 }
       ],
       "dauer_ms": 80,
-      "ausgleich": 3.0,
+      "ausgleich": 0.12,
       "hinweis": {
         "de": "Dunkle, träge Bauart mit früh einsetzendem Höhenabfall — die Doom- und Sludge-Ecke. Nimmt einer harschen Zerre die Schärfe und lässt das Gewicht stehen; für schnelle Riffs verwischt sie zu viel."
       }
@@ -101,7 +101,7 @@
         { "hz": 2800, "db": 2.0, "guete": 5 }
       ],
       "dauer_ms": 90,
-      "ausgleich": 2.2,
+      "ausgleich": 0.09,
       "hinweis": {
         "de": "Acht Zehnzöller: viele kleine Membranen, die schnell reagieren. Der Mittenbuckel um 900 Hz ist der Grund, warum ein angezerrter Bass damit im Mix hörbar bleibt, statt nur zu wummern."
       }
@@ -124,7 +124,7 @@
         { "hz": 1800, "db": 1.5, "guete": 4 }
       ],
       "dauer_ms": 110,
-      "ausgleich": 2.4,
+      "ausgleich": 0.06,
       "hinweis": {
         "de": "Ein Fünfzehnzöller: tiefer und weicher, dafür träger und deutlich dunkler. Trägt getragene Doom-Linien, verliert bei schnellem Fingerspiel die Definition."
       }

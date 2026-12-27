@@ -89,6 +89,8 @@ MUTATIONEN = [
     # schmal er ist — ohne Breitenpruefung waere das eine Nadel statt Klangfarbe.
     ('Praesenz-Guete 1.4 -> 12 (Nadel statt Buckel)',
      setze('box_412_geschlossen', 'praesenz_guete', 12.0), 'zu schmal'),
+    ('Ausgleich 0.18 -> 2.4 (Box 22 dB zu laut)',
+     setze('box_412_geschlossen', 'ausgleich', 2.4), 'gegenueber ohne'),
     ('Mikrofon-Pegel auf 0 (zweiter Schallweg stillgelegt)',
      setze('box_412_geschlossen', 'mikro_pegel', 0.0), 'Kammfilter'),
     ('Reflexionspegel x8 (Rauschschwanz uebernimmt)',

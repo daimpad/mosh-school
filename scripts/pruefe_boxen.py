@@ -258,6 +258,16 @@ def main(argv=None):
                           f'Durchlassbereich ({box["hochpass_hz"]}..{box["tiefpass_hz"]} Hz) — '
                           f'er hebt dort etwas an, das ohnehin weggefiltert ist')
 
+        # 2b. Mit Box so laut wie ohne. Gemittelt ueber den Bereich, in dem eine
+        #     Gitarre ihre Energie hat. Ausgeliefert waren lange Werte um 2,4 —
+        #     22 bis 32 dB zu laut, der Begrenzer dahinter drueckte alles platt.
+        messpunkte = [90, 125, 180, 250, 350, 500, 700, 1000]
+        leistung = sum(10 ** (pegel_db(ir, f) / 10) for f in messpunkte) / len(messpunkte)
+        laut = 10 * math.log10(leistung) + 20 * math.log10(max(box['ausgleich'], 1e-6))
+        if abs(laut) > 5:
+            fehler.append(f'{bez}: mit Box {laut:+.1f} dB gegenueber ohne — '
+                          f'ausgleich {box["ausgleich"]} passt nicht')
+
         # 3. Praesenzbuckel hebt um genau so viel, wie angegeben ist — UND ist
         #    ein Buckel, keine Nadel. Ein Peaking-Filter hebt an seiner
         #    Mittenfrequenz exakt um praesenz_db, voellig unabhaengig von der

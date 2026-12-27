@@ -1,0 +1,17 @@
+{
+  "_meta": {
+    "zweck": "Verstärker-Simulator (#/werkzeug/verstaerker): neuronale Aufnahmen echter Verstärker. Reihenfolge = Reihenfolge der Knöpfe.",
+    "namen": "Funktional benannt wie in data/zerrtypen.json, keine Marken. Welcher Verstärker aufgenommen wurde, steht in assets/verstaerker/HERKUNFT.md.",
+    "felder": {
+      "datei": "Modell, erzeugt von scripts/build_verstaerker.py",
+      "ausgleich": "Ausgangs-Faktor, damit alle gleich laut vergleichbar sind (gemessen mit dem Clip Chugs und der 4x12)"
+    }
+  },
+  "verstaerker": [
+    { "id": "modern", "datei": "assets/verstaerker/modern.json", "ausgleich": 1, "name": { "de": "High Gain, modern" }, "text": { "de": "Viel Zerre, abgesenkte Mitten, offene Höhen. Der straffe Rhythmus-Sound für Metalcore, Deathcore und Djent." } },
+    { "id": "bissig", "datei": "assets/verstaerker/bissig.json", "ausgleich": 1.2, "name": { "de": "High Gain, bissig" }, "text": { "de": "Viel Zerre mit mehr Mitten. Jeder Anschlag steht vorn, das passt zu Thrash und Death Metal." } },
+    { "id": "dunkel", "datei": "assets/verstaerker/dunkel.json", "ausgleich": 1.05, "name": { "de": "High Gain, dunkel" }, "text": { "de": "Dichte Zerre mit wenig Höhen. Rund und schwer, auch für Doom, Sludge und singende Leads." } },
+    { "id": "crunch", "datei": "assets/verstaerker/crunch.json", "ausgleich": 1.35, "name": { "de": "Crunch" }, "text": { "de": "Rau statt dicht. Leise gespielt fast sauber, hart gespielt bricht er auf. Der Ausgangspunkt für Hardcore, Punk und Noise Rock." } },
+    { "id": "clean", "datei": "assets/verstaerker/clean.json", "ausgleich": 1.6, "name": { "de": "Clean" }, "text": { "de": "Fast ohne Zerre. Für Intros und Zwischenteile, und als Vergleich: So viel macht der Verstärker auch ohne Gain." } }
+  ]
+}

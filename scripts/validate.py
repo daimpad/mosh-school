@@ -303,7 +303,35 @@ DATEI_AUSNAHMEN = {
 # Per import() nachgeladene Bibliotheken, die absichtlich NICHT in SHELL stehen:
 # zu schwer fuer einen Vorablad bei jedem Release (wie die Sample-Bank). Sie
 # landen beim ersten Oeffnen im Cache; die Ansicht muss den Offline-Fall melden.
-VENDOR_OHNE_SHELL = {'vendor/alphatab/alphatab.core.min.js'}
+VENDOR_OHNE_SHELL = {'vendor/alphatab/alphatab.core.min.js', 'vendor/neural-amp-modeler-wasm/index.js'}
+
+
+def pruefe_verstaerker(fehler, sw_shell):
+    """Verstärker-Aufnahmen: Datei da und lesbar, Herkunft vermerkt, nicht in SHELL.
+    Und die drei Engine-Dateien liegen nebeneinander (index.js sucht die anderen)."""
+    with open(os.path.join(ROOT, 'assets/verstaerker/HERKUNFT.md'), encoding='utf-8') as f:
+        herkunft = f.read()
+    genannt = set()
+    for amp in lade('data/verstaerker.json')['verstaerker']:
+        pfad = amp['datei']
+        genannt.add(os.path.basename(pfad))
+        if not os.path.exists(os.path.join(ROOT, pfad)):
+            fehler.append(f'verstaerker {amp["id"]}: "{pfad}" fehlt')
+            continue
+        if lade(pfad).get('sample_rate') != 48000:
+            fehler.append(f'verstaerker {amp["id"]}: Modell ist nicht für 48 kHz')
+        if f'`{os.path.basename(pfad)}`' not in herkunft:
+            fehler.append(f'verstaerker {amp["id"]}: Herkunft und Lizenz fehlen in HERKUNFT.md')
+        if not amp.get('name', {}).get('de') or not amp.get('text', {}).get('de') or not amp.get('ausgleich'):
+            fehler.append(f'verstaerker {amp["id"]}: name.de, text.de oder ausgleich fehlt')
+        if pfad in sw_shell:
+            fehler.append(f'sw.js: "{pfad}" gehoert nicht in SHELL (Gewicht)')
+    for datei in os.listdir(os.path.join(ROOT, 'assets/verstaerker')):
+        if datei.endswith('.json') and datei not in genannt:
+            fehler.append(f'assets/verstaerker/{datei}: steht nicht in data/verstaerker.json')
+    for datei in ('index.js', 'nam-worklet.js', 'nam-engine.wasm', 'LICENSE', 'LICENSES-WASM.txt'):
+        if not os.path.exists(os.path.join(ROOT, 'vendor/neural-amp-modeler-wasm', datei)):
+            fehler.append(f'vendor/neural-amp-modeler-wasm/{datei} fehlt')
 
 
 def pruefe_groessen(fehler):
@@ -1252,18 +1280,18 @@ def main():
         if not os.path.isfile(os.path.join(ROOT, 'baustein', bid, 'index.html')):
             warnung.append(f'{bid}: keine generierte Seite (scripts/build_seiten.py laufen lassen)')
 
-    # Klangproben des Zerr-Labors: Die Pfade stehen in der View, die Dateien
+    # Klangproben der Gitarren-Clips: Die Pfade stehen im Modul, die Dateien
     # entstehen aus scripts/build_gitarrenprobe.mjs. Jener Generator braucht
     # Chromium (FLAC-Dekodierung) und laeuft deshalb NICHT in der CI — hier
     # steht die billige Variante: existiert die Datei, und ist sie das, was die
     # View erwartet? Ein kaputtes oder versehentlich geloeschtes WAV faellt
     # sonst erst beim Hoeren auf, und dort nur als stiller Rueckfall aufs
     # synthetische Riff.
-    zerrlabor_js = os.path.join(ROOT, 'js', 'ansichten', 'werkzeug-zerrlabor.js')
+    zerrlabor_js = os.path.join(ROOT, 'js', 'audio', 'gitarren-clips.js')
     with open(zerrlabor_js, encoding='utf-8') as f:
         proben_pfade = re.findall(r"'(assets/sounds/[^']+\.wav)'", f.read())
     if not proben_pfade:
-        fehler.append('werkzeug-zerrlabor.js: keine Klangproben-Pfade gefunden (Literal umbenannt?)')
+        fehler.append('gitarren-clips.js: keine Klangproben-Pfade gefunden (Literal umbenannt?)')
     for pfad in proben_pfade:
         voll = os.path.join(ROOT, pfad)
         if not os.path.isfile(voll):
@@ -1274,6 +1302,7 @@ def main():
         if ist != (1, 2, 44100):
             fehler.append(f'Klangprobe "{pfad}": erwartet Mono/16 bit/44100 Hz, ist {ist}')
 
+    pruefe_verstaerker(fehler, sw_shell)
     pruefe_samples(fehler, warnung, sw_shell)
     pruefe_klangbeispiele(fehler, warnung, bausteine, lade('data/labels/de.json'))
 
