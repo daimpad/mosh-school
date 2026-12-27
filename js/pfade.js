@@ -125,12 +125,13 @@ export function kompetenzpfad(daten, stufe = diagnose().stufe) {
     const eigenerIndex = daten.koennensOrdnung.indexOf(eigene);
     return eigenerIndex >= 0 && eigenerIndex <= zielIndex; // bis einschließlich Zielstufe
   });
-  return {
-    art: 'kompetenz',
-    stufe,
-    herkunft,
-    stationen: zuStationen(daten, menge, kompetenzVergleicher(daten), herkunft),
-  };
+  const stationen = zuStationen(daten, menge, kompetenzVergleicher(daten), herkunft);
+  // Erst die Stufe, darin die Bereiche: Beginner bleibt vor Fortgeschritten.
+  const jeStufe = gruppiere(stationen, (b) => niedrigsteStufe(daten, b));
+  const kapitel = daten.koennensOrdnung
+    .filter((s) => jeStufe.has(s))
+    .flatMap((s) => nachDomaene(daten, jeStufe.get(s)).map((k) => ({ ...k, stufe: s })));
+  return mitKapiteln({ art: 'kompetenz', stufe, herkunft, stationen }, kapitel);
 }
 
 // 6.3 Themenpfad — Facetten nach Domäne, geordnet-explorativ. Reine Trainer-Domänen
@@ -142,7 +143,7 @@ export function themenDomaenen(daten) {
   }));
 }
 
-// Lange Themen in Kapitel teilen (data/themen-kapitel.json). Was in keinem Kapitel
+// Lange Listen in Kapitel teilen (data/themen-kapitel.json). Was in keinem Kapitel
 // steht, landet in einem namenlosen am Ende — nichts verschwindet.
 function ordneInKapitel(stationen, vorlage) {
   if (!vorlage) return null;
@@ -156,17 +157,53 @@ function ordneInKapitel(stationen, vorlage) {
   return kapitel.filter((k) => k.stationen.length > 0);
 }
 
+// Ab so vielen Bausteinen wird eine Liste in Kapitel geteilt (auch build_seiten.py
+// liest den Wert), und ab so vielen bekommt ein Kapitel Zwischenüberschriften.
+const KAPITEL_AB = 13;
+const UNTERTEILEN_AB = 21;
+
+const anzahlIn = (gruppen) => gruppen.reduce((n, k) => n + k.stationen.length, 0);
+const flach = (gruppen) => gruppen.flatMap((k) => k.stationen);
+
+// Hängt Kapitel an einen Pfad. Seine Stationen folgen dann deren Reihenfolge,
+// damit „Weiter“ in der Baustein-Ansicht dasselbe zeigt wie die Seite.
+function mitKapiteln(pfad, kapitel) {
+  if (!kapitel || kapitel.length < 2 || anzahlIn(kapitel) < KAPITEL_AB) return { ...pfad, kapitel: null };
+  return { ...pfad, kapitel, stationen: flach(kapitel) };
+}
+
+function gruppiere(stationen, schluesselVon) {
+  const gruppen = new Map();
+  for (const s of stationen) {
+    const k = schluesselVon(s.baustein);
+    if (!gruppen.has(k)) gruppen.set(k, []);
+    gruppen.get(k).push(s);
+  }
+  return gruppen;
+}
+
+// Querschnitte (Genre, Stufe, Ziel) nach der ersten Domäne jedes Bausteins, in der
+// Reihenfolge des Vokabulars. Übungen für mehrere Instrumente stehen als eigene
+// Gruppe hinter den Instrumenten, auf denen sie aufbauen. Große Gruppen übernehmen
+// innen die Themen-Kapitel.
+const ZUSAMMENSPIEL = 'zusammenspiel';
+function nachDomaene(daten, stationen) {
+  const ordnung = (daten.vokabulare.domaene || []).flatMap((d) => (d === INSTRUMENTE.at(-1) ? [d, ZUSAMMENSPIEL] : [d]));
+  const gruppeVon = (b) => (instrumentDomaenen(b).length > 1 && !domaenenVon(b).includes('ausruestung')
+    ? ZUSAMMENSPIEL : domaenenVon(b)[0]);
+  return [...gruppiere(stationen, gruppeVon)]
+    .sort(([a], [b]) => ordnung.indexOf(a) - ordnung.indexOf(b))
+    .map(([domaene, eigene]) => {
+      const vorlage = daten.themenKapitel?.[domaene];
+      const teile = eigene.length >= UNTERTEILEN_AB && vorlage ? ordneInKapitel(eigene, vorlage) : null;
+      return { domaene, stationen: teile ? flach(teile) : eigene, teile };
+    });
+}
+
 export function themenpfad(daten, domaene) {
   const menge = daten.bausteine.filter((b) => domaenenVon(b).includes(domaene) && trainerSichtbar(daten, b) && !umgebungsBaustein(b));
   const stationen = zuStationen(daten, menge, standardVergleicher(daten), null);
-  const kapitel = ordneInKapitel(stationen, daten.themenKapitel?.[domaene]);
-  return {
-    art: 'themen',
-    domaene,
-    // Mit Kapiteln folgt auch „Weiter“ in der Baustein-Ansicht deren Reihenfolge.
-    stationen: kapitel ? kapitel.flatMap((k) => k.stationen) : stationen,
-    kapitel,
-  };
+  return mitKapiteln({ art: 'themen', domaene, stationen }, ordneInKapitel(stationen, daten.themenKapitel?.[domaene]));
 }
 
 // Instrument-Landing (die vier Instrumente als eigenes Zuhause). Bündelt ALLE
@@ -209,12 +246,18 @@ export function instrumentpfad(daten, domaene) {
   const inAusruestung = new Set(ausruestung.map((b) => b.id));
   const theorie = daten.bausteine.filter((b) => sichtbar(b) && !inPraxis.has(b.id) && !inAusruestung.has(b.id)
     && (domaenenVon(b).includes('theorie') || (domaenenVon(b).includes(domaene) && !!b.reflexionsaufgabe)));
+  // Jeder Korb nimmt die Kapitel seiner Themenseite, gefiltert auf das Instrument.
+  const vorlagen = daten.themenKapitel || {};
+  const korb = (menge, vergleicher, herkunft, vorlage) => {
+    const stationen = zuStationen(daten, menge, vergleicher, herkunft);
+    return mitKapiteln({ stationen }, ordneInKapitel(stationen, vorlage));
+  };
   return {
     art: 'instrument',
     domaene,
-    theorie: zuStationen(daten, theorie, kompetenzVergleicher(daten), diagnose().herkunft),
-    praxis: zuStationen(daten, praxis, kompetenzVergleicher(daten), diagnose().herkunft),
-    ausruestung: zuStationen(daten, ausruestung, standardVergleicher(daten), null),
+    theorie: korb(theorie, kompetenzVergleicher(daten), diagnose().herkunft, vorlagen.theorie && [...vorlagen.theorie, ...(vorlagen[domaene] || [])]),
+    praxis: korb(praxis, kompetenzVergleicher(daten), diagnose().herkunft, vorlagen[domaene]),
+    ausruestung: korb(ausruestung, standardVergleicher(daten), null, vorlagen.ausruestung),
   };
 }
 
@@ -226,7 +269,19 @@ function instrumentDomaenen(baustein) {
 }
 export function bandpfad(daten) {
   const menge = daten.bausteine.filter((b) => instrumentDomaenen(b).length >= 2 && trainerSichtbar(daten, b) && !umgebungsBaustein(b));
-  return { art: 'band', stationen: zuStationen(daten, menge, standardVergleicher(daten), null) };
+  const stationen = zuStationen(daten, menge, standardVergleicher(daten), null);
+  // Nach Besetzung: erst die Duos, dann ab drei Instrumenten ('' als Schlüssel),
+  // zuletzt die Geräte.
+  const besetzung = (b) => {
+    if (domaenenVon(b).includes('ausruestung')) return 'ausruestung';
+    const dabei = INSTRUMENTE.filter((i) => domaenenVon(b).includes(i));
+    return dabei.length > 2 ? '' : dabei.join('+');
+  };
+  const rang = (k) => (k === 'ausruestung' ? 2 : k === '' ? 1 : 0);
+  const kapitel = [...gruppiere(stationen, besetzung)]
+    .sort(([a], [b]) => rang(a) - rang(b))
+    .map(([schluessel, eigene]) => ({ besetzung: schluessel.split('+').filter(Boolean), stationen: eigene }));
+  return mitKapiteln({ art: 'band', stationen }, kapitel);
 }
 
 // Genre-Achse (Stil): Querschnitt über Instrumente UND Stufen — sammelt alle
@@ -245,11 +300,8 @@ export function stile(daten) {
 
 export function stilpfad(daten, stil) {
   const menge = daten.bausteine.filter((b) => stilVon(b).includes(stil));
-  return {
-    art: 'stil',
-    stil,
-    stationen: zuStationen(daten, menge, poolVergleicher(daten), null),
-  };
+  const stationen = zuStationen(daten, menge, poolVergleicher(daten), null);
+  return mitKapiteln({ art: 'stil', stil, stationen }, nachDomaene(daten, stationen));
 }
 
 // Kontext-Achse (Querschnitt): die Spielsituation (witterung: proberaum/buehne/
@@ -297,12 +349,8 @@ export function individualpfad(daten, ziel = diagnose().ziel) {
     const eigenerIndex = daten.koennensOrdnung.indexOf(eigene);
     return eigenerIndex >= 0 && eigenerIndex <= zielIndex; // bis einschließlich Diagnose-Stufe
   });
-  return {
-    art: 'individual',
-    ziel,
-    eintraege,
-    stationen: zuStationen(daten, menge, zielVergleicher(daten, eintraege), null),
-  };
+  const stationen = zuStationen(daten, menge, zielVergleicher(daten, eintraege), null);
+  return mitKapiteln({ art: 'individual', ziel, eintraege, stationen }, nachDomaene(daten, stationen));
 }
 
 // 6.4 Trainingspfad — steuert Übungsteile über kuratierte Einheiten an. Einheiten
@@ -350,7 +398,7 @@ export function sequenzFuer(daten, kontext) {
     // Reihenfolge wie die Reiter der Instrument-Ansicht (Theorie, Praxis,
     // Geräte) — so entspricht „vor/zurück" dem, was der Nutzer dort sieht.
     const p = instrumentpfad(daten, parameter);
-    return { art: 'instrument', domaene: parameter, stationen: [...p.theorie, ...p.praxis, ...p.ausruestung] };
+    return { art: 'instrument', domaene: parameter, stationen: [...p.theorie.stationen, ...p.praxis.stationen, ...p.ausruestung.stationen] };
   }
   if (art === 'band') return bandpfad(daten);
   return kompetenzpfad(daten, parameter || diagnose().stufe);

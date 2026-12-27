@@ -1349,11 +1349,15 @@ details[open] summary { margin-bottom: 0.5rem; }
   transition: transform var(--uebergang);
 }
 .klapp-abschnitt[open] > summary::before { transform: rotate(45deg); }
-.klapp-abschnitt > summary h2 { margin: 0; }
-/* Kapitel langer Themenseiten (#/pfad/themen/theorie). */
+.klapp-abschnitt > summary :is(h2, h3) { margin: 0; }
+/* Kapitel langer Bausteinlisten. */
 .kapitel-kopf { display: flex; flex-wrap: wrap; flex: 1; align-items: baseline; justify-content: space-between; gap: 0.1rem 0.8rem; font-weight: 400; }
 .kapitel-text { flex-basis: 100%; }
 .kapitel-einstieg { margin: 1rem 0; }
+.kapitel-alle { margin: 0.6rem 0; text-align: right; }
+.kapitel-stufe { margin: 1.4rem 0 0.5rem; }
+.kapitel-teil { margin: 1rem 0 0.5rem; }
+.station-stufe { font-size: 0.8rem; }
 /* Aufzaehlung im Steckbrief: etwas Luft je Punkt, sonst kleben die mehrzeiligen
    Eintraege aneinander. */
 .steckbrief-liste { margin: 0.6rem 0 0; padding-left: 1.1rem; }
@@ -3700,8 +3704,6 @@ td.tab-zelle.schritt-aktiv, .drum-zelle.schritt-aktiv { background: var(--flaech
 /* ---- Instrument-Landing (#/instrument, #/instrument/<domaene>) ---- */
 .instr-hero .marke-hero-icon .dom-svg { width: 2rem; height: 2rem; }
 .instr-abschnitt { margin-bottom: 1.1rem; }
-.instr-stufe-titel { margin: 1rem 0 0.5rem; }
-.instr-stufe-titel:first-child { margin-top: 0.2rem; }
 .instr-wz-chip { text-decoration: none; }
 .instr-wz-chip .fa-solid { font-size: 0.85em; margin-right: 0.15rem; }
 .instr-fuss { margin-top: 1.2rem; }
@@ -3737,7 +3739,6 @@ td.tab-zelle.schritt-aktiv, .drum-zelle.schritt-aktiv { background: var(--flaech
 .instr-reiter-knopf { flex: none; white-space: nowrap; }
 .instr-reiter-knopf .fa-solid { font-size: 0.85em; margin-right: 0.1rem; }
 .instr-tab-inhalt { margin-top: 0.2rem; }
-.instr-tab-inhalt > .instr-stufe-titel:first-child { margin-top: 0.2rem; }
 
 /* ============================================================================
    Experimentieren-Bereich (Impuls-Karten-Deck)

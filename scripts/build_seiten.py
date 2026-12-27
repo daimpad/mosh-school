@@ -107,6 +107,15 @@ def js_objekt(pfad, name):
     return ergebnis
 
 
+def js_zahl(pfad, name):
+    """`const NAME = 13;` -> 13."""
+    with open(os.path.join(ROOT, pfad), encoding='utf-8') as f:
+        treffer = re.search(rf'const {name} = (\d+);', f.read())
+    if not treffer:
+        sys.exit(f'FEHLER: {name} in {pfad} nicht gefunden — Format geaendert?')
+    return int(treffer.group(1))
+
+
 def inhaltsdateien():
     """Liest die INHALTSDATEIEN-Liste direkt aus js/daten.js (Single Source)."""
     dateien = [d for d in js_liste('js/daten.js', 'INHALTSDATEIEN') if d.endswith('.json')]
@@ -247,16 +256,8 @@ def standard_sortierschluessel(b):
 # ---------------------------------------------------------------------------
 
 INSTRUMENTE = js_liste('js/mastery.js', 'INSTRUMENTE')
-INSTR_STUFEN = js_liste('js/ansichten/pfad.js', 'INSTR_STUFEN')
 INSTR_WERKZEUGE = js_objekt('js/ansichten/pfad.js', 'INSTR_WERKZEUGE')
 INSTR_STIMMUNG = js_liste('js/ansichten/pfad.js', 'INSTR_STIMMUNG')
-
-
-def instrument_stufe(b):
-    for s in INSTR_STUFEN:
-        if s in (b.get('kompetenzstufe') or []):
-            return s
-    return 'einsteiger'
 
 
 def instrument_mengen(domaene):
@@ -697,6 +698,58 @@ def stationsliste(bausteine_liste, tiefe):
     return f'<ul class="stationsliste">{eintraege}</ul>'
 
 
+# Kapitel wie in js/pfade.js (`ordneInKapitel`, `nachDomaene`, `mitKapiteln`), hier
+# statisch aufgeklappt, damit alles im Dokument steht.
+KAPITEL_AB = js_zahl('js/pfade.js', 'KAPITEL_AB')
+UNTERTEILEN_AB = js_zahl('js/pfade.js', 'UNTERTEILEN_AB')
+
+
+def in_kapitel(mitglieder, vorlage):
+    """-> [(titel, text, bausteine)]; was in keinem Kapitel steht, kommt ans Ende."""
+    offen = {b['id']: b for b in mitglieder}
+    kapitel = [(k['titel'], k['text'], [offen.pop(i) for i in k['bausteine'] if i in offen]) for k in vorlage]
+    kapitel.append((uitext('kapitel_weitere'), '', list(offen.values())))
+    return [k for k in kapitel if k[2]]
+
+
+def nach_domaene(mitglieder):
+    gruppen = {}
+    for b in mitglieder:
+        dom = domaenen_von(b)
+        zusammen = sum(d in INSTRUMENTE for d in dom) > 1 and 'ausruestung' not in dom
+        gruppen.setdefault('zusammenspiel' if zusammen else dom[0], []).append(b)
+    kapitel = []
+    for d in DOMAENE_ORDNUNG:
+        if d in gruppen:
+            kapitel.append((label_vok('domaene', d), d, gruppen[d]))
+        if d == INSTRUMENTE[-1] and 'zusammenspiel' in gruppen:
+            kapitel.append((uitext('kapitel_zusammenspiel'), 'zusammenspiel', gruppen['zusammenspiel']))
+    return kapitel
+
+
+def gegliedert(mitglieder, kapitel, tiefe, ebene):
+    if len(kapitel) < 2 or len(mitglieder) < KAPITEL_AB:
+        return stationsliste(mitglieder, tiefe)
+    klasse = ' class="abschnitt-titel"' if ebene == 2 else ''
+    return ''.join(
+        f'<h{ebene}{klasse}>{esc(titel)}</h{ebene}>'
+        + (f'<p class="leise">{esc(text)}</p>' if text else '')
+        + stationsliste(eigene, tiefe)
+        for titel, text, eigene in kapitel)
+
+
+def gegliedert_nach_domaene(mitglieder, tiefe, ebene):
+    gruppen = nach_domaene(mitglieder)
+    if len(gruppen) < 2 or len(mitglieder) < KAPITEL_AB:
+        return stationsliste(mitglieder, tiefe)
+    teile = []
+    for titel, domaene, eigene in gruppen:
+        teile.append(f'<h{ebene}>{esc(titel)}</h{ebene}>')
+        innen = in_kapitel(eigene, THEMEN_KAPITEL.get(domaene, [])) if len(eigene) >= UNTERTEILEN_AB else []
+        teile.append(gegliedert(eigene, [(t, '', b) for t, _, b in innen], tiefe, ebene + 1))
+    return ''.join(teile)
+
+
 # ---------------------------------------------------------------------------
 # Baustein-Detailseiten
 # ---------------------------------------------------------------------------
@@ -816,16 +869,10 @@ def instrument_html(domaene):
     titel = label_vok('domaene', domaene)
     theorie, praxis, ausruestung = instrument_mengen(domaene)
 
-    def nach_stufen(menge):
-        """Bausteine nach Koennensstufe gruppiert — wie `stufenListe` in der App."""
-        blocks = ''
-        for stufe in INSTR_STUFEN:
-            teil = sorted([b for b in menge if instrument_stufe(b) == stufe], key=standard_sortierschluessel)
-            if not teil:
-                continue
-            blocks += (f'<h3>{esc(label_vok("kompetenzstufe", stufe))}</h3>'
-                       + stationsliste(teil, tiefe))
-        return blocks or f'<p class="leise">{esc(uitext("instrument_leer_abschnitt"))}</p>'
+    def liste(menge, vorlage, leer='instrument_leer_abschnitt'):
+        if not menge:
+            return f'<p class="leise">{esc(uitext(leer))}</p>'
+        return gegliedert(menge, in_kapitel(menge, vorlage), tiefe, 3)
 
     def werkzeugliste(ids):
         eintraege = ''
@@ -836,11 +883,9 @@ def instrument_html(domaene):
 
     abschnitte = (
         f'<section class="abschnitt"><h2>{esc(uitext("instrument_praxis"))}</h2>'
-        f'{nach_stufen(praxis)}</section>'
+        f'{liste(praxis, THEMEN_KAPITEL[domaene])}</section>'
         f'<section class="abschnitt"><h2>{esc(uitext("wz_explorer_titel"))}</h2>'
-        + (stationsliste(ausruestung, tiefe) if ausruestung
-           else f'<p class="leise">{esc(uitext("instrument_keine_ausruestung"))}</p>')
-        + '</section>'
+        f'{liste(ausruestung, THEMEN_KAPITEL["ausruestung"], "instrument_keine_ausruestung")}</section>'
         f'<section class="abschnitt"><h2>{esc(uitext("nav_werkzeuge"))}</h2>'
         f'<p class="leise">{esc(uitext("instrument_tools_text"))}</p>'
         f'{werkzeugliste(INSTR_WERKZEUGE.get(domaene, []))}</section>'
@@ -869,7 +914,7 @@ def instrument_html(domaene):
     # Instrument-Seiten dieselbe Menge, das Instrument-Eigene gehoert nach oben.
     abschnitte += (
         f'<section class="abschnitt"><h2>{esc(uitext("instrument_theorie"))}</h2>'
-        f'{nach_stufen(theorie)}</section>'
+        f'{liste(theorie, THEMEN_KAPITEL["theorie"] + THEMEN_KAPITEL[domaene])}</section>'
     )
 
     beschreibung = (f'{titel} für Extreme Metal lernen: {len(praxis)} Technik-Bausteine, '
@@ -1067,21 +1112,6 @@ def genre_stimmungen_html(stil, titel, tiefe):
             f'<p><a href="{wurzel(tiefe)}#/stimmungen">{esc(uitext("seo_genre_stimmungen_link"))}</a></p></section>')
 
 
-def kapitel_html(domaene, mitglieder, tiefe):
-    """Themen-Landing in Kapiteln, wie `kapitelHtml` in js/ansichten/pfad.js —
-    statisch aufgeklappt, damit alles im Dokument steht."""
-    offen = {b['id']: b for b in mitglieder}
-    teile = []
-    for k in THEMEN_KAPITEL[domaene]:
-        eigene = [offen.pop(i) for i in k['bausteine'] if i in offen]
-        teile.append(f'<h2 class="abschnitt-titel">{esc(k["titel"])}</h2><p class="leise">{esc(k["text"])}</p>'
-                     + stationsliste(eigene, tiefe))
-    if offen:
-        teile.append(f'<h2 class="abschnitt-titel">{esc(uitext("kapitel_weitere"))}</h2>'
-                     + stationsliste(list(offen.values()), tiefe))
-    return ''.join(teile)
-
-
 def landing_html(art, schluessel, titel, blurb, mitglieder):
     tiefe = 3  # pfad/<art>/<schluessel>/index.html
     if blurb:
@@ -1104,7 +1134,7 @@ def landing_html(art, schluessel, titel, blurb, mitglieder):
             + genre_inszenierung_html(schluessel, tiefe)
             + f'<h2 class="abschnitt-titel genre-bausteine-titel">{esc(uitext("genre_bausteine_titel"))}</h2>'
             + f'<p class="leise">{len(mitglieder)} Bausteine</p>'
-            + stationsliste(mitglieder, tiefe)
+            + gegliedert_nach_domaene(mitglieder, tiefe, 3)
             + genre_patterns_html(schluessel, titel, tiefe)
             + genre_stimmungen_html(schluessel, titel, tiefe)
         )
@@ -1112,8 +1142,8 @@ def landing_html(art, schluessel, titel, blurb, mitglieder):
         body = (
             landing_hero(tiefe, f'{art}:{schluessel}', AUGENBRAUE.get(art, ''), titel, blurb, hue)
             + f'<p class="leise">{len(mitglieder)} Bausteine</p>'
-            + (kapitel_html(schluessel, mitglieder, tiefe) if art == 'themen' and schluessel in THEMEN_KAPITEL
-               else stationsliste(mitglieder, tiefe))
+            + (gegliedert(mitglieder, in_kapitel(mitglieder, THEMEN_KAPITEL.get(schluessel, [])), tiefe, 2)
+               if art == 'themen' else gegliedert_nach_domaene(mitglieder, tiefe, 2))
         )
     jsonld = {
         '@context': 'https://schema.org',

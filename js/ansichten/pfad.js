@@ -23,7 +23,7 @@ function hinweisZeilen() {
   return '';
 }
 
-function stationslisteHtml(stationen, kontext, { mitSkip = false } = {}) {
+function stationslisteHtml(stationen, kontext, { mitSkip = false, mitStufe = false } = {}) {
   const kuerzelSichtbar = einstellungen().transferKuerzelSichtbar;
   const eintraege = stationen
     .map((station, i) => {
@@ -42,6 +42,7 @@ function stationslisteHtml(stationen, kontext, { mitSkip = false } = {}) {
             <span class="station-nummer" aria-hidden="true">${i + 1}</span>
             <span class="station-mitte">
               <span class="station-titel">${esc(label('baustein', station.baustein.id))} ${deltaChip}</span>
+              ${mitStufe ? `<span class="station-stufe leise">${esc(label('kompetenzstufe', station.baustein.kompetenzstufe[0]))}</span>` : ''}
               ${hinweisZeilen(station)}
             </span>
             ${statusPunktHtml(station)}
@@ -91,7 +92,7 @@ export function renderKompetenzpfad(el, daten, stufe) {
   const inhalt =
     pfad.stationen.length === 0
       ? leerHtml(t('leer_stufe'), 'fa-compass', entdeckenAktion())
-      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${stationslisteHtml(pfad.stationen, kontext, { mitSkip: Boolean(pfad.herkunft) })}`;
+      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfadListeHtml(pfad, kontext, { mitSkip: Boolean(pfad.herkunft) })}`;
   el.innerHTML = `
     ${landingHeroHtml('fa-chart-line', t('pfad_kompetenz'), t('pfad_kompetenz_text'), 'pf-blau', `kompetenz-${pfad.stufe}`, label('kompetenzstufe', pfad.stufe))}
     ${inhalt}`;
@@ -99,30 +100,68 @@ export function renderKompetenzpfad(el, daten, stufe) {
 }
 
 // Welche Kapitel auf- oder zugeklappt wurden: Wer aus einem Baustein zurückkommt,
-// findet die Seite so vor, wie er sie verlassen hat.
+// findet die Seite so vor, wie er sie verlassen hat. Gemerkt wird nur, was jemand
+// selbst geklickt hat, sonst bliebe ein fertiges Kapitel für immer das offene.
 const offeneKapitel = new Map();
 
+document.addEventListener('click', (e) => {
+  const kapitel = e.target.closest?.('details[data-kapitel] > summary')?.parentElement;
+  if (kapitel) offeneKapitel.set(kapitel.dataset.kapitel, !kapitel.open);
+  const alle = e.target.closest?.('[data-kapitel-alle]');
+  if (!alle) return;
+  const liste = [...alle.closest('.kapitel-liste').querySelectorAll('details[data-kapitel]')];
+  const auf = liste.some((d) => !d.open);
+  for (const d of liste) {
+    d.open = auf;
+    offeneKapitel.set(d.dataset.kapitel, auf);
+  }
+  alle.textContent = t(auf ? 'kapitel_alle_zu' : 'kapitel_alle_auf');
+});
+
+function kapitelTitel(k) {
+  if (k.titel) return k.titel;
+  if (k.domaene === 'zusammenspiel') return t('kapitel_zusammenspiel');
+  if (k.domaene) return label('domaene', k.domaene);
+  if (k.besetzung) return k.besetzung.map((d) => label('domaene', d)).join(' & ') || t('kapitel_ab_drei');
+  return t('kapitel_weitere');
+}
+
+// Ein Pfad als aufklappbare Kapitel oder, wenn er kurz ist, als schlichte Liste.
 // Offen ist am Anfang nur das erste Kapitel, in dem noch etwas zu tun ist.
-function kapitelHtml(kapitel, domaene) {
+// `merke` trennt Listen mit demselben Kontext (die Reiter eines Instruments).
+function pfadListeHtml({ stationen, kapitel }, kontext, { mitSkip = false, merke = kontext } = {}) {
+  if (!kapitel) return stationslisteHtml(stationen, kontext, { mitSkip });
   const aktuell = Math.max(0, kapitel.findIndex((k) => k.stationen.some((s) => !s.status.absolviert)));
-  return kapitel
+  const h = kapitel[0].stufe ? 'h3' : 'h2';
+  const offenIn = (i) => offeneKapitel.get(`${merke}:${i}`) ?? i === aktuell;
+  const eintraege = kapitel
     .map((k, i) => {
-      const schluessel = `${domaene}:${i}`;
-      const offen = offeneKapitel.get(schluessel) ?? i === aktuell;
       const fertig = k.stationen.filter((s) => s.status.absolviert).length;
-      return `
-      <details class="karte klapp-abschnitt kapitel" data-kapitel="${esc(schluessel)}" ${offen ? 'open' : ''}>
+      const stufenKopf = k.stufe && k.stufe !== kapitel[i - 1]?.stufe
+        ? `<h2 class="kapitel-stufe"><span class="chip chip-stufe chip-stufe-${esc(k.stufe)}">${esc(label('kompetenzstufe', k.stufe))}</span></h2>`
+        : '';
+      const optionen = { mitSkip, mitStufe: !k.stufe };
+      const inhalt = k.teile
+        ? k.teile.map((teil) => `<h4 class="kapitel-teil">${esc(kapitelTitel(teil))}</h4>${stationslisteHtml(teil.stationen, kontext, optionen)}`).join('')
+        : stationslisteHtml(k.stationen, kontext, optionen);
+      return `${stufenKopf}
+      <details class="karte klapp-abschnitt kapitel" data-kapitel="${esc(`${merke}:${i}`)}" ${offenIn(i) ? 'open' : ''}>
         <summary>
           <span class="kapitel-kopf">
-            <h2>${esc(k.titel || t('kapitel_weitere'))}</h2>
+            <${h}>${esc(kapitelTitel(k))}</${h}>
             <span class="leise">${esc(t('kapitel_stand', { fertig, gesamt: k.stationen.length }))}</span>
             ${k.text ? `<span class="kapitel-text">${esc(k.text)}</span>` : ''}
           </span>
         </summary>
-        ${stationslisteHtml(k.stationen, `themen:${domaene}`)}
+        ${inhalt}
       </details>`;
     })
     .join('');
+  const alleOffen = kapitel.every((_, i) => offenIn(i));
+  return `<div class="kapitel-liste">
+      <p class="kapitel-alle"><button type="button" class="knopf knopf-leise" data-kapitel-alle>${esc(t(alleOffen ? 'kapitel_alle_zu' : 'kapitel_alle_auf'))}</button></p>
+      ${eintraege}
+    </div>`;
 }
 
 // Einstieg über das Ohr: das Werkzeug steht vor der Lektüre.
@@ -165,15 +204,11 @@ export function renderThemen(el, daten, domaene) {
   const inhalt =
     pfad.stationen.length === 0
       ? leerHtml(t('leer_domaene'), 'fa-compass', entdeckenAktion())
-      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfad.kapitel ? kapitelHtml(pfad.kapitel, domaene) : stationslisteHtml(pfad.stationen, `themen:${domaene}`)}`;
+      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfadListeHtml(pfad, `themen:${domaene}`)}`;
   el.innerHTML = `
     ${landingHeroHtml('fa-layer-group', label('domaene', domaene), t('vorgeschlagene_reihenfolge'), 'pf-teal', `themen-${domaene}`)}
     ${domaene === 'theorie' ? toeneKarteHtml() : ''}
     ${inhalt}`;
-  // `toggle` steigt nicht auf, deshalb je Kapitel ein Horcher.
-  for (const d of el.querySelectorAll('details[data-kapitel]')) {
-    d.addEventListener('toggle', () => offeneKapitel.set(d.dataset.kapitel, d.open));
-  }
 }
 
 // Genre-Achse (Stil): Hub über alle belegten Genres, dann je Genre eine
@@ -235,7 +270,7 @@ export function renderStil(el, daten, stil) {
   const liste =
     pfad.stationen.length === 0
       ? leerHtml(t('leer_domaene'), 'fa-compass', entdeckenAktion())
-      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${stationslisteHtml(pfad.stationen, `stil:${stil}`)}`;
+      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfadListeHtml(pfad, `stil:${stil}`)}`;
   const inszenierung = genreInszenierungHtml(daten, stil);
   const kurz = genreKurz(daten, stil);
   // Großer Landing-Hero mit genre-eigenem Motiv-Backdrop (+ „Reinbox"-Effekt via
@@ -281,10 +316,6 @@ const WZ_ICON = {
   griffbrett: 'fa-guitar', noten: 'fa-music', zeitlupe: 'fa-hourglass-start',
   verstaerker: 'fa-volume-high', toene: 'fa-music',
 };
-const INSTR_STUFEN = ['einsteiger', 'fortgeschritten', 'experte'];
-function instrumentStufe(baustein) {
-  return INSTR_STUFEN.find((s) => (baustein.kompetenzstufe || []).includes(s)) || 'einsteiger';
-}
 // Instrumente mit gestimmten Saiten bekommen zusätzlich den Reiter „Stimmung".
 const INSTR_STIMMUNG = ['gitarre', 'bass'];
 // Aktiver In-Page-Reiter (überlebt ein Neu-Rendern; wird zurückgesetzt, wenn er
@@ -309,14 +340,11 @@ function instrumentReiter(domaene) {
 // separat verdrahtet).
 function instrumentReiterInhalt(daten, domaene, pfad, id) {
   const kontext = `instrument:${domaene}`;
-  const stufenListe = (stationen) => {
-    const gruppen = INSTR_STUFEN.map((stufe) => ({ stufe, st: stationen.filter((s) => instrumentStufe(s.baustein) === stufe) })).filter((g) => g.st.length);
-    return gruppen.length
-      ? gruppen.map(({ stufe, st }) => `<h3 class="instr-stufe-titel"><span class="chip chip-stufe chip-stufe-${esc(stufe)}">${esc(label('kompetenzstufe', stufe))}</span></h3>${stationslisteHtml(st, kontext)}`).join('')
-      : `<p class="leise">${esc(t('instrument_leer_abschnitt'))}</p>`;
-  };
-  if (id === 'theorie') return `<p class="chip-zeile"><a class="chip chip-akzent instr-wz-chip" href="#/pfad/themen/theorie"><i class="fa-solid fa-book-open" aria-hidden="true"></i> ${esc(t('theorie_nach_kapiteln'))}</a></p>${balkenHtml(projektion(pfad.theorie.map((s) => s.baustein)))}${stufenListe(pfad.theorie)}`;
-  if (id === 'praxis') return `${balkenHtml(projektion(pfad.praxis.map((s) => s.baustein)))}${stufenListe(pfad.praxis)}`;
+  const liste = (korb) => (korb.stationen.length
+    ? pfadListeHtml(korb, kontext, { merke: `${kontext}:${id}` })
+    : `<p class="leise">${esc(t('instrument_leer_abschnitt'))}</p>`);
+  if (id === 'theorie') return `${toeneKarteHtml()}${balkenHtml(projektion(pfad.theorie.stationen.map((s) => s.baustein)))}${liste(pfad.theorie)}`;
+  if (id === 'praxis') return `${balkenHtml(projektion(pfad.praxis.stationen.map((s) => s.baustein)))}${liste(pfad.praxis)}`;
   if (id === 'tools') {
     const chips = (INSTR_WERKZEUGE[domaene] || [])
       .map((wid) => `<a class="chip chip-akzent instr-wz-chip" href="#/werkzeug/${esc(wid)}"><i class="fa-solid ${WZ_ICON[wid] || 'fa-toolbox'}" aria-hidden="true"></i> ${esc(t('wz_' + wid + '_titel'))}</a>`)
@@ -330,7 +358,7 @@ function instrumentReiterInhalt(daten, domaene, pfad, id) {
     // auch Schlagzeug und Gesang beim Gitarren-Schema.
     const ansicht = EXPLORER_ANSICHT[domaene] || 'gitarre_bass';
     const explorer = `<a class="chip chip-akzent instr-wz-chip" href="#/werkzeug/explorer?ansicht=${esc(ansicht)}"><i class="fa-solid fa-magnifying-glass" aria-hidden="true"></i> ${esc(t('wz_explorer_titel'))}</a>`;
-    const gear = pfad.ausruestung.length ? stationslisteHtml(pfad.ausruestung, kontext) : `<p class="leise">${esc(t('instrument_keine_ausruestung'))}</p>`;
+    const gear = pfad.ausruestung.stationen.length ? liste(pfad.ausruestung) : `<p class="leise">${esc(t('instrument_keine_ausruestung'))}</p>`;
     return `<p class="chip-zeile">${explorer}</p>${gear}`;
   }
   if (id === 'stimmung') {
@@ -442,7 +470,7 @@ export function renderInstrument(el, daten, domaene) {
 export function renderBand(el, daten) {
   const pfad = bandpfad(daten);
   const liste = pfad.stationen.length
-    ? `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${stationslisteHtml(pfad.stationen, 'band')}`
+    ? `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfadListeHtml(pfad, 'band')}`
     : leerHtml(t('leer_domaene'), 'fa-users', entdeckenAktion());
   el.innerHTML = `
     ${landingHeroHtml('fa-users', t('band_titel'), t('band_untertitel'), 'pf-schiefer')}
@@ -536,7 +564,7 @@ export function renderIndividual(el, daten) {
   const inhalt =
     pfad.stationen.length === 0
       ? leerHtml(t('leer_ziel'), 'fa-bullseye', entdeckenAktion())
-      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${stationslisteHtml(pfad.stationen, 'individual')}`;
+      : `${balkenHtml(projektion(pfad.stationen.map((s) => s.baustein)))}${pfadListeHtml(pfad, 'individual')}`;
   el.innerHTML = `
     ${landingHeroHtml('fa-bullseye', t('pfad_individual'), '', 'pf-violett')}
     <p class="chip-zeile">${esc(t('ziel_aktuell'))}: ${zielChips}</p>

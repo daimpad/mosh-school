@@ -122,13 +122,15 @@ Dinge tragen den alten Namen weiter, und zwar mit Absicht:
   geerbten Achsen sind ungleich belegt: **Spielform** ist derzeit inhaltlich unbespielt (dormant), **Umgebung** trägt als Kontext-Achse (`#/pfad/umgebung`, Menüpunkt „Kontext“) die Bausteine mit `typ: "umgebungs_baustein"` — die
   Home-Kacheln blenden sich bei 0 Treffern aus.
 
-**Kapitel langer Themenseiten** (`data/themen-kapitel.json`): `#/pfad/themen/theorie` war eine
-flache Liste mit fast 100 Einträgen, die Grundlagen standen mittendrin. Je Domäne steht dort
-jetzt eine Folge von Kapiteln mit Baustein-IDs in Lesereihenfolge; `themenpfad()` ordnet danach,
-auch für „Weiter“ in der Baustein-Ansicht, und `kapitel_html()` in `build_seiten.py` gliedert die
-statische Seite genauso. Eine Domäne ohne Eintrag bleibt eine schlichte Liste. **Ein neuer
-Theorie-Baustein gehört in ein Kapitel**, sonst landet er unter „Weitere“; `validate.py` warnt
-dann, ebenso wenn ein Baustein vor seiner Voraussetzung steht.
+**Kapitel langer Listen** (`data/themen-kapitel.json`): Je Domäne steht dort eine Folge von
+Kapiteln mit Baustein-IDs in Lesereihenfolge. Daraus gliedern sich alle langen Listen
+(`mitKapiteln()` in `js/pfade.js`, Ansicht `pfadListeHtml()`): Themenseiten direkt, die Reiter
+der Instrumente als Ausschnitt davon, Genre-, Stufen- und Zielseiten nach Domäne (Duos und
+Bandübungen als „Zusammenspiel“, große Gruppen innen wieder nach Kapiteln), die Bandseite nach Besetzung. Unter `KAPITEL_AB` Bausteinen bleibt es
+eine schlichte Liste. „Weiter“ in der Baustein-Ansicht folgt derselben Reihenfolge, und
+`gegliedert()` in `build_seiten.py` baut die statischen Seiten genauso. **Ein neuer Baustein
+gehört in ein Kapitel jeder seiner Domänen**, sonst landet er unter „Weitere“; `validate.py`
+warnt dann, ebenso wenn ein Baustein vor seiner Voraussetzung steht.
 
 ## Informationsarchitektur (Navigation)
 
@@ -322,6 +324,7 @@ Für jede neue `data/bausteine.<stufe>-<instrument>.json`:
 3. **Titel liften:** `python3 scripts/lift.py` (hebt alle `anzeigetitel.de` nach
    `data/labels/de.json`). **Nur `de.json`** — die leeren `en/fr/pl`-Skelette sind entfernt,
    `--skelette` erzeugt sie bei Bedarf wieder.
+3a. **In Kapitel einsortieren:** jede neue ID in `data/themen-kapitel.json` (je Domäne einmal).
 3b. **Such-Index neu bauen:** `python3 scripts/build_index.py` (regeneriert
    `data/index.json` aus dem Pool + gelifteten Titeln — generiertes Artefakt, eingecheckt).
 3c. **Statische SEO-Seiten neu bauen:** `python3 scripts/build_seiten.py` (regeneriert
@@ -380,7 +383,7 @@ zur Laufzeit, wie `data/index.json`/`data/grafiken.json` ein eingechecktes Artef
 - `sw.js`: **keine** Änderung nötig — die Seiten liegen bewusst außerhalb von `SHELL` (kein
   `cache.addAll`-Bloat durch hunderte Einträge) und werden nie als Unterressource geladen.
 - **Konstanten werden aus den JS-Quellen GELESEN, nicht kopiert.** `js_liste()`/`js_objekt()`
-  ziehen `INSTRUMENTE`, `INSTR_STUFEN`, `INSTR_WERKZEUGE` (aus `js/mastery.js` bzw.
+  ziehen `INSTRUMENTE`, `INSTR_WERKZEUGE` (aus `js/mastery.js` bzw.
   `js/ansichten/pfad.js`) sowie `LOOP_STILE` und `GEAR_REGION` (aus `js/werkzeug-links.js`)
   direkt aus dem Quelltext — wie schon immer `INHALTSDATEIEN` aus `js/daten.js`. Wer dort
   einen Wert ergänzt, muss hier **nichts** nachziehen. Beide Leser **brechen hart ab**, wenn
