@@ -13,6 +13,8 @@ import { aktiviere, holeAusgang, holeKontext as holeKernKontext } from '../audio
 import { crash, hihat, kick, saite, snare } from '../audio/stimmen.js';
 import { frequenzVon } from './stimmungen.js';
 import { landingHeroHtml } from '../genre-inszenierung.js';
+import { ausSpuren } from '../schlagzeug-notation.js';
+import { schlagzeugnotenHtml } from './schlagzeugnoten.js';
 
 let aktivesGenre = null;
 let laufTimer = [];
@@ -241,6 +243,7 @@ function patternKarteHtml(pattern) {
       </div>
       <p class="leise pattern-meta">${esc(label('domaene', pattern.domaene))} · ${esc(bpm)}</p>
       <div class="pattern-raster">${raster}</div>
+      ${pattern.typ === 'drums' ? schlagzeugnotenHtml(ausSpuren(pattern.spuren, pattern.aufloesung)) : ''}
       <p class="pattern-hinweis">${esc(text(pattern.hinweis) || '')}</p>
     </article>`;
 }

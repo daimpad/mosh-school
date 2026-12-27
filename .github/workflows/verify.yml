@@ -133,6 +133,10 @@ jobs:
       - name: Zeitplan des Noten-Werkzeugs
         run: node scripts/pruefe_partitur.mjs
 
+      # Raster und Noten stehen untereinander und muessen denselben Beat zeigen.
+      - name: Schlagzeugnoten zeigen dieselben Schlaege wie das Raster
+        run: node scripts/pruefe_schlagzeugnoten.mjs
+
       # Tempo, Tonhoehe und Schleife der Zeitlupe, gerechnet mit dem echten WASM
       # aus vendor/signalsmith-stretch. Mit deren Vorgabewerten faellt sie durch.
       - name: Tonhoehe und Tempo der Zeitlupe

@@ -678,6 +678,7 @@ python3 scripts/pruefe_boxen.py          # Box-Impulsantworten treffen ihre Besc
 python3 scripts/pruefe_boxen_mutation.py # …und die Pruefung schlaegt bei Fehlern auch an
 node scripts/pruefe_tonhoehe.mjs         # Stimmgeraet deckt den ganzen Stimmungs-Pool ab
 node scripts/pruefe_partitur.mjs         # Zeitplan des Noten-Werkzeugs (Wiederholungen, Tempo, Spielweisen)
+node scripts/pruefe_schlagzeugnoten.mjs  # Schlagzeugnoten: dieselben Schläge wie im Raster, jeder Takt genau gefüllt
 node scripts/pruefe_zeitlupe.mjs         # Zeitlupe: Tonhöhe bleibt, Tempo und Schleife stimmen (echtes WASM)
 node scripts/build_gitarrenprobe.mjs --check  # Klangproben aus dem Rohbestand reproduzierbar
 node scripts/build_samples.mjs --check   # Sample-Bank aus den ElevenLabs-Rohdateien, Grundtöne ±10 Cent
@@ -1137,6 +1138,14 @@ Tokens**, nie harte Farben.
   `pruefe_patterns()` in `validate.py` prüft Struktur und warnt, wenn ein Genre aus
   `vokabulare.stil` keine Patterns hat — die Ansicht baut ihre Genre-Chips aus den
   vorhandenen Einträgen, ein fehlendes Genre fiel dort nie auf.
+- **Schlagzeugnoten:** Unter jedem Schlagraster (Patterns, Loops, Hörbeispiele vom Typ
+  `pattern`) steht derselbe Beat in Noten. `js/schlagzeug-notation.js` macht aus dem Raster
+  Notenwerte und Pausen (DOM-frei), `js/ansichten/schlagzeugnoten.js` zeichnet je Takt ein
+  SVG. Es gibt **keine eigenen Notendaten**: Wer einen Beat ändert, ändert beides. Das
+  Raster bleibt immer stehen, es ist die Textfassung für Screenreader. Ein neues
+  Instrument braucht dort eine Zeile in `LAGE`, eine neue Rasterdichte eine in
+  `SCHRITTBREITE`. Eine Note gilt bis zum nächsten Einsatz derselben Stimme, höchstens bis
+  zum Ende der Zählzeit — so braucht es keine Haltebögen. alphaTab wäre dafür 1,2 MB.
 - **Griffbrett** (`#/werkzeug/griffbrett`, `js/ansichten/werkzeug-griffbrett.js`):
   Skalen, Akkorde und Intervalle auf dem Hals, in jeder Stimmung. **Alle Daten kommen
   aus `data/tunings.json`** (dort auch das optionale Feld `stufen`, wo die Stufe von der

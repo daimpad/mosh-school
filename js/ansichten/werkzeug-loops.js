@@ -13,6 +13,8 @@ import { aktiviere, holeKontext, holeAusgang, istBereit } from '../audio/kontext
 import { erzeugeScheduler } from '../audio/scheduler.js';
 import { klick, kick, snare, hihat, crash, zaehlwort } from '../audio/stimmen.js';
 import { landingHeroHtml } from '../genre-inszenierung.js';
+import { ausSpuren } from '../schlagzeug-notation.js';
+import { schlagzeugnotenHtml } from './schlagzeugnoten.js';
 
 const STIMME = { kick, snare, hihat, crash };
 const SPUR_ORDNUNG = ['crash', 'hihat', 'snare', 'kick'];
@@ -225,6 +227,7 @@ export function renderWerkzeugLoops(el, daten, query) {
         <p class="chip-zeile wz-beat-wahl">${beatKnoepfe}</p>
         <p class="leise wz-beat-genre">${esc(t('wz_loop_genre', { name: label('stil', beat.stil) }))}</p>
         <div class="wz-loop-raster pattern-raster">${rasterHtml(beat)}</div>
+        ${schlagzeugnotenHtml(ausSpuren(beat.spuren, SCHRITTE))}
         <p class="wz-loop-status leise" role="status" aria-live="polite">${esc(t('wz_status_gestoppt'))}</p>
 
         <div class="wz-feld">
