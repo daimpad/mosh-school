@@ -2297,10 +2297,10 @@ svg.grafik-icon.baustein-icon { width: 2.1rem; height: 2.1rem; vertical-align: -
    schreibt sie als SVG-Attribute, die Ansicht reicht ihm die Tokens durch. Der
    Hinweis „♪ alphaTab.net“ im Blatt muss sichtbar bleiben — deshalb liegt die
    Laufmarke als offener Rahmen UNTER den Noten und nichts beschneidet das Blatt. */
-.noten-ablage.ziel { outline: 2px dashed var(--tinte); outline-offset: -2px; }
-.noten-datei { cursor: pointer; }
-.noten-datei:focus-within { outline: 2px solid var(--primaer); outline-offset: 2px; }
-.noten-datei:has(input:disabled) { opacity: 0.5; cursor: default; }
+.noten-ablage.ziel, .zl-ablage.ziel { outline: 2px dashed var(--tinte); outline-offset: -2px; }
+.datei-knopf { cursor: pointer; }
+.datei-knopf:focus-within { outline: 2px solid var(--primaer); outline-offset: 2px; }
+.datei-knopf:has(input:disabled) { opacity: 0.5; cursor: default; }
 .noten-spuren { list-style: none; margin: 0.6rem 0; padding: 0; }
 .noten-spuren li { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem; padding: 0.35rem 0; border-bottom: 1px solid var(--trennlinie); }
 .noten-hoeren, .noten-bereich label { font-size: 0.9rem; }
@@ -2315,6 +2315,24 @@ svg.grafik-icon.baustein-icon { width: 2.1rem; height: 2.1rem; vertical-align: -
 .noten-flaeche { position: relative; }
 .noten-blatt { position: relative; z-index: 1; cursor: pointer; }
 .noten-marke { position: absolute; z-index: 0; border: 2px solid var(--primaer); border-radius: var(--radius); pointer-events: none; }
+
+/* Zeitlupe: Wellenform in Tinte, Abschnitt und Laufmarke in der Aktionsfarbe. Der
+   Abschnitt trägt zusätzlich Kanten — er darf nicht nur an der Farbe hängen. */
+.zl-name { font-weight: 700; overflow-wrap: anywhere; }
+.zl-welle { position: relative; height: 7rem; border: 1px solid var(--linie-stark); border-radius: var(--radius); overflow: hidden; cursor: crosshair; touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.zl-welle svg { position: relative; display: block; width: 100%; height: 100%; }
+.zl-welle path { fill: currentColor; }
+.zl-bereich { position: absolute; top: 0; bottom: 0; border: solid var(--primaer); border-width: 0 3px; background: color-mix(in srgb, var(--primaer) 28%, transparent); }
+.zl-marke { position: absolute; top: 0; bottom: 0; width: 2px; margin-left: -1px; background: var(--primaer); box-shadow: 0 0 0 1px var(--flaeche); }
+.zl-werkzeug input[type="checkbox"], .zl-regler { accent-color: var(--primaer); }
+.zl-stelle { width: 100%; margin: 0.4rem 0 0; }
+.zl-zeit { font-variant-numeric: tabular-nums; }
+.zl-zeile { display: flex; flex-wrap: wrap; align-items: center; gap: 0.3rem 0.9rem; }
+.zl-zeile > label:first-child { min-width: 5.5rem; }
+.zl-zeile .zl-regler { flex: 0 1 18rem; min-width: 9rem; }
+.zl-zeile output { font-variant-numeric: tabular-nums; }
+.zl-feinwerte { gap: 0.5rem 1.2rem; }
+.zl-feinwerte input[type="number"] { width: 6.5rem; padding: 0.3rem 0.4rem; border: 1px solid var(--linie-stark); border-radius: var(--radius); background: var(--flaeche); color: var(--tinte); }
 
 /* Tabulatur-Werkzeug: Eingabefeld + Raster.
    Die Eingabe MUSS monospace sein — ein ASCII-Tab ist ein Zeichenraster, in

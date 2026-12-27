@@ -139,6 +139,7 @@ export function renderUeben(el, daten) {
           kachel({ href: '#/werkzeug/griffbrett', hue: 'pf-teal', icon: 'fa-guitar', titel: t('wz_griffbrett_titel'), text: t('wz_griffbrett_kurz') }),
           kachel({ href: '#/werkzeug/loops', hue: 'pf-teal', icon: 'fa-drum', titel: t('wz_loops_titel'), text: t('wz_loops_kurz') }),
           kachel({ href: '#/werkzeug/noten', hue: 'pf-teal', icon: 'fa-music', titel: t('wz_noten_titel'), text: t('wz_noten_kurz') }),
+          kachel({ href: '#/werkzeug/zeitlupe', hue: 'pf-teal', icon: 'fa-hourglass-start', titel: t('wz_zeitlupe_titel'), text: t('wz_zeitlupe_kurz') }),
           kachel({ href: '#/patterns', hue: 'pf-indigo', icon: 'fa-repeat', titel: t('nav_patterns'), text: t('pattern_untertitel') }),
         ].join(''),
       },

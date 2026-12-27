@@ -182,8 +182,8 @@ unbekannte ID (Baustein, Show, Stufe, Genre) fängt die View **selbst** ab und r
 ## Werkzeuge (Audio) — `#/werkzeuge`
 
 Der Bereich **Werkzeuge** bündelt interaktive Werkzeuge, die die Lern-Bausteine
-praktisch stützen — derzeit 15: Gear-Explorer, Klick/Metronom, Play-along-Loops,
-Stimmgerät, Griffbrett, Tabulatur, Noten & Guitar Pro, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
+praktisch stützen — derzeit 16: Gear-Explorer, Klick/Metronom, Play-along-Loops,
+Stimmgerät, Griffbrett, Tabulatur, Noten & Guitar Pro, Zeitlupe, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
 Amp/Box, Zerr-Labor, Gefühlslandkarte, Genre-Mix. Referenzbereich wie
 Stimmungen/Patterns — **NICHT im Baustein-Pool, kein Fortschritt**. Hub-View
 `js/ansichten/werkzeuge.js` (die Liste dort ist die Quelle der Wahrheit), je
@@ -678,6 +678,7 @@ python3 scripts/pruefe_boxen.py          # Box-Impulsantworten treffen ihre Besc
 python3 scripts/pruefe_boxen_mutation.py # …und die Pruefung schlaegt bei Fehlern auch an
 node scripts/pruefe_tonhoehe.mjs         # Stimmgeraet deckt den ganzen Stimmungs-Pool ab
 node scripts/pruefe_partitur.mjs         # Zeitplan des Noten-Werkzeugs (Wiederholungen, Tempo, Spielweisen)
+node scripts/pruefe_zeitlupe.mjs         # Zeitlupe: Tonhöhe bleibt, Tempo und Schleife stimmen (echtes WASM)
 node scripts/build_gitarrenprobe.mjs --check  # Klangproben aus dem Rohbestand reproduzierbar
 node scripts/build_samples.mjs --check   # Sample-Bank aus den ElevenLabs-Rohdateien, Grundtöne ±10 Cent
 node scripts/build_samples.mjs --beispiele --check  # Pegel der Klangbeispiele ±1 dB
@@ -1176,6 +1177,24 @@ Tokens**, nie harte Farben.
     und Schlagzeug wahr. Ob es ein Tab gibt, sagt nur `showTablature` (`saitenZeile()`);
     mit „Nur Tab“ und ohne Tab-Zeile bricht alphaTab ab. Titel und Urheber stehen als Text
     auf der Seite, weil sie im Blatt nicht umbrechen.
+- **Zeitlupe** (`#/werkzeug/zeitlupe`, `js/ansichten/werkzeug-zeitlupe.js`, Kern DOM-frei
+  in `js/audio/zeitlupe.js`): eigene Aufnahme langsamer hören, ohne dass sie tiefer
+  klingt, dazu Abschnitt in Schleife und Transponieren. Quelle ist eine Datei, ein Clip
+  aus dem Riff-Recorder (`?clip=<id>`) oder ein Übungsriff aus den eigenen Stimmen.
+  Gerechnet wird im AudioWorklet von **signalsmith-stretch** (MIT), unverändert unter
+  `vendor/signalsmith-stretch/` und in `SHELL`.
+  - **Die Vorgaben der Bibliothek klingen zu hoch** — an echten Bass-Proben bis zu
+    11 Cent, bei reinen Tönen mehr. `EINSTELLUNG` (Block 200 ms, Abstand 25 ms) bringt das
+    unter 2 Cent (beim Transponieren bis 6); der Abstand muss ein Achtel des Blocks sein,
+    nicht ein Viertel.
+    `node scripts/pruefe_zeitlupe.mjs` misst es mit dem echten WASM in Node nach. Vier
+    weitere Eigenheiten stehen am Kopf des Moduls.
+  - **Ein Worklet-Knoten für die ganze Sitzung:** Er rechnet auch unbenutzt weiter, ein
+    neuer je Datei summierte sich. Die Tondaten werden übergeben statt kopiert, und bei
+    15 Minuten ist Schluss — dekodiert sind das schon gut 300 MB.
+  - **Der Begrenzer ist Pflicht:** Strecken verschiebt die Phasen, laut Gemastertes ragt
+    danach bis zum Vierfachen über seine alte Spitze hinaus.
+  - Das AudioWorklet gibt es nur in sicheren Kontexten (https, localhost).
 - **Zerr-Labor** (`#/werkzeug/zerrlabor`, `js/ansichten/werkzeug-zerrlabor.js`):
   Werkzeug auf dem gemeinsamen Audio-Kern. Die Kennlinien liegen DOM-frei in
   `js/audio/zerre.js` (Kette Hochpass → WaveShaper → Tiefpass), die Daten in

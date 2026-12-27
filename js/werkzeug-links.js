@@ -51,6 +51,8 @@ const ID_REGELN = {
   gitarre_improvisation: [{ werkzeug: 'griffbrett', params: { skala: 'moll_pentatonik' } }],
   chromatik_und_bewegung: [{ werkzeug: 'griffbrett', params: { skala: 'chromatisch' } }],
   doom_harmonik: [{ werkzeug: 'griffbrett', params: { intervall: 'tritonus' } }],
+  // Heraushören: langsamer abspielen, Töne auf dem Hals suchen.
+  gehoer_transkription: [{ werkzeug: 'zeitlupe', params: { tempo: '50' } }, { werkzeug: 'griffbrett' }],
   // Signalketten-/Sound-Bausteine öffnen den Pedalboard-Baukasten (und den
   // Amp-/Box-Baukasten als Fortsetzung der Signalkette Pedalboard → Amp → Box).
   pedalboard_grundlagen: [{ werkzeug: 'pedalboard' }, { werkzeug: 'ampbox' }],
@@ -143,6 +145,7 @@ const WERKZEUG_META = {
   recorder: { route: '#/werkzeug/recorder', labelKey: 'wz_recorder_titel' },
   griffbrett: { route: '#/werkzeug/griffbrett', labelKey: 'wz_griffbrett_titel' },
   noten: { route: '#/werkzeug/noten', labelKey: 'wz_noten_titel' },
+  zeitlupe: { route: '#/werkzeug/zeitlupe', labelKey: 'wz_zeitlupe_titel' },
   mehrspur: { route: '#/werkzeug/mehrspur', labelKey: 'wz_mehrspur_titel' },
   explorer: { route: '#/werkzeug/explorer', labelKey: 'wz_explorer_titel' },
   landkarte: { route: '#/werkzeug/landkarte', labelKey: 'wz_landkarte_titel' },

@@ -24,6 +24,7 @@ const WERKZEUGE = [
   { id: 'griffbrett', route: '#/werkzeug/griffbrett', icon: 'fa-guitar', bereit: true },
   { id: 'tab', route: '#/werkzeug/tab', icon: 'fa-list-check', bereit: true },
   { id: 'noten', route: '#/werkzeug/noten', icon: 'fa-music', bereit: true },
+  { id: 'zeitlupe', route: '#/werkzeug/zeitlupe', icon: 'fa-hourglass-start', bereit: true },
   { id: 'landkarte', route: '#/werkzeug/landkarte', icon: 'fa-compass', bereit: true },
   { id: 'genremix', route: '#/werkzeug/genremix', icon: 'fa-right-left', bereit: true },
 ];
