@@ -1,6 +1,6 @@
 {
   "_meta": {
-    "hinweis": "Kapitel für lange Themenseiten (#/pfad/themen/<domaene>). Je Domäne eine Liste von Kapiteln in Lesereihenfolge, je Kapitel Baustein-IDs in Lesereihenfolge. Eine Domäne ohne Eintrag bleibt eine schlichte Liste. Jeder Baustein der Domäne gehört in genau ein Kapitel (validate.py prüft das), und Voraussetzungen stehen vor dem, was auf ihnen aufbaut."
+    "hinweis": "Kapitel für lange Bausteinlisten (Themenseiten, Instrument-Reiter, große Gruppen auf Stufen- und Genreseiten). Je Domäne eine Liste von Kapiteln in Lesereihenfolge, je Kapitel Baustein-IDs in Lesereihenfolge. Eine Domäne ohne Eintrag bleibt eine schlichte Liste. Jeder Baustein der Domäne gehört in genau ein Kapitel (validate.py prüft das), und Voraussetzungen stehen vor dem, was auf ihnen aufbaut."
   },
   "theorie": [
     {
@@ -47,6 +47,327 @@
       "titel": "Klang und Aufnahme",
       "text": "Woher Zerre kommt, was Technik am Klang ändert und wie ein Mix aufgeht.",
       "bausteine": ["klippung_grundlagen", "klippung_ort", "dioden_und_schwelle", "filter_vor_und_nach", "gleichrichter_und_sag", "mensur_wahl_tuning", "tracking_reihenfolge", "mischen_grundlagen", "produktionswissen_frequenz"]
+    }
+  ],
+  "gitarre": [
+    {
+      "titel": "Haltung und Hände",
+      "text": "Entspannt sitzen und stehen, sauber greifen, sauber anschlagen.",
+      "bausteine": ["grundhaltung", "greifhand_grundlagen", "fingerdruck_oekonomie", "anschlaghand_grundlagen", "wechselschlag", "powerchords"]
+    },
+    {
+      "titel": "Rhythmusgitarre",
+      "text": "Palm Muting, Downpicking, Galopp und Tremolo: das Fundament jedes Riffs.",
+      "bausteine": ["palm_muting", "downpicking", "tremolo_picking", "drop_tuning", "galopp_rhythmus", "chugs_breakdown", "doom_riffing", "einfaches_riff", "tremolo_ausbau", "schnelles_tremolo", "tremolo_riffing", "doppel_galopp", "palm_mute_systeme", "djent_technik", "blast_tempo_riffing"]
+    },
+    {
+      "titel": "Lead und Verzierungen",
+      "text": "Bending, Legato, Sweeps und Harmonics: einzelne Töne zum Singen oder Schreien bringen.",
+      "bausteine": ["string_skipping", "pinch_harmonics", "legato", "slides_bends", "vibrato", "pentatonik_leads", "sweep_picking_einstieg", "rhythmus_lead_wechsel", "sweep_ausbau", "lead_phrasierung", "gitarre_tapping_legato", "gitarre_kunstharmonics", "gitarre_improvisation"]
+    },
+    {
+      "titel": "Harmonik und Riffbau",
+      "text": "Welche Töne du greifst und was sie im Riff bewirken.",
+      "bausteine": ["intervalle_hoeren", "was_ist_ein_riff", "rhythmus_vor_tonhoehe", "warum_powerchords", "dissonante_intervalle", "akkorde_einer_tonart", "akkorde_lagern", "riff_zu_part_entwickeln", "dissonanz_gezielt", "riff_aus_beschraenkung", "einen_ton_veraendern", "harmonik_riff_bauen", "akzente_verschieben", "tempo_gefuehl_bauen", "dissonanz_voicings"]
+    },
+    {
+      "titel": "Zusammenspiel",
+      "text": "Mit Bass, Schlagzeug, Gesang und der ganzen Band verzahnen.",
+      "bausteine": ["duo_gb_lock", "duo_gb_frequenztrennung", "duo_gb_chug_sync", "duo_gb_rollen_riff", "duo_gv_phrasierung_luecken", "duo_gv_dynamik_aufbau", "duo_gv_tonart_melodie", "duo_gv_vocals_timing_riff", "duo_gd_riff_kick", "duo_gd_breaks", "duo_gd_tempo_fuehrung", "trio_engine_lock", "band_gemeinsamer_breakdown", "band_dynamik_aufbau", "band_stops_einsaetze"]
+    },
+    {
+      "titel": "Schnelle und harte Stile",
+      "text": "Thrash, Death, Black, Hardcore, Grind und Verwandte auf der Gitarre.",
+      "bausteine": ["hardcore_groove_bounce", "grind_riff_reduktion", "pv_gitarre_zustaende", "crust_gitarre_saege", "deathcore_breakdown_wucht", "thrash_downpicking_riff", "death_tremolo_chromatik", "deathcore_downtempo", "black_tremolo_bordun"]
+    },
+    {
+      "titel": "Schwere und moderne Stile",
+      "text": "Doom, Sludge, Stoner, Djent, Metalcore und die Ränder dazwischen.",
+      "bausteine": ["sludge_erstes_riff", "doom_sustain_feedback", "sludge_riffing_dreck", "djent_gitarre_pocket", "stoner_riff_fuzz", "screamo_dynamik", "twinkly_arpeggien", "mathcore_stopps", "mathcore_taktwechsel", "mathcore_dissonanz", "noise_tunings", "feedback_als_instrument", "transfer_riff_genrefarbe", "djent_gitarre_ambient", "djent_solo_lead", "postmetal_textur_schichten", "metalcore_harmonie_leads"]
+    },
+    {
+      "titel": "Gitarre, Saiten und Setup",
+      "text": "Bauform, Tonabnehmer, Mensur und wie du das Instrument einstellst.",
+      "bausteine": ["tonabnehmer_typen", "steg_typen", "sattel_typen", "saiten_mensur", "plektren_saitenpflege", "saitenlage_setup", "korpus_bauformen", "holz_und_resonanz", "halsprofil_griffbrett", "mensur_wahl_tuning", "stege_detail_ton", "tonabnehmer_detail", "pickup_hoehe_einstellen", "gitarren_elektronik", "gitarre_entscheiden", "bauform_ergonomie", "bauform_und_bauteilpaket", "bauform_kultur_buehne"]
+    },
+    {
+      "titel": "Zerre, Verstärker und Sound",
+      "text": "Vom Pedal über den Verstärker bis zur Aufnahme.",
+      "bausteine": ["pedalboard_einsteiger", "pedalboard_grundlagen", "amp_grundlagen", "box_grundlagen", "zerrtypen_ueberblick", "zerre_stapeln", "zerre_waehlen", "klippung_grundlagen", "gain_struktur_einstellen", "amp_vorstufe_zerre", "amp_oder_pedal", "recording_tightness", "gitarren_sound_architektur", "amp_endstufe_saettigung"]
+    }
+  ],
+  "bass": [
+    {
+      "titel": "Haltung, Anschlag und Ton",
+      "text": "Locker stehen, greifen und dämpfen, mit Fingern oder Plektrum anschlagen.",
+      "bausteine": ["bass_grundhaltung", "bass_greifhand", "greifhand_daempfen", "fingerstyle", "plektrum_technik", "anschlagpunkt_ton", "palm_muting_bass", "schnelles_fingerspiel", "bass_ton_gear"]
+    },
+    {
+      "titel": "Fundament und Groove",
+      "text": "Grundtöne, Lock mit der Bassdrum und das Gefühl für den Platz im Takt.",
+      "bausteine": ["grundton_folgen", "galopp_bass", "lock_zur_bassdrum", "doom_bass", "einfache_basslinie", "bass_galopp_varianten", "bass_ghostnotes", "bass_synkopen", "bass_mikrotiming"]
+    },
+    {
+      "titel": "Tempo und Ausdauer",
+      "text": "Schnell spielen, ohne zu verkrampfen.",
+      "bausteine": ["bass_dreifinger", "bass_downpicking", "bass_tremolo", "bass_blast_begleitung", "bass_hand_sync", "bass_extremtempo"]
+    },
+    {
+      "titel": "Linien und Melodie",
+      "text": "Mehr als Grundtöne: Fills, Doppelgriffe, Tapping und eigene Linien.",
+      "bausteine": ["bass_akkordspiel", "bass_slides_legato", "bass_fills_uebergaenge", "bass_tapping", "bass_kontrapunkt", "bass_linien_schreiben", "bass_buehnenpraesenz", "bass_lead_melodisch"]
+    },
+    {
+      "titel": "Zusammenspiel",
+      "text": "Mit Schlagzeug, Gitarre, Gesang und der ganzen Band verzahnen.",
+      "bausteine": ["duo_gb_lock", "duo_gb_frequenztrennung", "duo_gb_chug_sync", "duo_gb_rollen_riff", "duo_bd_kick_lock", "duo_bd_pocket_klick", "duo_bd_akzente_breaks", "duo_bd_blast_begleitung", "duo_bv_groove_phrasierung", "duo_bv_tonzentrum", "duo_bv_raum_lassen", "trio_engine_lock", "band_gemeinsamer_breakdown", "band_dynamik_aufbau", "band_stops_einsaetze"]
+    },
+    {
+      "titel": "Bass in den Genres",
+      "text": "Welche Rolle der Bass in den einzelnen Stilen spielt.",
+      "bausteine": ["doom_bass_fuzz", "hardcore_bass_motor", "grind_bass_verzahnung", "crust_bass_wand", "deathcore_bass_fundament", "thrash_bass_attack", "death_bass_doppelung", "black_bass_eigene_linie", "metalcore_bass_lock_melodie", "djent_bass_lock", "stoner_bass_fuzz_groove", "noise_bass_treibend", "transfer_bass_rollen", "pv_bass_chaos", "sludge_bass_wand"]
+    },
+    {
+      "titel": "Bass, Saiten und Setup",
+      "text": "Bauform, Tonabnehmer, Saiten und wie du das Instrument einstellst.",
+      "bausteine": ["tonabnehmer_typen", "steg_typen", "sattel_typen", "saiten_mensur", "plektren_saitenpflege", "saitenlage_setup", "holz_und_resonanz", "tonabnehmer_detail", "bass_bauform_mensur", "bass_tonabnehmer_detail", "bass_aktiv_passiv", "bass_saiten_detail", "bass_setup_intonation", "bass_fuenfsaiter"]
+    },
+    {
+      "titel": "Zerre, Verstärker und Sound",
+      "text": "Durchsetzen im Mix, ohne die Tiefe zu verlieren.",
+      "bausteine": ["pedalboard_einsteiger", "pedalboard_grundlagen", "amp_grundlagen", "box_grundlagen", "zerre_waehlen", "bass_signalkette", "bass_signalkette_detail"]
+    }
+  ],
+  "schlagzeug": [
+    {
+      "titel": "Haltung und Grundtechnik",
+      "text": "Sitzen, Stöcke halten, treten, zählen.",
+      "bausteine": ["kit_sitzhaltung", "stockhaltung", "fusstechnik", "puls_zaehlzeiten", "rudiments_grundlage", "grundbeat", "koordination", "dynamik_akzente"]
+    },
+    {
+      "titel": "Beats und Grooves",
+      "text": "Die Grundmuster, auf denen fast jeder Song steht.",
+      "bausteine": ["d_beat", "doom_feel", "skank_beat", "drums_ghostnotes", "tempo_wechsel_drums", "tempo_gefuehl_bauen", "drums_dynamik_architektur"]
+    },
+    {
+      "titel": "Double Bass, Blasts und Breakdowns",
+      "text": "Tempo in Händen und Füßen, und wie du es wieder herausnimmst.",
+      "bausteine": ["double_bass", "blastbeat", "metalcore_groove", "blast_varianten", "blast_ausdauer", "double_bass_sechzehntel", "double_bass_patterns", "halftime_china", "blast_spezialformen", "double_bass_extremtempo"]
+    },
+    {
+      "titel": "Fills und Verzierungen",
+      "text": "Übergänge, Rudiments und eine eigene Sprache auf den Trommeln.",
+      "bausteine": ["fills", "herta_verzierungen", "triolen_fills", "uebergaenge_arrangieren", "drums_fill_sprache", "drums_lineares_spiel"]
+    },
+    {
+      "titel": "Ungerade Takte und Polyrhythmik",
+      "text": "Wenn Hände, Füße und Takt verschieden zählen.",
+      "bausteine": ["polyrhythmik_einstieg", "mathcore_stopps", "akzente_verschieben", "drums_polymetrik", "ungerade_takte_drums"]
+    },
+    {
+      "titel": "Zusammenspiel",
+      "text": "Mit Bass, Gitarre, Gesang und der ganzen Band verzahnen.",
+      "bausteine": ["duo_bd_kick_lock", "duo_bd_pocket_klick", "duo_bd_akzente_breaks", "duo_bd_blast_begleitung", "duo_gd_riff_kick", "duo_gd_breaks", "duo_gd_tempo_fuehrung", "duo_dv_akzent_silbe", "duo_dv_tempo_anker", "duo_dv_breakdown_druck", "trio_engine_lock", "band_gemeinsamer_breakdown", "band_dynamik_aufbau", "band_stops_einsaetze"]
+    },
+    {
+      "titel": "Schlagzeug in den Genres",
+      "text": "Wie sich Beat, Dynamik und Tempo von Stil zu Stil ändern.",
+      "bausteine": ["pv_stopp_spiel", "doom_drums_zeitdehnung", "hardcore_drums_energie", "crust_dbeat_ausbau", "pv_start_stopp", "grind_blast_uebergaenge", "sludge_drums_hinterm_beat", "deathcore_gravity_blast", "metalcore_drums_feelwechsel", "djent_drums_polymetrik", "postmetal_drums_crescendo", "transfer_groove_genrefarbe", "stoner_groove_swing", "thrash_skank_double", "death_blast_wechsel", "black_blast_wechsel"]
+    },
+    {
+      "titel": "Felle, Becken und Stimmen",
+      "text": "Was den Klang des Kits ausmacht und wie du ihn einstellst.",
+      "bausteine": ["felle_grundlagen", "drum_stimmen_basis", "becken_typen", "schlagzeug_komponenten", "felle_sound_genre", "daempfung_definition", "kessel_material_groesse", "becken_detail", "felle_stimmung", "felle_detail", "stimmen_systematik"]
+    },
+    {
+      "titel": "Aufbau, Hardware und Aufnahme",
+      "text": "Ergonomie, Pedale, Trigger, Wartung und Mikrofone.",
+      "bausteine": ["kit_ergonomie", "fussmaschinen", "hardware_stabilitaet", "drums_aufnehmen_diy", "fussmaschine_double", "hardware_ergonomie", "drums_recording", "trigger_edrums", "drums_wartung_backup", "drum_mikrofonierung"]
+    }
+  ],
+  "gesang": [
+    {
+      "titel": "Atem und Stimme",
+      "text": "Haltung, Stütze und die Grundlagen, auf denen alles andere steht.",
+      "bausteine": ["gesang_haltung_atmung", "atemstuetze", "stimmuebungen_sanft", "tonhoehe_clean", "resonanz_projektion", "artikulation_text", "rhythmus_phrasierung", "dynamik_ausdruck"]
+    },
+    {
+      "titel": "Clean singen",
+      "text": "Höhe, Vibrato und Refrains, die über der Band stehen.",
+      "bausteine": ["clean_im_metal", "clean_kopfstimme", "clean_intonation_druck", "clean_vibrato", "clean_refrain_hook", "clean_belting", "clean_harmonien"]
+    },
+    {
+      "titel": "Verzerrung aufbauen",
+      "text": "Wie Fry und Taschenfalten funktionieren, ohne zu pressen.",
+      "bausteine": ["verzerrung_prinzip", "harsh_stile_ueberblick", "sanfter_einstieg_verzerrung", "fry_verzerrung", "false_cord_ansatz", "growl_resonanz", "scream_hoehe"]
+    },
+    {
+      "titel": "Harsh gestalten",
+      "text": "Artikulation, Atem, Dynamik und Texturen in harschen Vocals.",
+      "bausteine": ["harsh_artikulation", "harsh_phrasierung_atmung", "clean_harsh_wechsel", "harsh_dynamik_intensitaet", "text_thema_gesang", "harsh_range_erweiterung", "harsh_texturen", "harsh_rhythmische_praezision", "harsh_projektion_band", "harsh_uebergaenge_nahtlos", "harsh_arrangement_schichten"]
+    },
+    {
+      "titel": "Zusammenspiel",
+      "text": "Mit Gitarre, Bass, Schlagzeug und der ganzen Band verzahnen.",
+      "bausteine": ["duo_gv_phrasierung_luecken", "duo_gv_dynamik_aufbau", "duo_gv_tonart_melodie", "duo_gv_vocals_timing_riff", "duo_bv_groove_phrasierung", "duo_bv_tonzentrum", "duo_bv_raum_lassen", "duo_dv_akzent_silbe", "duo_dv_tempo_anker", "duo_dv_breakdown_druck", "band_gemeinsamer_breakdown", "band_dynamik_aufbau", "band_stops_einsaetze"]
+    },
+    {
+      "titel": "Vocals in den Genres",
+      "text": "Welche Stimme zu welchem Stil gehört.",
+      "bausteine": ["doom_vocals_getragen", "hardcore_gangshouts", "crust_vocals_rau", "grind_vocals_wechsel", "pv_vocals_ausbruch", "sludge_vocals_verzweiflung", "deathcore_gutturals_squeals", "thrash_vocals_bellen", "death_growl_tiefe", "black_shriek_luft", "metalcore_vocals_refrain", "djent_vocals_dynamik", "postmetal_vocals_dynamik", "screamo_vocals_sicher", "transfer_vocals_genrefarbe", "grind_vocals_extrem", "deathcore_gesang_ausdauer"]
+    },
+    {
+      "titel": "Mikrofon, Studio und Bühne",
+      "text": "Die Stimme sauber übertragen und dabei schonen.",
+      "bausteine": ["mikrofontechnik", "mikrofon_typen", "mikrofon_harsh", "vocals_studio", "vocals_live_monitoring"]
+    }
+  ],
+  "koerper": [
+    {
+      "titel": "Aufwärmen und Abwärmen",
+      "text": "Feste Routinen für Hände, Kit, Stimme und die ganze Band.",
+      "bausteine": ["aufwaermen_handgesundheit", "bass_aufwaermen", "aufwaermen_gesundheit", "aufwaermen_stimmgesundheit", "abwaermen_koerper", "aufwaermen_routine_haende", "aufwaermen_routine_kit", "aufwaermen_routine_stimme", "aufwaermen_routine_band", "abwaermen_routine"]
+    },
+    {
+      "titel": "Haltung und Ergonomie",
+      "text": "So sitzen, stehen und greifen, dass es lange gut geht.",
+      "bausteine": ["koerperhaltung_ergonomie", "ergonomie_haltung", "halsprofil_griffbrett", "bauform_ergonomie", "hardware_ergonomie"]
+    },
+    {
+      "titel": "Überlastung vermeiden",
+      "text": "Warnzeichen erkennen, Belastung steuern, sicher zurückkommen.",
+      "bausteine": ["ueberlastung_vermeiden", "handgesundheit_tempo", "bass_koerper_tempo", "ueberlastung_praevention", "headbangen_nacken", "verletzung_reha_rueckkehr"]
+    },
+    {
+      "titel": "Die Stimme schützen",
+      "text": "Regeneration, Grenzen und Haushalten bei Clean und Harsh.",
+      "bausteine": ["stimme_schuetzen_alltag", "set_pacing", "stimm_regeneration", "screamo_vocals_sicher", "vocals_tour_haushalt"]
+    },
+    {
+      "titel": "Kraft, Ausdauer und Erholung",
+      "text": "Was den Körper über ein ganzes Set trägt.",
+      "bausteine": ["schlaf_regeneration", "ernaehrung_hydration", "drums_koerper_ausdauer", "athletik_grundlage", "rumpf_kraft_stabilitaet", "mobilitaet_routine", "drums_athletik_langzeit", "deload_periodisierung"]
+    },
+    {
+      "titel": "Gehör schützen",
+      "text": "Lautstärke im Proberaum und auf der Bühne im Griff behalten.",
+      "bausteine": ["gehoerschutz_lautstaerke", "band_gehoerschutz", "show_lautstaerke_gehoer", "gehoerschutz_tinnitus", "amp_endstufe_saettigung"]
+    },
+    {
+      "titel": "Im Pit",
+      "text": "Beim Konzert mitten im Geschehen, ohne dass jemand zu Schaden kommt.",
+      "bausteine": ["pit_grundlagen", "pit_sicherheit", "stagediving_crowdsurfing"]
+    },
+    {
+      "titel": "Belastung in den Genres",
+      "text": "Was die einzelnen Stile dem Körper abverlangen.",
+      "bausteine": ["deathcore_koerper_intensitaet", "death_koerper_ausdauer", "black_ausdauer_hand_fuss", "metalcore_koerper_buehne", "djent_koerper_praezision", "postmetal_koerper_ausdauer", "pv_koerper_explosivitaet", "crust_koerper_ausdauer", "thrash_koerper_unterarm"]
+    }
+  ],
+  "mentales": [
+    {
+      "titel": "Richtig üben",
+      "text": "Mit Klick, Plan und Tagebuch statt einfach nur lange.",
+      "bausteine": ["metronom_prinzip", "bass_timing_klick", "timing_klick", "zur_musik_singen", "effektiv_ueben", "ueben_strukturieren", "uebe_tagebuch", "fehler_frueh_erkennen", "mentale_temposteigerung", "vocal_aufnahme_feedback", "lernweg_planen", "uebung_anpassen", "uebe_architektur"]
+    },
+    {
+      "titel": "Band und Proberaum",
+      "text": "Gründen, proben und sich aufeinander verlassen.",
+      "bausteine": ["band_gruenden", "erste_proben_struktur", "band_gruendung_ziele", "band_proberaum_finden", "band_erste_proben", "band_absprachen", "band_konflikt_ausstieg"]
+    },
+    {
+      "titel": "Songs schreiben und fertig machen",
+      "text": "Von der Idee bis zur Demo.",
+      "bausteine": ["demo_warum_wozu", "demo_veroeffentlichen", "songidee_teilen", "song_arrangieren_ganz", "parts_verteilen", "text_thema_gesang", "pre_production_plan", "clean_refrain_hook", "riff_bewerten", "form_skizzieren"]
+    },
+    {
+      "titel": "Auftritt",
+      "text": "Vorbereiten, Lampenfieber, Soundcheck und danach.",
+      "bausteine": ["erster_auftritt_vorbereitung", "soundcheck_ablauf", "buehne_aufstellung_show", "lampenfieber_umgang", "nach_der_show", "set_pacing", "lampenfieber", "bass_buehnenpraesenz", "set_ueber_genres"]
+    },
+    {
+      "titel": "Dranbleiben",
+      "text": "Motivation, Fokus und was hilft, wenn nichts mehr vorangeht.",
+      "bausteine": ["fokus_konzentration", "motivation_dranbleiben", "motivation_disziplin", "plateaus_ueberwinden", "plateau_ueberwinden"]
+    },
+    {
+      "titel": "Eigener Klang und Experiment",
+      "text": "Einflüsse mischen und etwas Eigenes daraus machen.",
+      "bausteine": ["genres_als_werkzeug", "eigenen_sound_finden", "experiment_haltung", "experiment_dokumentieren", "gitarre_entscheiden", "bauform_kultur_buehne", "brand_alert", "spannung_zwischen_genres", "gefuehl_vor_genre", "serendipitaet_methode", "anschlussfaehigkeit", "zwei_genres_ein_riff", "von_referenz_zum_eigenen", "beschraenkung_als_werkzeug", "vocal_identitaet"]
+    },
+    {
+      "titel": "Szene und Zugehörigkeit",
+      "text": "Dazukommen, aufeinander achten und wissen, wofür die Szene steht.",
+      "bausteine": ["szene_haltung", "rechte_codes_erkennen", "awareness_strukturen", "neu_in_der_szene", "mitmusiker_finden", "hardcore_buehne_community"]
+    },
+    {
+      "titel": "Haltung in den Genres",
+      "text": "Ethos, Dramaturgie und was die einzelnen Szenen zusammenhält.",
+      "bausteine": ["doom_band_zeitgefuehl", "pv_band_abrisskanten", "deathcore_dynamik_dramaturgie", "thrash_tightness_ethos", "death_riff_gedaechtnis", "black_hypnose_haltung", "metalcore_studio_live", "djent_dramaturgie_raum", "postmetal_langform_geduld", "screamo_dynamik", "crust_ethos_haltung", "sludge_langform", "grind_ethos_humor", "stoner_jam"]
+    }
+  ],
+  "ausruestung": [
+    {
+      "titel": "Der Einstieg",
+      "text": "Vom Instrument zum Ton: was in der Kette steckt und was du zuerst brauchst.",
+      "bausteine": ["drop_tuning", "bass_ton_gear", "signalkette_grundlagen", "verzerrer_typen", "saiten_tunings_standards", "proberaum_pegel", "pedalboard_einsteiger", "erstes_instrument_kaufen", "plektren_saitenpflege"]
+    },
+    {
+      "titel": "Tonabnehmer und Elektronik",
+      "text": "Wo aus der Schwingung ein Signal wird.",
+      "bausteine": ["tonabnehmer_typen", "tonabnehmer_detail", "pickup_hoehe_einstellen", "gitarren_elektronik", "bass_tonabnehmer_detail", "bass_aktiv_passiv"]
+    },
+    {
+      "titel": "Gitarre und Bass: das Instrument",
+      "text": "Bauform, Holz, Hals, Mensur und Steg.",
+      "bausteine": ["steg_typen", "sattel_typen", "saiten_mensur", "tuning_landkarte", "saitenlage_setup", "korpus_bauformen", "holz_und_resonanz", "halsprofil_griffbrett", "mensur_wahl_tuning", "stege_detail_ton", "gitarre_entscheiden", "bauform_ergonomie", "bauform_und_bauteilpaket", "bauform_kultur_buehne", "bass_bauform_mensur", "bass_saiten_detail", "bass_setup_intonation", "bass_fuenfsaiter"]
+    },
+    {
+      "titel": "Zerre und Pedale",
+      "text": "Was beim Übersteuern passiert und wie du Pedale ordnest.",
+      "bausteine": ["pedalboard_grundlagen", "zerrtypen_ueberblick", "pedalboard_logik", "zerre_stapeln", "zerre_waehlen", "klippung_grundlagen", "klippung_ort", "filter_vor_und_nach", "gain_struktur_einstellen", "gitarren_sound_architektur", "bass_signalkette", "noise_management", "dioden_und_schwelle", "bass_signalkette_detail"]
+    },
+    {
+      "titel": "Verstärker und Boxen",
+      "text": "Vorstufe, Endstufe und Box, und was sie zum Klang beitragen.",
+      "bausteine": ["amp_grundlagen", "box_grundlagen", "amp_vorstufe_zerre", "amp_oder_pedal", "backline_ausfallsicherheit", "amp_endstufe_saettigung", "gleichrichter_und_sag"]
+    },
+    {
+      "titel": "Schlagzeug",
+      "text": "Kessel, Felle, Becken, Pedale und Stimmen.",
+      "bausteine": ["kit_ergonomie", "felle_grundlagen", "drum_stimmen_basis", "becken_typen", "schlagzeug_komponenten", "felle_sound_genre", "daempfung_definition", "fussmaschinen", "hardware_stabilitaet", "kessel_material_groesse", "becken_detail", "felle_stimmung", "felle_detail", "stimmen_systematik", "fussmaschine_double", "hardware_ergonomie", "drums_wartung_backup"]
+    },
+    {
+      "titel": "Mikrofon, Aufnahme und Mix",
+      "text": "Vom sauberen Signal bis zur fertigen Demo.",
+      "bausteine": ["mikrofontechnik", "demo_warum_wozu", "recording_grundausstattung", "tracking_reihenfolge", "signal_aufnehmen", "demo_veroeffentlichen", "mikrofon_typen", "mikrofon_harsh", "drums_aufnehmen_diy", "mischen_grundlagen", "pre_production_plan", "recording_tightness", "drums_recording", "vocals_studio", "vocals_live_monitoring", "produktionswissen_frequenz", "modeler_reamping", "trigger_edrums", "drum_mikrofonierung"]
+    },
+    {
+      "titel": "Proberaum und Bühne",
+      "text": "Raum, PA, Lautstärke und Soundcheck.",
+      "bausteine": ["proberaum_einrichten", "proberaum_ausruestung", "gehoerschutz_lautstaerke", "band_proberaum_finden", "band_backline_pa", "band_raum_akustik", "soundcheck_ablauf", "buehne_aufstellung_show", "show_lautstaerke_gehoer"]
+    },
+    {
+      "titel": "Sound in den Genres",
+      "text": "Welches Equipment zu welchem Stil passt und wann ein bestimmtes Modell zählt.",
+      "bausteine": ["doom_sound_gewicht", "crust_sound_dreck", "sound_thrash_attack", "sound_death_wall", "sound_black_frost", "sound_core_tight", "deathcore_sound_gear", "death_gear_stimmung", "black_sound_lofi_hell", "djent_sound_gear", "stoner_sound_gear", "feedback_als_instrument", "pv_sound_roh", "sludge_sound_gear", "grind_sound_buzzsaw", "djent_studio_produktion", "brand_alert", "thrash_sound_mitten", "metalcore_sound_staffelung"]
+    }
+  ],
+  "kontext": [
+    {
+      "titel": "Auf dem Konzert",
+      "text": "Hingehen, im Pit stehen und wieder heil herauskommen.",
+      "bausteine": ["erstes_konzert_besuchen", "pit_grundlagen", "pit_sicherheit", "stagediving_crowdsurfing"]
+    },
+    {
+      "titel": "Die Szene verstehen",
+      "text": "Haltung, Sprache und wie man aufeinander achtet.",
+      "bausteine": ["szene_haltung", "rechte_codes_erkennen", "awareness_strukturen", "neu_in_der_szene", "szene_sprache"]
+    },
+    {
+      "titel": "Selbst mitmachen",
+      "text": "Instrument, Mitspielende, Konzerte, Geld und Absprachen.",
+      "bausteine": ["erstes_instrument_kaufen", "mitmusiker_finden", "konzert_selbst_organisieren", "tuergeld_und_abrechnung", "labels_distros_zines", "band_absprachen", "band_konflikt_ausstieg"]
     }
   ]
 }

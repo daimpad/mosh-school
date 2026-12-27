@@ -2217,19 +2217,19 @@
  },
  "instrument/bass/": {
   "datum": "2026-12-27",
-  "hash": "ba4b5461037c255b"
+  "hash": "3152270280b085ba"
  },
  "instrument/gesang/": {
   "datum": "2026-12-27",
-  "hash": "65e11779c8e5fe69"
+  "hash": "17d4fb1958d4efa9"
  },
  "instrument/gitarre/": {
   "datum": "2026-12-27",
-  "hash": "8bf02279264b318a"
+  "hash": "aa1a07cdee313489"
  },
  "instrument/schlagzeug/": {
   "datum": "2026-12-27",
-  "hash": "00f4b58747cea3da"
+  "hash": "ada75b0869ac722b"
  },
  "kollektiv/": {
   "datum": "2026-10-20",
@@ -2241,59 +2241,59 @@
  },
  "pfad/kompetenz/einsteiger/": {
   "datum": "2026-12-27",
-  "hash": "d74dadf887b2ab20"
+  "hash": "8b650321d614687d"
  },
  "pfad/kompetenz/experte/": {
   "datum": "2026-12-27",
-  "hash": "4201f9daa0ea638c"
+  "hash": "b53bc6cc5bd0351a"
  },
  "pfad/kompetenz/fortgeschritten/": {
   "datum": "2026-12-27",
-  "hash": "2507fe9125da7883"
+  "hash": "2f173b4f0cdc697f"
  },
  "pfad/stil/": {
   "datum": "2026-10-20",
   "hash": "af02b70d0477f48f"
  },
  "pfad/stil/black_metal/": {
-  "datum": "2026-12-26",
-  "hash": "037be68c83b4576a"
+  "datum": "2026-12-27",
+  "hash": "5050f677d8c75c88"
  },
  "pfad/stil/crust/": {
   "datum": "2026-12-26",
   "hash": "81ae388487f1a3ea"
  },
  "pfad/stil/death_metal/": {
-  "datum": "2026-12-26",
-  "hash": "0279131fc38ce932"
+  "datum": "2026-12-27",
+  "hash": "65b3e6bcfb758b43"
  },
  "pfad/stil/deathcore/": {
-  "datum": "2026-12-26",
-  "hash": "a5b31ead01346e0b"
+  "datum": "2026-12-27",
+  "hash": "152055e0c9edf4c6"
  },
  "pfad/stil/djent/": {
-  "datum": "2026-12-26",
-  "hash": "f8b20f19463dad0e"
+  "datum": "2026-12-27",
+  "hash": "d75d028da9b83478"
  },
  "pfad/stil/doom/": {
-  "datum": "2026-11-09",
-  "hash": "3504d90852b39f27"
+  "datum": "2026-12-27",
+  "hash": "45fe33eadf7c72ba"
  },
  "pfad/stil/grindcore/": {
-  "datum": "2026-12-26",
-  "hash": "31a9dd3df949e471"
+  "datum": "2026-12-27",
+  "hash": "b9c6177eed68a2e3"
  },
  "pfad/stil/hardcore/": {
-  "datum": "2026-12-26",
-  "hash": "4ff2ada5dc939406"
+  "datum": "2026-12-27",
+  "hash": "c79a8aea2cd04089"
  },
  "pfad/stil/mathcore/": {
   "datum": "2026-12-26",
   "hash": "9cc165e92c848935"
  },
  "pfad/stil/metalcore/": {
-  "datum": "2026-12-26",
-  "hash": "2f9c7a6dc5625a89"
+  "datum": "2026-12-27",
+  "hash": "79e73b6e8ed53a0c"
  },
  "pfad/stil/noise_rock/": {
   "datum": "2026-11-09",
@@ -2312,48 +2312,48 @@
   "hash": "566edcae90c20e7c"
  },
  "pfad/stil/stoner_post/": {
-  "datum": "2026-12-26",
-  "hash": "1657db696bdefdd9"
+  "datum": "2026-12-27",
+  "hash": "30a37e12786e799a"
  },
  "pfad/stil/thrash/": {
-  "datum": "2026-12-26",
-  "hash": "b7b37164c6024ac1"
+  "datum": "2026-12-27",
+  "hash": "876aa04cf7c03fed"
  },
  "pfad/themen/": {
   "datum": "2026-12-27",
   "hash": "5dbc4eab47447a6b"
  },
  "pfad/themen/ausruestung/": {
-  "datum": "2026-10-20",
-  "hash": "215ea6bafcc933f5"
+  "datum": "2026-12-27",
+  "hash": "7994ebfcdb2bb3e1"
  },
  "pfad/themen/bass/": {
-  "datum": "2026-10-20",
-  "hash": "26e9d8dbbaeaa908"
+  "datum": "2026-12-27",
+  "hash": "7af4a3172ce250aa"
  },
  "pfad/themen/gesang/": {
-  "datum": "2026-10-20",
-  "hash": "145da3243d58639b"
+  "datum": "2026-12-27",
+  "hash": "d2fd9441ca581a0f"
  },
  "pfad/themen/gitarre/": {
   "datum": "2026-12-27",
-  "hash": "136dea0ffe407e06"
+  "hash": "32d4d3b6bf52d808"
  },
  "pfad/themen/koerper/": {
-  "datum": "2026-10-20",
-  "hash": "6c4cea183caafacc"
+  "datum": "2026-12-27",
+  "hash": "6dfc0aa79c5201b3"
  },
  "pfad/themen/kontext/": {
-  "datum": "2026-10-20",
-  "hash": "f9bce4241d7eb076"
+  "datum": "2026-12-27",
+  "hash": "6c4f1bf81a89462e"
  },
  "pfad/themen/mentales/": {
-  "datum": "2026-10-20",
-  "hash": "bc52327155b7afbe"
+  "datum": "2026-12-27",
+  "hash": "657196e177359b73"
  },
  "pfad/themen/schlagzeug/": {
-  "datum": "2026-10-20",
-  "hash": "1988c71754a2878d"
+  "datum": "2026-12-27",
+  "hash": "285741c84201d062"
  },
  "pfad/themen/theorie/": {
   "datum": "2026-12-27",
