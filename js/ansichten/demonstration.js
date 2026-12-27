@@ -16,6 +16,8 @@ import {
   china, crash, hihat, hihatOffen, hihatPedal, kick, klick, ride, rideGlocke, saite, snare, splash, stack, tomHoch, tomMitte, tomTief, zaehlwort,
 } from '../audio/stimmen.js';
 import { frequenzVon } from './stimmungen.js';
+import { ausDemonstration } from '../schlagzeug-notation.js';
+import { schlagzeugnotenHtml } from './schlagzeugnoten.js';
 
 const DRUM_STIMME = {
   kick, snare, hihat_closed: hihat, hihat_open: hihatOffen,
@@ -200,6 +202,7 @@ export function demonstrationHtml(demo) {
     <section class="demo" data-demo-typ="${esc(demo.typ)}">
       <h2><i class="fa-solid fa-play" aria-hidden="true"></i> ${esc(t('demo_titel'))}</h2>
       <div class="demo-raster demo-raster-${esc(demo.typ)}" role="group" aria-label="${esc(t('demo_raster_aria'))}">${raster}</div>
+      ${demo.typ === 'pattern' ? schlagzeugnotenHtml(ausDemonstration(demo)) : ''}
       ${demo.hinweis ? `<p class="leise demo-hinweis">${esc(demo.hinweis)}</p>` : ''}
       ${steuerung(demo)}
     </section>`;
@@ -218,6 +221,12 @@ function setzePlayZustand(sektion, laeuft) {
   if (icon) icon.className = laeuft ? 'fa-solid fa-stop' : 'fa-solid fa-play';
 }
 
+// Derselbe Laufbalken in den Noten darunter (nur bei Schlagzeug-Demos vorhanden).
+function markiereNoten(sektion, schritt) {
+  for (const z of sektion.querySelectorAll('.noten-lauf.schritt-aktiv')) z.classList.remove('schritt-aktiv');
+  if (schritt != null) sektion.querySelector(`.noten-lauf[data-schritt="${schritt}"]`)?.classList.add('schritt-aktiv');
+}
+
 export function stoppeDemo() {
   if (laufSched) laufSched.stoppe();
   laufTimers.forEach((id) => clearTimeout(id));
@@ -228,6 +237,7 @@ export function stoppeDemo() {
   }
   if (laufEl) {
     for (const z of laufEl.querySelectorAll('.demo-zelle.playhead')) z.classList.remove('playhead');
+    markiereNoten(laufEl, null);
     setzePlayZustand(laufEl, false);
   }
   laufSched = null;
@@ -288,6 +298,7 @@ function starteDemo(sektion, demo, cfg) {
     timers.push(window.setTimeout(() => {
       for (const z of sektion.querySelectorAll('.demo-zelle.playhead')) z.classList.remove('playhead');
       for (const z of sektion.querySelectorAll(`.demo-zelle[data-col="${col}"]`)) z.classList.add('playhead');
+      markiereNoten(sektion, col);
     }, ms));
   };
 

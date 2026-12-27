@@ -17,7 +17,7 @@
 // Kern-Dateien den CACHE-Namen erhöhen — dann lädt der neue SW die Hülle frisch
 // und räumt die alten Caches weg.
 
-const CACHE = 'zerrer-v252';
+const CACHE = 'zerrer-v253';
 
 // App-Hülle: alles, was für den ersten Start ohne Netz nötig ist. Die
 // Baustein-Grafiken (images/G-XXX.png) sind bewusst NICHT dabei — sie sind viele
@@ -108,6 +108,7 @@ const SHELL = [
   'js/ansichten/profil.js',
   'js/ansichten/stimmungen.js',
   'js/ansichten/patterns.js',
+  'js/ansichten/schlagzeugnoten.js',
   'js/ansichten/griffe.js',
   'js/ansichten/zerrtypen.js',
   'js/ansichten/werkzeug-zerrlabor.js',
@@ -120,6 +121,7 @@ const SHELL = [
   'js/ansichten/werkzeug-zeitlupe.js',
   'js/griffbrett.js',
   'js/partitur.js',
+  'js/schlagzeug-notation.js',
   // Zeichnet das Griffbrett; wird per import() erst im Werkzeug geholt, muss
   // aber offline da sein (vendor/fretzee/HERKUNFT.md).
   'vendor/fretzee/fretzee.js',
