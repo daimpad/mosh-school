@@ -333,7 +333,7 @@
               "de": "Die Gitarren-Klangproben im Zerr-Labor stammen aus eigenen Aufnahmen, die unter CC0 (Creative Commons Zero 1.0, Public Domain Dedication) freigegeben sind, und sind für dieses Werkzeug zugeschnitten worden. Der Lizenztext liegt dem Bestand bei: assets/sounds/cc0.txt."
             },
             {
-              "de": "Das Noten-Werkzeug nutzt alphaTab (© Daniel Kuschny und Mitwirkende, Mozilla Public License 2.0, Quellcode: github.com/CoderLine/alphaTab) und die Notenschrift Bravura (© Steinberg Media Technologies GmbH, SIL Open Font License 1.1). Das Griffbrett zeichnet fretzee (© Sébastien Ferry, MIT-Lizenz). Die Zeitlupe rechnet mit Signalsmith Stretch (© Geraint Luff / Signalsmith Audio Ltd., MIT-Lizenz). Alle vier sind unverändert eingebunden, die Lizenztexte liegen im Ordner „vendor“ des Projekts."
+              "de": "Das Noten-Werkzeug nutzt alphaTab (© Daniel Kuschny und Mitwirkende, Mozilla Public License 2.0, Quellcode: github.com/CoderLine/alphaTab) und die Notenschrift Bravura (© Steinberg Media Technologies GmbH, SIL Open Font License 1.1). Das Griffbrett zeichnet fretzee (© Sébastien Ferry, MIT-Lizenz). Die Zeitlupe rechnet mit Signalsmith Stretch (© Geraint Luff / Signalsmith Audio Ltd., MIT-Lizenz). Der Verstärker rechnet mit Neural Amp Modeler (© Steven Atkinson und TONE3000, MIT-Lizenz; enthält Eigen, Mozilla Public License 2.0, Quellcode: gitlab.com/libeigen/eigen). Alle fünf sind unverändert eingebunden, die Lizenztexte liegen im Ordner „vendor“ des Projekts. Die Verstärker-Aufnahmen stammen aus dem Projekt VoLum (© Steffen Dangmann und Mitwirkende, MIT-Lizenz), ihre Herkunft steht im Ordner „assets/verstaerker“."
             }
           ]
         }

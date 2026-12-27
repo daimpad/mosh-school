@@ -166,10 +166,11 @@ export function baueBox(ctx, box) {
   const faltung = ctx.createConvolver();
   faltung.normalize = false; // wir normieren selbst (siehe oben)
   faltung.buffer = impulsantwort(ctx, box);
-  // Die Faltung senkt den Pegel spürbar (Bandbegrenzung nimmt Energie weg);
-  // ohne Ausgleich wirkt jede Box leiser als „ohne Box" und man vergleicht
-  // wieder Lautstärke statt Klang.
-  ausgang.gain.value = box.ausgleich ?? 2.2;
+  // Die Impulsantwort ist auf ihre SPITZE normiert, nicht auf ihre Energie: Die
+  // Faltung macht eine Gitarre deshalb 15 bis 25 dB lauter, nicht leiser. Ohne
+  // Ausgleich fährt jede Box den Begrenzer dahinter platt, und jeder Vergleich
+  // „mit/ohne Box" vergleicht Lautstärke statt Klang.
+  ausgang.gain.value = box.ausgleich;
   eingang.connect(faltung);
   faltung.connect(ausgang);
   return {

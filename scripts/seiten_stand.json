@@ -24,16 +24,16 @@
   "hash": "13a3d7053c49c149"
  },
  "baustein/amp_grundlagen/": {
-  "datum": "2026-10-20",
-  "hash": "1dc6de22b4100667"
+  "datum": "2026-12-27",
+  "hash": "ff0261683c1dd5e8"
  },
  "baustein/amp_oder_pedal/": {
-  "datum": "2026-10-20",
-  "hash": "933bb269bac1ea24"
+  "datum": "2026-12-27",
+  "hash": "a79ea8046f962a33"
  },
  "baustein/amp_vorstufe_zerre/": {
-  "datum": "2026-10-20",
-  "hash": "3b8142df7a1ecb42"
+  "datum": "2026-12-27",
+  "hash": "d5331cc8fddf4fd8"
  },
  "baustein/anschlaghand_grundlagen/": {
   "datum": "2026-12-26",
@@ -528,8 +528,8 @@
   "hash": "3b214f92d3a55a88"
  },
  "baustein/deathcore_sound_gear/": {
-  "datum": "2026-10-20",
-  "hash": "fd5f71793645559a"
+  "datum": "2026-12-27",
+  "hash": "064f05a3962c2f4d"
  },
  "baustein/deload_periodisierung/": {
   "datum": "2026-10-20",
@@ -588,8 +588,8 @@
   "hash": "1f780c81c0110752"
  },
  "baustein/djent_sound_gear/": {
-  "datum": "2026-10-20",
-  "hash": "59e984c311aa2d25"
+  "datum": "2026-12-27",
+  "hash": "215eaf0a3396fdf3"
  },
  "baustein/djent_studio_produktion/": {
   "datum": "2026-10-20",
@@ -640,8 +640,8 @@
   "hash": "9c2ff262fe528f04"
  },
  "baustein/doom_sound_gewicht/": {
-  "datum": "2026-10-20",
-  "hash": "4334c968478b9f32"
+  "datum": "2026-12-27",
+  "hash": "065dede3bb23865b"
  },
  "baustein/doom_sustain_feedback/": {
   "datum": "2026-12-26",
@@ -956,8 +956,8 @@
   "hash": "fa557323010784e9"
  },
  "baustein/gain_struktur_einstellen/": {
-  "datum": "2026-10-20",
-  "hash": "79fba59f5d82a87a"
+  "datum": "2026-12-27",
+  "hash": "a5029512500095b7"
  },
  "baustein/galopp_bass/": {
   "datum": "2026-10-20",
@@ -1368,8 +1368,8 @@
   "hash": "fa0533ce45471e1e"
  },
  "baustein/metalcore_sound_staffelung/": {
-  "datum": "2026-10-20",
-  "hash": "2b536bb882e4141b"
+  "datum": "2026-12-27",
+  "hash": "85930a20ea5037c6"
  },
  "baustein/metalcore_studio_live/": {
   "datum": "2026-10-20",
@@ -1784,8 +1784,8 @@
   "hash": "bace896044d148c1"
  },
  "baustein/sludge_sound_gear/": {
-  "datum": "2026-10-20",
-  "hash": "d0cda54c3e86c236"
+  "datum": "2026-12-27",
+  "hash": "7038cb854c5fe101"
  },
  "baustein/sludge_vocals_verzweiflung/": {
   "datum": "2026-10-20",
@@ -1808,16 +1808,16 @@
   "hash": "76767848619ac481"
  },
  "baustein/sound_core_tight/": {
-  "datum": "2026-10-20",
-  "hash": "8ce0aba0043a2908"
+  "datum": "2026-12-27",
+  "hash": "9a1fd2eba3876c0d"
  },
  "baustein/sound_death_wall/": {
-  "datum": "2026-12-26",
-  "hash": "3600b19dfae7cebc"
+  "datum": "2026-12-27",
+  "hash": "4dee03c47d5213d6"
  },
  "baustein/sound_thrash_attack/": {
-  "datum": "2026-10-20",
-  "hash": "44ac9fa11524d395"
+  "datum": "2026-12-27",
+  "hash": "c9057d0e9982459e"
  },
  "baustein/soundcheck_ablauf/": {
   "datum": "2026-10-20",
@@ -1960,8 +1960,8 @@
   "hash": "56a4efcf8e144066"
  },
  "baustein/thrash_sound_mitten/": {
-  "datum": "2026-10-20",
-  "hash": "df2273d40d9cc9b5"
+  "datum": "2026-12-27",
+  "hash": "aa981f80a866ac01"
  },
  "baustein/thrash_tightness_ethos/": {
   "datum": "2026-10-20",
@@ -2201,7 +2201,7 @@
  },
  "instrument/gitarre/": {
   "datum": "2026-12-27",
-  "hash": "b649b9c696db3b8f"
+  "hash": "ee643d74b248f75f"
  },
  "instrument/schlagzeug/": {
   "datum": "2026-12-27",

@@ -16,6 +16,7 @@ const WERKZEUGE = [
   { id: 'loops', route: '#/werkzeug/loops', icon: 'fa-drum', bereit: true },
   { id: 'stimmgeraet', route: '#/werkzeug/stimmgeraet', icon: 'fa-wave-square', bereit: true },
   { id: 'pedalboard', route: '#/werkzeug/pedalboard', icon: 'fa-layer-group', bereit: true },
+  { id: 'verstaerker', route: '#/werkzeug/verstaerker', icon: 'fa-volume-high', bereit: true },
   { id: 'ampbox', route: '#/werkzeug/ampbox', icon: 'fa-volume-high', bereit: true },
   { id: 'struktur', route: '#/werkzeug/struktur', icon: 'fa-list-check', bereit: true },
   { id: 'recorder', route: '#/werkzeug/recorder', icon: 'fa-microphone', bereit: true },

@@ -17,7 +17,7 @@
 // Kern-Dateien den CACHE-Namen erhöhen — dann lädt der neue SW die Hülle frisch
 // und räumt die alten Caches weg.
 
-const CACHE = 'zerrer-v253';
+const CACHE = 'zerrer-v254';
 
 // App-Hülle: alles, was für den ersten Start ohne Netz nötig ist. Die
 // Baustein-Grafiken (images/G-XXX.png) sind bewusst NICHT dabei — sie sind viele
@@ -84,6 +84,8 @@ const SHELL = [
   'js/audio/zeitlupe.js',
   'js/audio/zerre.js',
   'js/audio/box.js',
+  'js/audio/gitarren-clips.js',
+  'js/audio/verstaerker.js',
   'js/audio/klangprobe.js',
   'js/audio/samples.js',
   'js/audio/klangbeispiele.js',
@@ -112,6 +114,7 @@ const SHELL = [
   'js/ansichten/griffe.js',
   'js/ansichten/zerrtypen.js',
   'js/ansichten/werkzeug-zerrlabor.js',
+  'js/ansichten/werkzeug-verstaerker.js',
   'js/ansichten/werkzeug-tab.js',
   'js/ansichten/werkzeug-griffbrett.js',
   // vendor/alphatab (1,5 MB mit Notenschrift) steht bewusst NICHT hier: Die Hülle
@@ -246,6 +249,7 @@ const SHELL = [
   'data/zerrtypen.json',
   'data/zerrlabor-kennlinien.json',
   'data/boxen.json',
+  'data/verstaerker.json',
   'data/pedale.json',
   'data/ampbox.json',
   'data/songs.hardcore.json',

@@ -182,8 +182,8 @@ unbekannte ID (Baustein, Show, Stufe, Genre) fängt die View **selbst** ab und r
 ## Werkzeuge (Audio) — `#/werkzeuge`
 
 Der Bereich **Werkzeuge** bündelt interaktive Werkzeuge, die die Lern-Bausteine
-praktisch stützen — derzeit 16: Gear-Explorer, Klick/Metronom, Play-along-Loops,
-Stimmgerät, Griffbrett, Tabulatur, Noten & Guitar Pro, Zeitlupe, Song-Struktur, Riff- und Mehrspur-Rekorder, Pedalboard,
+praktisch stützen — derzeit 17: Gear-Explorer, Klick/Metronom, Play-along-Loops,
+Stimmgerät, Griffbrett, Tabulatur, Noten & Guitar Pro, Zeitlupe, Song-Struktur, Riff- und Mehrspur-Rekorder, Verstärker, Pedalboard,
 Amp/Box, Zerr-Labor, Gefühlslandkarte, Genre-Mix. Referenzbereich wie
 Stimmungen/Patterns — **NICHT im Baustein-Pool, kein Fortschritt**. Hub-View
 `js/ansichten/werkzeuge.js` (die Liste dort ist die Quelle der Wahrheit), je
@@ -1204,6 +1204,23 @@ Tokens**, nie harte Farben.
   - **Der Begrenzer ist Pflicht:** Strecken verschiebt die Phasen, laut Gemastertes ragt
     danach bis zum Vierfachen über seine alte Spitze hinaus.
   - Das AudioWorklet gibt es nur in sicheren Kontexten (https, localhost).
+- **Verstärker** (`#/werkzeug/verstaerker`, `js/ansichten/werkzeug-verstaerker.js`, Kern
+  DOM-frei in `js/audio/verstaerker.js`): neuronale Aufnahmen von fünf echten Verstärkern
+  (drei High Gain, Crunch, Clean), als Klangbeispiel oder mit der eigenen Gitarre am
+  Interface. Kette: Quelle → Verstärker → Box (`box.js`) → Begrenzer. Gerechnet wird im
+  AudioWorklet von **neural-amp-modeler-wasm** (MIT), unverändert unter
+  `vendor/neural-amp-modeler-wasm/`.
+  - **Neuer Verstärker:** Modell über `scripts/build_verstaerker.py` nach
+    `assets/verstaerker/`, Eintrag in `data/verstaerker.json`, Zeile in `HERKUNFT.md` dort
+    (`validate.py` verlangt alle drei). Namen beschreiben den Klang, Marken stehen nur in
+    der Herkunft. **Nur Aufnahmen mit Lizenz zum Weitergeben:** Downloads von tone3000.com
+    erlauben das nicht. Einen Bassverstärker mit klarer Lizenz gab es bisher nicht.
+  - **`ausgleich` ist gemessen**, damit beim Umschalten der Klang verglichen wird und nicht
+    die Lautstärke.
+  - Engine und Modelle (0,5 + 0,7 MB) stehen **nicht** in `SHELL` (`VENDOR_OHNE_SHELL`).
+    Sie kommen beim ersten Start in den Cache; ohne Netz davor meldet die Seite das.
+  - Die Modelle sind für 48 kHz. Bei 44,1 kHz liegt ihre Klangformung 8 % tiefer, das ist
+    hingenommen. Geräte mit grobem Zeiger rechnen die kleine Fassung derselben Datei.
 - **Zerr-Labor** (`#/werkzeug/zerrlabor`, `js/ansichten/werkzeug-zerrlabor.js`):
   Werkzeug auf dem gemeinsamen Audio-Kern. Die Kennlinien liegen DOM-frei in
   `js/audio/zerre.js` (Kette Hochpass → WaveShaper → Tiefpass), die Daten in
@@ -1275,13 +1292,17 @@ Tokens**, nie harte Farben.
     daneben.
   Der Generator braucht Chromium (FLAC lässt sich weder mit Node- noch mit
   Python-Bordmitteln dekodieren) und läuft deshalb **nicht** in `verify.yml`;
-  dort prüft `validate.py` nur, dass alle in `werkzeug-zerrlabor.js` genannten WAVs (derzeit fünf) existieren und Mono/16 bit/
+  dort prüft `validate.py` nur, dass alle in `js/audio/gitarren-clips.js` genannten WAVs (derzeit fünf) existieren und Mono/16 bit/
   44,1 kHz sind. Fällt der Ladeversuch aus (offline — die WAVs stehen bewusst
   nicht in der SW-`SHELL`), schaltet das Werkzeug selbst auf das synthetische
   Riff zurück und sagt es in der Statuszeile. Ein neues Sample gehört in
   `PROBEN` im Generator, nicht von Hand ins `assets/`-Verzeichnis.
 - **Boxensimulation** (`js/audio/box.js`, `data/boxen.json`): Hinter der Kennlinie
   sitzt wahlweise ein `ConvolverNode` mit einer **synthetisierten** Impulsantwort.
+  **`ausgleich` senkt den Pegel, er hebt ihn nicht:** Die Impulsantwort ist auf ihre Spitze
+  normiert, die Faltung macht eine Gitarre deshalb lauter. Bis v253 standen dort Werte um
+  2,4, jede Box war 22 bis 32 dB zu laut und lief in den Begrenzer. `pruefe_boxen.py`
+  verlangt jetzt, dass es mit Box so laut ist wie ohne (±5 dB).
   Bewusst keine gemessenen Cabinet-IRs: Die wären Binärdateien fremder Herkunft
   (Lizenz je Datei zu belegen) und bildeten konkrete Produkte ab — genau das, was
   die Zerrtypen-Regel vermeidet. Eine Box ist hier eine **Bauart**, kein Modell.
