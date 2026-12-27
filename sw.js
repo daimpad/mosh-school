@@ -17,7 +17,7 @@
 // Kern-Dateien den CACHE-Namen erhöhen — dann lädt der neue SW die Hülle frisch
 // und räumt die alten Caches weg.
 
-const CACHE = 'zerrer-v251';
+const CACHE = 'zerrer-v252';
 
 // App-Hülle: alles, was für den ersten Start ohne Netz nötig ist. Die
 // Baustein-Grafiken (images/G-XXX.png) sind bewusst NICHT dabei — sie sind viele
@@ -81,6 +81,7 @@ const SHELL = [
   'js/audio/scheduler.js',
   'js/audio/stimmen.js',
   'js/audio/wav.js',
+  'js/audio/zeitlupe.js',
   'js/audio/zerre.js',
   'js/audio/box.js',
   'js/audio/klangprobe.js',
@@ -116,11 +117,13 @@ const SHELL = [
   // wird bei jedem Release neu geladen. Es kommt beim ersten Öffnen des
   // Noten-Werkzeugs und liegt danach über bedieneRest() im Cache.
   'js/ansichten/werkzeug-noten.js',
+  'js/ansichten/werkzeug-zeitlupe.js',
   'js/griffbrett.js',
   'js/partitur.js',
   // Zeichnet das Griffbrett; wird per import() erst im Werkzeug geholt, muss
   // aber offline da sein (vendor/fretzee/HERKUNFT.md).
   'vendor/fretzee/fretzee.js',
+  'vendor/signalsmith-stretch/signalsmith-stretch.js',
   'js/ansichten/songs.js',
   'js/ansichten/shows.js',
   'js/ansichten/shows-editor.js',

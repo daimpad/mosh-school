@@ -50,7 +50,7 @@ ausdrücklich **nicht** ist: [`docs/ueber-zerrer.md`](docs/ueber-zerrer.md).
 | **41** Trainingseinheiten | kuratierte Sitzungen (Erwärmung → Hauptteil → Ausklang) |
 | **16** Genres | von Hardcore bis Noise Rock |
 | **823** SVG-Grafiken | 797 Motive (509 Bausteine + 288 Fehlerbilder) + 26 Lehrgrafiken, alle deterministisch erzeugt |
-| **15** Werkzeuge | die klingenden auf einem gemeinsamen, DOM-freien Audio-Kern |
+| **16** Werkzeuge | die klingenden auf einem gemeinsamen, DOM-freien Audio-Kern |
 
 ## Features
 
@@ -59,7 +59,7 @@ ausdrücklich **nicht** ist: [`docs/ueber-zerrer.md`](docs/ueber-zerrer.md).
 | 🎸 **Vier Instrumente** | Gitarre, Bass, Schlagzeug, Gesang — je nach Könnensstufe (Einsteiger → Fortgeschritten → Profi). |
 | 🔥 **Genre-Achse** | Hardcore, Metalcore, Thrash, Death, Black, Doom, Crust, Grindcore, Powerviolence, Sludge, Deathcore, Djent, Stoner/Post-Metal, Screamo, Mathcore, Noise Rock. |
 | 🧭 **Nach Tätigkeit geordnet** | Lernen · Üben · Songwriting · Experimentieren — Werkzeuge tauchen dort auf, wo man sie braucht. |
-| 🛠️ **Werkzeuge** | Metronom mit Tempo-Ramp, Stimmgerät (deckt den ganzen Tuning-Pool ab, bis hinunter zu 27,5 Hz), Play-along-Loops, Pattern-Bibliothek, Griffbrett für Skalen und Akkorde, ASCII-Tabulatur, Guitar-Pro-Dateien als Noten und Tab mit Mitspiel-Tempo, Gear-Explorer, Pedalboard- & Amp/Box-Baukasten, Song-Struktur, Riff- & Mehrspur-Recorder. |
+| 🛠️ **Werkzeuge** | Metronom mit Tempo-Ramp, Stimmgerät (deckt den ganzen Tuning-Pool ab, bis hinunter zu 27,5 Hz), Play-along-Loops, Pattern-Bibliothek, Griffbrett für Skalen und Akkorde, ASCII-Tabulatur, Guitar-Pro-Dateien als Noten und Tab mit Mitspiel-Tempo, Zeitlupe für eigene Aufnahmen (langsamer bei gleicher Tonhöhe), Gear-Explorer, Pedalboard- & Amp/Box-Baukasten, Song-Struktur, Riff- & Mehrspur-Recorder. |
 | 🎛️ **Zerr-Labor** | Zehn Zerrkennlinien und fünf synthetisierte Boxen-Impulsantworten — hörbar **und** sichtbar als Übertragungskurve. Als Signal fünf Clips aus echten Gitarren-Einzeltönen im Direktsignal (ohne Verstärker, ohne Zerre): Chugs, Anschlagsdynamik, Powerchord, stehender Ton, hohe Lage. |
 | 🩺 **Trainer-Layer** | Typische Fehlerbilder als Diagnose — mit abstrakten, monochromen SVG-Grafiken. |
 | 🖼️ **Shows** | Vergangene Abende des Kollektivs (`#/shows`), dokumentiert über ihre Flyer — ein Mikro-CMS aus zwei Orten: `data/shows.json` und `images/shows/`, beides über die GitHub-Weboberfläche pflegbar, ohne Build-Schritt. |

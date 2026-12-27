@@ -976,8 +976,8 @@
   "hash": "857ccae59f51c553"
  },
  "baustein/gehoer_transkription/": {
-  "datum": "2026-10-20",
-  "hash": "3ac836b8186b1915"
+  "datum": "2026-12-27",
+  "hash": "aed4f90d9c7e9d2f"
  },
  "baustein/gehoerschutz_lautstaerke/": {
   "datum": "2026-10-20",
@@ -2192,20 +2192,20 @@
   "hash": "1e057f968fd32fd1"
  },
  "instrument/bass/": {
-  "datum": "2026-12-26",
-  "hash": "9740086c55a894e4"
+  "datum": "2026-12-27",
+  "hash": "8cb5fc1c1b73a4cc"
  },
  "instrument/gesang/": {
-  "datum": "2026-10-20",
-  "hash": "802e8b23e1108fc1"
+  "datum": "2026-12-27",
+  "hash": "0bd1a86ea091be10"
  },
  "instrument/gitarre/": {
-  "datum": "2026-12-26",
-  "hash": "d828bdaafe2a04e4"
+  "datum": "2026-12-27",
+  "hash": "b649b9c696db3b8f"
  },
  "instrument/schlagzeug/": {
-  "datum": "2026-12-26",
-  "hash": "407538c5138bb9cf"
+  "datum": "2026-12-27",
+  "hash": "4b7bb5f62dd7ca54"
  },
  "kollektiv/": {
   "datum": "2026-10-20",

@@ -175,6 +175,7 @@ function clipHtml(clip, url) {
     </div>
     <p class="chip-zeile">
       <a class="chip chip-waehlbar wz-rec-download" href="${url}" download="${esc((clip.name || 'riff').replace(/[^\w-]+/g, '_'))}.${endung}"><i class="fa-solid fa-download" aria-hidden="true"></i> ${esc(t('wz_rec_download'))}</a>
+      <a class="chip chip-waehlbar" href="#/werkzeug/zeitlupe?clip=${encodeURIComponent(clip.id)}"><i class="fa-solid fa-hourglass-start" aria-hidden="true"></i> ${esc(t('wz_rec_zeitlupe'))}</a>
       <button type="button" class="chip chip-waehlbar wz-rec-loeschen"><i class="fa-solid fa-xmark" aria-hidden="true"></i> ${esc(t('wz_rec_loeschen'))}</button>
     </p>
   </li>`;

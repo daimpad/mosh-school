@@ -333,7 +333,7 @@
               "de": "Die Gitarren-Klangproben im Zerr-Labor stammen aus eigenen Aufnahmen, die unter CC0 (Creative Commons Zero 1.0, Public Domain Dedication) freigegeben sind, und sind für dieses Werkzeug zugeschnitten worden. Der Lizenztext liegt dem Bestand bei: assets/sounds/cc0.txt."
             },
             {
-              "de": "Das Noten-Werkzeug nutzt alphaTab (© Daniel Kuschny und Mitwirkende, Mozilla Public License 2.0, Quellcode: github.com/CoderLine/alphaTab) und die Notenschrift Bravura (© Steinberg Media Technologies GmbH, SIL Open Font License 1.1). Das Griffbrett zeichnet fretzee (© Sébastien Ferry, MIT-Lizenz). Alle drei sind unverändert eingebunden, die Lizenztexte liegen im Ordner „vendor“ des Projekts."
+              "de": "Das Noten-Werkzeug nutzt alphaTab (© Daniel Kuschny und Mitwirkende, Mozilla Public License 2.0, Quellcode: github.com/CoderLine/alphaTab) und die Notenschrift Bravura (© Steinberg Media Technologies GmbH, SIL Open Font License 1.1). Das Griffbrett zeichnet fretzee (© Sébastien Ferry, MIT-Lizenz). Die Zeitlupe rechnet mit Signalsmith Stretch (© Geraint Luff / Signalsmith Audio Ltd., MIT-Lizenz). Alle vier sind unverändert eingebunden, die Lizenztexte liegen im Ordner „vendor“ des Projekts."
             }
           ]
         }
@@ -368,7 +368,7 @@
           },
           "absaetze": [
             {
-              "de": "ZERRER läuft vollständig im Browser. Lernfortschritt, Werkzeug-Einstellungen und eigene Aufnahmen (Riff-Recorder, Mehrspur-Skizzen) werden ausschließlich lokal gespeichert — im localStorage bzw. in der IndexedDB deines Geräts. Diese Daten werden nie an einen Server übertragen; es gibt kein Nutzerkonto, kein Login und kein Backend, das diese Inhalte einsehen könnte. Stimmgerät, Riff- und Mehrspur-Recorder und Zerr-Labor nutzen auf Wunsch dein Mikrofon — erst nach einem Klick und nur mit der Erlaubnis deines Browsers. Das Signal wird ausschließlich auf deinem Gerät verarbeitet und nie übertragen. Eine Partitur, die du im Noten-Werkzeug öffnest, wird nur auf deinem Gerät gelesen, nicht gespeichert und nicht übertragen."
+              "de": "ZERRER läuft vollständig im Browser. Lernfortschritt, Werkzeug-Einstellungen und eigene Aufnahmen (Riff-Recorder, Mehrspur-Skizzen) werden ausschließlich lokal gespeichert — im localStorage bzw. in der IndexedDB deines Geräts. Diese Daten werden nie an einen Server übertragen; es gibt kein Nutzerkonto, kein Login und kein Backend, das diese Inhalte einsehen könnte. Stimmgerät, Riff- und Mehrspur-Recorder und Zerr-Labor nutzen auf Wunsch dein Mikrofon — erst nach einem Klick und nur mit der Erlaubnis deines Browsers. Das Signal wird ausschließlich auf deinem Gerät verarbeitet und nie übertragen. Eine Partitur, die du im Noten-Werkzeug öffnest, wird nur auf deinem Gerät gelesen, nicht gespeichert und nicht übertragen. Dasselbe gilt für Aufnahmen, die du in der Zeitlupe öffnest."
             },
             {
               "de": "Du kannst diese Daten jederzeit über die Einstellungen deines Browsers oder die Löschfunktionen der App selbst entfernen."

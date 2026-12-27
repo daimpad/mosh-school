@@ -461,7 +461,7 @@ export function renderWerkzeugNoten(el, daten) {
         <h2 class="abschnitt-titel">${esc(t('wz_noten_datei'))}</h2>
         <p>${esc(t('wz_noten_datei_hinweis'))}</p>
         <p class="chip-zeile">
-          <label class="knopf knopf-sekundaer noten-datei"><i class="fa-solid fa-upload" aria-hidden="true"></i> ${esc(t('wz_noten_oeffnen'))}
+          <label class="knopf knopf-sekundaer datei-knopf"><i class="fa-solid fa-upload" aria-hidden="true"></i> ${esc(t('wz_noten_oeffnen'))}
             <input type="file" class="nur-sr" data-noten-datei disabled></label>
           <a class="chip" href="#/werkzeug/tab">${esc(t('wz_noten_zu_tab'))}</a>
         </p>
