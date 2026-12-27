@@ -138,7 +138,7 @@ function trainerLayerHtml(daten, baustein) {
 // wird es hier vorbelegt verlinkt (z. B. Timing-Übung → Metronom mit Tempo).
 // Die Zuordnung lebt in werkzeug-links.js; die Ansicht kennt die Regeln nicht.
 // Symbol je Werkzeug für die prominente Aktionskarte (nur gemappte FA-Icons).
-const WERKZEUG_ICON = { landkarte: 'fa-compass', genremix: 'fa-right-left' };
+const WERKZEUG_ICON = { landkarte: 'fa-compass', genremix: 'fa-right-left', toene: 'fa-music' };
 
 // Prominente Werkzeug-Anbindung: für Bausteine, deren Kern ein Werkzeug IST
 // (Grenzgänger-Zweig → Kreativ-Werkzeuge), als Aktionskarte weit oben statt als
@@ -146,6 +146,7 @@ const WERKZEUG_ICON = { landkarte: 'fa-compass', genremix: 'fa-right-left' };
 function werkzeugProminentHtml(baustein) {
   const links = werkzeugeFuer(baustein).filter((w) => w.prominent);
   if (links.length === 0) return '';
+  const hoeren = links.some((w) => w.werkzeug === 'toene');
   const karten = links
     .map(
       (w) => `
@@ -161,8 +162,8 @@ function werkzeugProminentHtml(baustein) {
     .join('');
   return `
     <section class="abschnitt werkzeug-prominent">
-      <div class="abschnitt-kopf"><h2><i class="fa-solid fa-right-left" aria-hidden="true"></i> ${esc(t('wz_baustein_kreativ_titel'))}</h2></div>
-      <p class="leise">${esc(t('wz_baustein_kreativ_hinweis'))}</p>
+      <div class="abschnitt-kopf"><h2><i class="fa-solid ${hoeren ? 'fa-music' : 'fa-right-left'}" aria-hidden="true"></i> ${esc(t(hoeren ? 'wz_baustein_hoeren_titel' : 'wz_baustein_kreativ_titel'))}</h2></div>
+      <p class="leise">${esc(t(hoeren ? 'wz_baustein_hoeren_hinweis' : 'wz_baustein_kreativ_hinweis'))}</p>
       <div class="wz-prominent-karten">${karten}</div>
     </section>`;
 }

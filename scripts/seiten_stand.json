@@ -11,9 +11,17 @@
   "datum": "2026-10-20",
   "hash": "58119d45f53dc1a1"
  },
+ "baustein/akkorde_einer_tonart/": {
+  "datum": "2026-12-27",
+  "hash": "9b5bb554e20eeb88"
+ },
+ "baustein/akkorde_lagern/": {
+  "datum": "2026-12-27",
+  "hash": "88845f164c739db0"
+ },
  "baustein/akkordfolgen_metal/": {
-  "datum": "2026-10-20",
-  "hash": "f78b1578fb30e4a8"
+  "datum": "2026-12-27",
+  "hash": "86b2d1f92a77f56d"
  },
  "baustein/akzente_verschieben/": {
   "datum": "2026-10-20",
@@ -675,6 +683,10 @@
   "datum": "2026-10-20",
   "hash": "29ece8ad36a9d519"
  },
+ "baustein/dreiklang_bauen/": {
+  "datum": "2026-12-27",
+  "hash": "aafc9f05e1a3c3fb"
+ },
  "baustein/drop_tuning/": {
   "datum": "2026-10-20",
   "hash": "3e808f599339f345"
@@ -828,8 +840,8 @@
   "hash": "bac7709286768c5a"
  },
  "baustein/einen_ton_veraendern/": {
-  "datum": "2026-12-26",
-  "hash": "88a2449cd1f1281e"
+  "datum": "2026-12-27",
+  "hash": "00c4365d0625b75c"
  },
  "baustein/einfache_basslinie/": {
   "datum": "2026-10-20",
@@ -868,8 +880,8 @@
   "hash": "308910a50ae754ba"
  },
  "baustein/erweiterte_harmonik/": {
-  "datum": "2026-12-26",
-  "hash": "4e3f511cf28361d5"
+  "datum": "2026-12-27",
+  "hash": "20034f1b3581c487"
  },
  "baustein/experiment_dokumentieren/": {
   "datum": "2026-10-20",
@@ -1148,8 +1160,8 @@
   "hash": "f282b10f75744a0e"
  },
  "baustein/harmonisch_moll_exotik/": {
-  "datum": "2026-12-26",
-  "hash": "660b4c39024bdcc8"
+  "datum": "2026-12-27",
+  "hash": "6fb160d2d4701b20"
  },
  "baustein/harsh_arrangement_schichten/": {
   "datum": "2026-10-20",
@@ -1204,12 +1216,12 @@
   "hash": "0feb66416e96c8d3"
  },
  "baustein/intervalle_grundlagen/": {
-  "datum": "2026-12-26",
-  "hash": "f515257502e6b868"
+  "datum": "2026-12-27",
+  "hash": "21f1039032f7b2f4"
  },
  "baustein/intervalle_hoeren/": {
-  "datum": "2026-12-26",
-  "hash": "76a5c4159047a231"
+  "datum": "2026-12-27",
+  "hash": "2d187c32696e192f"
  },
  "baustein/kessel_material_groesse/": {
   "datum": "2026-12-26",
@@ -1244,8 +1256,8 @@
   "hash": "dde0d78aae6317e0"
  },
  "baustein/konsonanz_als_kontrast/": {
-  "datum": "2026-10-20",
-  "hash": "cbeb8d20b1bc0567"
+  "datum": "2026-12-27",
+  "hash": "ac859e30c46a8358"
  },
  "baustein/kontext_aufnahme_tightness/": {
   "datum": "2026-10-20",
@@ -1412,8 +1424,8 @@
   "hash": "8cdd9935b579f1ec"
  },
  "baustein/modale_faerbung/": {
-  "datum": "2026-12-26",
-  "hash": "8e7440bd104a1186"
+  "datum": "2026-12-27",
+  "hash": "a56b707320b8480c"
  },
  "baustein/modeler_reamping/": {
   "datum": "2026-10-20",
@@ -1428,8 +1440,8 @@
   "hash": "4c6e425f0ef60aca"
  },
  "baustein/moll_phrygisch/": {
-  "datum": "2026-12-26",
-  "hash": "d7ba9b7f38b78573"
+  "datum": "2026-12-27",
+  "hash": "ec5d598cfb9395eb"
  },
  "baustein/motiv_und_wiederholung/": {
   "datum": "2026-10-20",
@@ -1560,8 +1572,8 @@
   "hash": "1a1b560ba368afca"
  },
  "baustein/powerchord_theorie/": {
-  "datum": "2026-12-26",
-  "hash": "81f902b7c25918b3"
+  "datum": "2026-12-27",
+  "hash": "998659762ba17804"
  },
  "baustein/powerchords/": {
   "datum": "2026-10-20",
@@ -1975,6 +1987,10 @@
   "datum": "2026-10-20",
   "hash": "8f1cab5802435653"
  },
+ "baustein/ton_und_tonhoehe/": {
+  "datum": "2026-12-27",
+  "hash": "5b7af1798ef9ff6d"
+ },
  "baustein/tonabnehmer_detail/": {
   "datum": "2026-10-20",
   "hash": "3839e43a7c64f1ae"
@@ -1990,6 +2006,10 @@
  "baustein/tonhoehe_clean/": {
   "datum": "2026-10-20",
   "hash": "c712416b500255e8"
+ },
+ "baustein/tonleiter_und_stufen/": {
+  "datum": "2026-12-27",
+  "hash": "f4c2262427e4f069"
  },
  "baustein/tracking_reihenfolge/": {
   "datum": "2026-10-20",
@@ -2036,8 +2056,8 @@
   "hash": "8c61788ecf3276f4"
  },
  "baustein/tritonus_dissonanz/": {
-  "datum": "2026-12-26",
-  "hash": "a9744f69f5732da1"
+  "datum": "2026-12-27",
+  "hash": "067f011db7966431"
  },
  "baustein/tuergeld_und_abrechnung/": {
   "datum": "2026-10-20",
@@ -2144,12 +2164,12 @@
   "hash": "f5f94354c61b52c5"
  },
  "baustein/warum_powerchords/": {
-  "datum": "2026-10-20",
-  "hash": "ab2910e864f33ea4"
+  "datum": "2026-12-27",
+  "hash": "623116aeb94be217"
  },
  "baustein/warum_toene_wirken/": {
-  "datum": "2026-10-20",
-  "hash": "f7b499c0d0d2921f"
+  "datum": "2026-12-27",
+  "hash": "9ec2feda6af8f6c9"
  },
  "baustein/was_ist_ein_riff/": {
   "datum": "2026-10-20",
@@ -2187,45 +2207,49 @@
   "datum": "2026-10-20",
   "hash": "1132a84e31c1f3d5"
  },
+ "baustein/zwoelf_toene/": {
+  "datum": "2026-12-27",
+  "hash": "9a276152e2abab55"
+ },
  "instrument/": {
-  "datum": "2026-10-20",
-  "hash": "1e057f968fd32fd1"
+  "datum": "2026-12-27",
+  "hash": "aa353d553ba2b28a"
  },
  "instrument/bass/": {
   "datum": "2026-12-27",
-  "hash": "8cb5fc1c1b73a4cc"
+  "hash": "ba4b5461037c255b"
  },
  "instrument/gesang/": {
   "datum": "2026-12-27",
-  "hash": "0bd1a86ea091be10"
+  "hash": "65e11779c8e5fe69"
  },
  "instrument/gitarre/": {
   "datum": "2026-12-27",
-  "hash": "ee643d74b248f75f"
+  "hash": "8bf02279264b318a"
  },
  "instrument/schlagzeug/": {
   "datum": "2026-12-27",
-  "hash": "4b7bb5f62dd7ca54"
+  "hash": "00f4b58747cea3da"
  },
  "kollektiv/": {
   "datum": "2026-10-20",
   "hash": "28c1053d87cede33"
  },
  "pfad/kompetenz/": {
-  "datum": "2026-10-20",
-  "hash": "222c696614c69183"
+  "datum": "2026-12-27",
+  "hash": "0c31e2fc766592c3"
  },
  "pfad/kompetenz/einsteiger/": {
-  "datum": "2026-10-20",
-  "hash": "e574f371fce55a1f"
+  "datum": "2026-12-27",
+  "hash": "d74dadf887b2ab20"
  },
  "pfad/kompetenz/experte/": {
-  "datum": "2026-10-20",
-  "hash": "535e96c3a4adfc44"
+  "datum": "2026-12-27",
+  "hash": "4201f9daa0ea638c"
  },
  "pfad/kompetenz/fortgeschritten/": {
-  "datum": "2026-10-20",
-  "hash": "e6b016a8d160adab"
+  "datum": "2026-12-27",
+  "hash": "2507fe9125da7883"
  },
  "pfad/stil/": {
   "datum": "2026-10-20",
@@ -2296,8 +2320,8 @@
   "hash": "b7b37164c6024ac1"
  },
  "pfad/themen/": {
-  "datum": "2026-10-20",
-  "hash": "7adb9b08aef58cb3"
+  "datum": "2026-12-27",
+  "hash": "5dbc4eab47447a6b"
  },
  "pfad/themen/ausruestung/": {
   "datum": "2026-10-20",
@@ -2312,8 +2336,8 @@
   "hash": "145da3243d58639b"
  },
  "pfad/themen/gitarre/": {
-  "datum": "2026-10-20",
-  "hash": "34fd1784b8738caa"
+  "datum": "2026-12-27",
+  "hash": "136dea0ffe407e06"
  },
  "pfad/themen/koerper/": {
   "datum": "2026-10-20",
@@ -2332,7 +2356,7 @@
   "hash": "1988c71754a2878d"
  },
  "pfad/themen/theorie/": {
-  "datum": "2026-10-20",
-  "hash": "6fd0cbd46a8b52cf"
+  "datum": "2026-12-27",
+  "hash": "f0d947e1863f58d3"
  }
 }

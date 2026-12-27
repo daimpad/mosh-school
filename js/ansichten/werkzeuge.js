@@ -22,6 +22,7 @@ const WERKZEUGE = [
   { id: 'recorder', route: '#/werkzeug/recorder', icon: 'fa-microphone', bereit: true },
   { id: 'mehrspur', route: '#/werkzeug/mehrspur', icon: 'fa-sliders', bereit: true },
   { id: 'zerrlabor', route: '#/werkzeug/zerrlabor', icon: 'fa-bolt', bereit: true },
+  { id: 'toene', route: '#/werkzeug/toene', icon: 'fa-music', bereit: true },
   { id: 'griffbrett', route: '#/werkzeug/griffbrett', icon: 'fa-guitar', bereit: true },
   { id: 'tab', route: '#/werkzeug/tab', icon: 'fa-list-check', bereit: true },
   { id: 'noten', route: '#/werkzeug/noten', icon: 'fa-music', bereit: true },

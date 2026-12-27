@@ -164,6 +164,7 @@ UI = LABELS.get('ui', {})
 GENRES = lade('data/genres.json').get('genres', {})
 PATTERNS = lade('data/patterns.json').get('patterns', [])
 STIMMUNGEN = lade('data/tunings.json').get('stimmungen', [])
+THEMEN_KAPITEL = lade('data/themen-kapitel.json')
 
 FB_VON_BASIS = {}
 for _fb in lade('data/fehlerbilder.json').get('fehlerbild_bausteine', []):
@@ -308,17 +309,27 @@ ID_REGELN = {
     'duo_bv_tonzentrum': [('stimmgeraet', {'note': 'E2'})],
     'duo_gv_tonart_melodie': [('stimmgeraet', {'note': 'E2'})],
     'tonhoehe_clean': [('stimmgeraet', {'note': 'A2'})],
-    'intervalle_grundlagen': [('griffbrett', {'intervall': 'quinte'})],
-    'intervalle_hoeren': [('griffbrett', {'intervall': 'kleine_sekunde'})],
-    'tritonus_dissonanz': [('griffbrett', {'intervall': 'tritonus'})],
+    'ton_und_tonhoehe': [('toene', {'schritt': 'ton'})],
+    'zwoelf_toene': [('toene', {'schritt': 'ton'})],
+    'warum_toene_wirken': [('toene', {'schritt': 'abstand'})],
+    'konsonanz_als_kontrast': [('toene', {'schritt': 'abstand', 'intervall': 'quinte'})],
+    'tonleiter_und_stufen': [('toene', {'schritt': 'tonleiter', 'skala': 'dur'}), ('griffbrett', {'skala': 'dur'})],
+    'dreiklang_bauen': [('toene', {'schritt': 'akkord', 'akkord': 'moll'}), ('griffbrett', {'akkord': 'moll'})],
+    'warum_powerchords': [('toene', {'schritt': 'akkord', 'akkord': 'powerchord'})],
+    'erweiterte_harmonik': [('toene', {'schritt': 'akkord', 'akkord': 'moll7'})],
+    'akkorde_einer_tonart': [('toene', {'schritt': 'tonart'})],
+    'akkordfolgen_metal': [('toene', {'schritt': 'tonart'})],
+    'intervalle_grundlagen': [('toene', {'schritt': 'abstand', 'intervall': 'quinte'}), ('griffbrett', {'intervall': 'quinte'})],
+    'intervalle_hoeren': [('toene', {'schritt': 'hoertest', 'test': 'abstand_leicht'}), ('griffbrett', {'intervall': 'kleine_sekunde'})],
+    'tritonus_dissonanz': [('toene', {'schritt': 'abstand', 'intervall': 'tritonus'}), ('griffbrett', {'intervall': 'tritonus'})],
     'dissonante_intervalle': [('griffbrett', {'intervall': 'tritonus'})],
-    'powerchord_theorie': [('griffbrett', {'akkord': 'powerchord'})],
+    'powerchord_theorie': [('toene', {'schritt': 'akkord', 'akkord': 'powerchord'}), ('griffbrett', {'akkord': 'powerchord'})],
     'bass_akkordspiel': [('griffbrett', {'instrument': 'bass', 'akkord': 'powerchord'})],
-    'moll_phrygisch': [('griffbrett', {'skala': 'phrygisch'})],
+    'moll_phrygisch': [('toene', {'schritt': 'tonleiter', 'skala': 'phrygisch'}), ('griffbrett', {'skala': 'phrygisch'})],
     'modi_im_metal': [('griffbrett', {'skala': 'phrygisch'})],
-    'modale_faerbung': [('griffbrett', {'skala': 'dorisch'})],
-    'einen_ton_veraendern': [('griffbrett', {'skala': 'moll_natuerlich'})],
-    'harmonisch_moll_exotik': [('griffbrett', {'skala': 'harmonisch_moll'})],
+    'modale_faerbung': [('toene', {'schritt': 'tonleiter', 'skala': 'dorisch'}), ('griffbrett', {'skala': 'dorisch'})],
+    'einen_ton_veraendern': [('toene', {'schritt': 'tonleiter', 'skala': 'moll_natuerlich'}), ('griffbrett', {'skala': 'moll_natuerlich'})],
+    'harmonisch_moll_exotik': [('toene', {'schritt': 'tonleiter', 'skala': 'harmonisch_moll'}), ('griffbrett', {'skala': 'harmonisch_moll'})],
     'pentatonik_leads': [('griffbrett', {'skala': 'moll_pentatonik', 'grundton': 'A', 'lage': '5'})],
     'gitarre_improvisation': [('griffbrett', {'skala': 'moll_pentatonik'})],
     'chromatik_und_bewegung': [('griffbrett', {'skala': 'chromatisch'})],
@@ -379,6 +390,7 @@ WERKZEUG_META = {
     'griffbrett': ('#/werkzeug/griffbrett', 'wz_griffbrett_titel'),
     'noten': ('#/werkzeug/noten', 'wz_noten_titel'),
     'zeitlupe': ('#/werkzeug/zeitlupe', 'wz_zeitlupe_titel'),
+    'toene': ('#/werkzeug/toene', 'wz_toene_titel'),
     'verstaerker': ('#/werkzeug/verstaerker', 'wz_verstaerker_titel'),
     'mehrspur': ('#/werkzeug/mehrspur', 'wz_mehrspur_titel'),
     'explorer': ('#/werkzeug/explorer', 'wz_explorer_titel'),
@@ -1055,6 +1067,21 @@ def genre_stimmungen_html(stil, titel, tiefe):
             f'<p><a href="{wurzel(tiefe)}#/stimmungen">{esc(uitext("seo_genre_stimmungen_link"))}</a></p></section>')
 
 
+def kapitel_html(domaene, mitglieder, tiefe):
+    """Themen-Landing in Kapiteln, wie `kapitelHtml` in js/ansichten/pfad.js —
+    statisch aufgeklappt, damit alles im Dokument steht."""
+    offen = {b['id']: b for b in mitglieder}
+    teile = []
+    for k in THEMEN_KAPITEL[domaene]:
+        eigene = [offen.pop(i) for i in k['bausteine'] if i in offen]
+        teile.append(f'<h2 class="abschnitt-titel">{esc(k["titel"])}</h2><p class="leise">{esc(k["text"])}</p>'
+                     + stationsliste(eigene, tiefe))
+    if offen:
+        teile.append(f'<h2 class="abschnitt-titel">{esc(uitext("kapitel_weitere"))}</h2>'
+                     + stationsliste(list(offen.values()), tiefe))
+    return ''.join(teile)
+
+
 def landing_html(art, schluessel, titel, blurb, mitglieder):
     tiefe = 3  # pfad/<art>/<schluessel>/index.html
     if blurb:
@@ -1085,7 +1112,8 @@ def landing_html(art, schluessel, titel, blurb, mitglieder):
         body = (
             landing_hero(tiefe, f'{art}:{schluessel}', AUGENBRAUE.get(art, ''), titel, blurb, hue)
             + f'<p class="leise">{len(mitglieder)} Bausteine</p>'
-            + stationsliste(mitglieder, tiefe)
+            + (kapitel_html(schluessel, mitglieder, tiefe) if art == 'themen' and schluessel in THEMEN_KAPITEL
+               else stationsliste(mitglieder, tiefe))
         )
     jsonld = {
         '@context': 'https://schema.org',

@@ -134,7 +134,7 @@ export async function ladeSuchindex(daten) {
 }
 
 export async function ladeDaten() {
-  const [einheiten, fehlerbilder, appInfo, koennenscheck, tunings, patterns, griffe, zerrtypen, zerrlabor, boxenDatei, verstaerker, pedale, ampbox, genres, gefuehlslandkarte, experimente, brandAlert, glossar, shows, bgBilder, songDateien, ...inhaltDateien] = await Promise.all([
+  const [einheiten, fehlerbilder, appInfo, koennenscheck, tunings, patterns, griffe, zerrtypen, zerrlabor, boxenDatei, verstaerker, themenKapitel, pedale, ampbox, genres, gefuehlslandkarte, experimente, brandAlert, glossar, shows, bgBilder, songDateien, ...inhaltDateien] = await Promise.all([
     holeJson('data/trainingseinheiten.json'),
     holeJson('data/fehlerbilder.json'),
     holeJson('data/app-info.json'),
@@ -146,6 +146,7 @@ export async function ladeDaten() {
     holeJson('data/zerrlabor-kennlinien.json').catch(() => null),
     holeJson('data/boxen.json').catch(() => null),
     holeJson('data/verstaerker.json').catch(() => null),
+    holeJson('data/themen-kapitel.json').catch(() => null),
     holeJson('data/pedale.json'),
     holeJson('data/ampbox.json'),
     holeJson('data/genres.json').catch(() => null),
@@ -182,6 +183,9 @@ export async function ladeDaten() {
   // Zerr-Labor: Kennlinien für die WaveShaper-Kette (js/audio/zerre.js).
   // Werkzeug-Daten, kein Fortschritt.
   daten.zerrlabor = zerrlabor || { titel: '', hinweis: '', kennlinien: [] };
+  // Kapitel langer Themenseiten (#/pfad/themen/<domaene>). Fehlt die Datei,
+  // bleibt es bei der schlichten Liste.
+  daten.themenKapitel = themenKapitel || {};
   // Boxensimulation: Beschreibungen, aus denen js/audio/box.js die
   // Impulsantwort baut. Werkzeug-Daten, kein Fortschritt.
   daten.verstaerker = { verstaerker: verstaerker?.verstaerker || [] };

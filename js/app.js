@@ -30,6 +30,7 @@ import { renderWerkzeugTab } from './ansichten/werkzeug-tab.js';
 import { renderWerkzeugGriffbrett } from './ansichten/werkzeug-griffbrett.js';
 import { renderWerkzeugNoten } from './ansichten/werkzeug-noten.js';
 import { renderWerkzeugZeitlupe } from './ansichten/werkzeug-zeitlupe.js';
+import { renderWerkzeugToene } from './ansichten/werkzeug-toene.js';
 import { renderWerkzeugVerstaerker } from './ansichten/werkzeug-verstaerker.js';
 import { renderWerkzeugExplorer } from './ansichten/werkzeug-explorer.js';
 import { renderWerkzeugLandkarte } from './ansichten/werkzeug-landkarte.js';
@@ -497,6 +498,8 @@ function rendern() {
     renderWerkzeugNoten(el, daten);
   } else if (segmente[0] === 'werkzeug' && segmente[1] === 'zeitlupe') {
     renderWerkzeugZeitlupe(el, daten, query);
+  } else if (segmente[0] === 'werkzeug' && segmente[1] === 'toene') {
+    renderWerkzeugToene(el, daten, query);
   } else if (segmente[0] === 'werkzeug' && segmente[1] === 'verstaerker') {
     renderWerkzeugVerstaerker(el, daten, query);
   } else if (segmente[0] === 'werkzeug' && segmente[1] === 'zerrlabor') {

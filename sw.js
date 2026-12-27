@@ -115,6 +115,7 @@ const SHELL = [
   'js/ansichten/zerrtypen.js',
   'js/ansichten/werkzeug-zerrlabor.js',
   'js/ansichten/werkzeug-verstaerker.js',
+  'js/ansichten/werkzeug-toene.js',
   'js/ansichten/werkzeug-tab.js',
   'js/ansichten/werkzeug-griffbrett.js',
   // vendor/alphatab (1,5 MB mit Notenschrift) steht bewusst NICHT hier: Die Hülle
@@ -123,6 +124,7 @@ const SHELL = [
   'js/ansichten/werkzeug-noten.js',
   'js/ansichten/werkzeug-zeitlupe.js',
   'js/griffbrett.js',
+  'js/tonlehre.js',
   'js/partitur.js',
   'js/schlagzeug-notation.js',
   // Zeichnet das Griffbrett; wird per import() erst im Werkzeug geholt, muss
@@ -250,6 +252,7 @@ const SHELL = [
   'data/zerrlabor-kennlinien.json',
   'data/boxen.json',
   'data/verstaerker.json',
+  'data/themen-kapitel.json',
   'data/pedale.json',
   'data/ampbox.json',
   'data/songs.hardcore.json',

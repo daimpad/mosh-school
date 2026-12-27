@@ -142,12 +142,30 @@ export function themenDomaenen(daten) {
   }));
 }
 
+// Lange Themen in Kapitel teilen (data/themen-kapitel.json). Was in keinem Kapitel
+// steht, landet in einem namenlosen am Ende — nichts verschwindet.
+function ordneInKapitel(stationen, vorlage) {
+  if (!vorlage) return null;
+  const offen = new Map(stationen.map((s) => [s.baustein.id, s]));
+  const kapitel = vorlage.map(({ titel, text, bausteine }) => {
+    const eigene = bausteine.map((id) => offen.get(id)).filter(Boolean);
+    for (const s of eigene) offen.delete(s.baustein.id);
+    return { titel, text, stationen: eigene };
+  });
+  kapitel.push({ titel: null, text: '', stationen: [...offen.values()] });
+  return kapitel.filter((k) => k.stationen.length > 0);
+}
+
 export function themenpfad(daten, domaene) {
   const menge = daten.bausteine.filter((b) => domaenenVon(b).includes(domaene) && trainerSichtbar(daten, b) && !umgebungsBaustein(b));
+  const stationen = zuStationen(daten, menge, standardVergleicher(daten), null);
+  const kapitel = ordneInKapitel(stationen, daten.themenKapitel?.[domaene]);
   return {
     art: 'themen',
     domaene,
-    stationen: zuStationen(daten, menge, standardVergleicher(daten), null),
+    // Mit Kapiteln folgt auch „Weiter“ in der Baustein-Ansicht deren Reihenfolge.
+    stationen: kapitel ? kapitel.flatMap((k) => k.stationen) : stationen,
+    kapitel,
   };
 }
 

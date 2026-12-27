@@ -1,0 +1,52 @@
+{
+  "_meta": {
+    "hinweis": "Kapitel für lange Themenseiten (#/pfad/themen/<domaene>). Je Domäne eine Liste von Kapiteln in Lesereihenfolge, je Kapitel Baustein-IDs in Lesereihenfolge. Eine Domäne ohne Eintrag bleibt eine schlichte Liste. Jeder Baustein der Domäne gehört in genau ein Kapitel (validate.py prüft das), und Voraussetzungen stehen vor dem, was auf ihnen aufbaut."
+  },
+  "theorie": [
+    {
+      "titel": "Töne und Abstände",
+      "text": "Was ein Ton ist, wie weit Töne auseinanderliegen und warum das nach etwas klingt.",
+      "bausteine": ["ton_und_tonhoehe", "zwoelf_toene", "warum_toene_wirken", "intervalle_grundlagen", "intervalle_hoeren", "tritonus_dissonanz", "spannung_und_aufloesung", "energie_tempo_dichte", "dissonanz_gezielt", "konsonanz_als_kontrast"]
+    },
+    {
+      "titel": "Tonleitern und Farben",
+      "text": "Aus zwölf Tönen auswählen: Dur, Moll, Phrygisch und was sonst noch dunkel klingt.",
+      "bausteine": ["tonleiter_und_stufen", "moll_phrygisch", "modale_faerbung", "einen_ton_veraendern", "modi_im_metal", "harmonisch_moll_exotik", "chromatik_und_bewegung", "bordun_und_liegende_toene", "chromatik_atonalitaet"]
+    },
+    {
+      "titel": "Akkorde und Harmonik",
+      "text": "Wie Akkorde gebaut sind, welche zusammenpassen und was unter Zerre übrig bleibt.",
+      "bausteine": ["dreiklang_bauen", "powerchord_theorie", "warum_powerchords", "akkorde_lagern", "akkorde_einer_tonart", "akkordfolgen_metal", "harmonik_riff_bauen", "clean_harmonien", "tonartwechsel_dramaturgie", "erweiterte_harmonik", "modulation_vertieft", "mathcore_dissonanz"]
+    },
+    {
+      "titel": "Riffs bauen",
+      "text": "Vom ersten Motiv zum Riff, das einen Part trägt.",
+      "bausteine": ["was_ist_ein_riff", "rhythmus_vor_tonhoehe", "motiv_und_wiederholung", "betonung_und_luecke", "riff_aus_beschraenkung", "riff_bewerten", "gehoer_transkription", "riff_zu_part_entwickeln", "noise_tunings"]
+    },
+    {
+      "titel": "Rhythmus und Takt",
+      "text": "Puls, Tempo, Groove und Takte, die nicht bis vier zählen.",
+      "bausteine": ["puls_und_metrum", "taktarten_unterteilungen", "riff_baukasten", "tempo_genres", "tempo_gefuehl_bauen", "groove_und_synkope", "akzente_verschieben", "verzahnung_gitarre_drums", "ungerade_takte_theorie", "ungerade_metren", "polyrhythmik_theorie", "metrische_modulation", "mathcore_taktwechsel"]
+    },
+    {
+      "titel": "Songs und Dramaturgie",
+      "text": "Teile, Übergänge und Spannung über ein ganzes Stück.",
+      "bausteine": ["songstruktur_breakdown", "teile_und_funktion", "uebergaenge_bauen", "uebergaenge_arrangieren", "spannungsbogen", "wiederholung_im_grossen", "form_typen_im_genre", "form_skizzieren", "arrangement_dichte", "kontrapunkt_stimmfuehrung", "song_arrangieren_ganz", "parts_verteilen", "klangregie_arrangement", "werkanalyse_repertoire", "komposition_langform"]
+    },
+    {
+      "titel": "Theorie in den Genres",
+      "text": "Welche Harmonik und welche Form die einzelnen Stile ausmacht.",
+      "bausteine": ["genrekunde_extreme_familie", "genre_hoeren_erkennen", "hardcore_songwriting_direkt", "crust_songwriting_struktur", "grind_kompression", "pv_miniatur_dramaturgie", "thrash_riffbau_kaskade", "death_riff_collage", "black_harmonik_flaechen", "doom_harmonik", "doom_dramaturgie", "sludge_langform", "stoner_riff_harmonik", "metalcore_songform_harmonik", "deathcore_riff_dissonanz", "deathcore_intro_atmosphaere", "djent_theorie_polymetrik"]
+    },
+    {
+      "titel": "Hören und eigene Ideen",
+      "text": "Genau hinhören, Genres mischen und etwas Eigenes daraus machen.",
+      "bausteine": ["genres_als_werkzeug", "spannung_zwischen_genres", "gefuehl_vor_genre", "anschlussfaehigkeit", "genre_fusion_crossover", "beschraenkung_als_werkzeug", "zwei_genres_ein_riff", "von_referenz_zum_eigenen"]
+    },
+    {
+      "titel": "Klang und Aufnahme",
+      "text": "Woher Zerre kommt, was Technik am Klang ändert und wie ein Mix aufgeht.",
+      "bausteine": ["klippung_grundlagen", "klippung_ort", "dioden_und_schwelle", "filter_vor_und_nach", "gleichrichter_und_sag", "mensur_wahl_tuning", "tracking_reihenfolge", "mischen_grundlagen", "produktionswissen_frequenz"]
+    }
+  ]
+}
